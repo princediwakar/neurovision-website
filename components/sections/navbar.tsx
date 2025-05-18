@@ -94,7 +94,7 @@ export const Navbar = () => {
           <div className="hidden lg:flex items-center gap-8">
             <nav className="flex items-center gap-8" role="navigation" aria-label="Main navigation">
               <DropdownMenu>
-                <DropdownMenuTrigger className="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1 cursor-pointer">
+                <DropdownMenuTrigger className="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1 cursor-pointer focus:none">
                   Departments
                   <Icons.chevronDown className="h-4 w-4" />
                 </DropdownMenuTrigger>
