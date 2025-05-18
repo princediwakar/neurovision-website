@@ -75,8 +75,8 @@ export const Navbar = () => {
       <Link href="/doctors" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
         Doctors
       </Link>
-      <Link href="/learn" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
-        Learn
+      <Link href="/resources" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
+      Resources
       </Link>
 
       {/* Book Appointment Button (Mobile) */}
@@ -116,8 +116,8 @@ export const Navbar = () => {
               <Link href="/doctors" className="text-sm font-medium hover:text-primary transition-colors">
                 Doctors
               </Link>
-              <Link href="/learn" className="text-sm font-medium hover:text-primary transition-colors">
-                Learn
+              <Link href="/resources" className="text-sm font-medium hover:text-primary transition-colors">
+                Resources
               </Link>
             </nav>
             <BookAppointmentBtn buttonText="Consult with Us" />
