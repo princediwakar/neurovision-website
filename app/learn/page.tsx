@@ -21,7 +21,7 @@ export default function VideosPage() {
       {/* Header Section */}
       <section className="py-12 px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">
-          Neurology & Ophthalmology Learning Materials
+          Learning Resources
         </h1>
         <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
           Explore insightful videos on brain, spine, nerve, and eye health from Dr. Yuvraj Lahre and Dr. Dibya Prabha, Neurovision Clinic’s expert specialists.

@@ -5,61 +5,14 @@ import { Icons } from "@/components/shared/icons";
 import CTA from "@/components/sections/cta";
 
 export const metadata: Metadata = {
-  title: "Our Services - Neurovision Clinic",
-  description: "Explore the comprehensive neurology and ophthalmology services offered by Neurovision Clinic in Ranchi, Jharkhand.",
+  title: "Ophthalmology Depatment - Neurovision Clinic",
+  description: "Explore our advanced ophthalmology services at Neurovision Clinic, offering expert care for eye conditions in Ranchi, Jharkhand.",
 };
 
 const services = [
   {
-    title: "Neurology Services",
-    description: "Our neurology services are designed to diagnose and treat a wide range of brain, spine, and nerve conditions. We use advanced diagnostic tools and personalized treatment plans to ensure the best outcomes for our patients.",
-    icon: "brain",
-    services: [
-      {
-        name: "Migraine Management",
-        details: "Effective treatment plans for chronic migraines, including medication and lifestyle modifications.",
-        benefits: [
-          "Reduced frequency and severity of migraines",
-          "Personalized treatment plans",
-          "Improved quality of life",
-        ],
-        icon: "activity", // Valid icon key
-      },
-      {
-        name: "Epilepsy Care",
-        details: "Comprehensive care for epilepsy, including diagnosis, medication management, and surgical options.",
-        benefits: [
-          "Accurate diagnosis with EEG and imaging",
-          "Customized medication plans",
-          "Surgical options for refractory cases",
-        ],
-        icon: "alertCircle", // Valid icon key
-      },
-      {
-        name: "Stroke Rehabilitation",
-        details: "Specialized rehabilitation programs to help patients recover from strokes and regain independence.",
-        benefits: [
-          "Physical and occupational therapy",
-          "Speech and language therapy",
-          "Support for emotional and mental health",
-        ],
-        icon: "heart", // Valid icon key
-      },
-      {
-        name: "Parkinson’s Disease Treatment",
-        details: "Advanced treatments and therapies to manage Parkinson’s disease and improve quality of life.",
-        benefits: [
-          "Medication management",
-          "Deep brain stimulation (DBS)",
-          "Physical and speech therapy",
-        ],
-        icon: "user", // Valid icon key
-      },
-    ],
-  },
-  {
-    title: "Ophthalmology Services",
-    description: "Our ophthalmology services focus on providing advanced eye care, from routine eye exams to complex retinal surgeries. We are committed to preserving and improving your vision.",
+    title: "Ophthalmology Department",
+    description: "The Ophthalmology Department at Neurovision Clinic is at the forefront of eye care, offering advanced diagnostics and personalized treatment plans for a wide range of conditions. Our team of experienced ophthalmologists, led by Dr. Dibya Prabha, specializes in managing complex disorders such as retinal diseases, cataracts, glaucoma, and ocular tumors. With a patient-centered approach, we aim to provide the highest standard of care, ensuring improved outcomes and enhanced quality of life for our patients. Serving Ranchi, Jharkhand, and beyond, we are committed to delivering excellence in ophthalmology. Our services include:",
     icon: "eye",
     services: [
       {
@@ -70,7 +23,7 @@ const services = [
           "Minimally invasive procedure",
           "Quick recovery time",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Retinal Laser",
@@ -80,7 +33,7 @@ const services = [
           "Non-invasive procedure",
           "Prevents further vision loss",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Complex Retinal Surgery",
@@ -90,7 +43,7 @@ const services = [
           "Restores vision in severe cases",
           "Minimally invasive options available",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Cataract Surgery",
@@ -100,7 +53,7 @@ const services = [
           "Improved vision within days",
           "Customized intraocular lenses (IOLs)",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Fundus Photograph",
@@ -110,7 +63,7 @@ const services = [
           "Detailed images for accurate diagnosis",
           "Quick results for timely treatment",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "OCT (Optical Coherence Tomography)",
@@ -120,7 +73,7 @@ const services = [
           "Early detection of eye diseases",
           "Quick and painless procedure",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "OCTA (Optical Coherence Tomography Angiography)",
@@ -130,7 +83,7 @@ const services = [
           "Early detection of vascular eye diseases",
           "Quick and painless procedure",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Retinal Detachment",
@@ -140,7 +93,7 @@ const services = [
           "Restores vision in severe cases",
           "Minimally invasive options available",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Endophthalmitis",
@@ -150,7 +103,7 @@ const services = [
           "Customized treatment plans",
           "Quick and effective care",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Macular Hole",
@@ -160,7 +113,7 @@ const services = [
           "Restores central vision",
           "Minimally invasive options available",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "ARMD (Age-Related Macular Degeneration)",
@@ -170,7 +123,7 @@ const services = [
           "Preserves vision",
           "Personalized treatment plans",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Ocular Oncology",
@@ -180,35 +133,15 @@ const services = [
           "Customized treatment plans",
           "Preserves vision and eye health",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
     ],
   },
   {
     title: "Diagnostic Services",
-    description: "We offer a range of diagnostic services to accurately identify and monitor neurological and ophthalmological conditions. Our advanced technology ensures precise and timely diagnoses.",
+    description: "We offer a range of diagnostic services to accurately identify and monitor ophthalmological conditions. Our advanced technology ensures precise and timely diagnoses.",
     icon: "search",
     services: [
-      {
-        name: "MRI and CT Scans",
-        details: "High-resolution imaging for detailed brain and spine analysis.",
-        benefits: [
-          "Non-invasive and painless",
-          "Detailed images for accurate diagnosis",
-          "Quick results for timely treatment",
-        ],
-        icon: "scan", // Valid icon key
-      },
-      {
-        name: "Electroencephalogram (EEG)",
-        details: "Monitoring brain activity to diagnose epilepsy and other neurological disorders.",
-        benefits: [
-          "Non-invasive and safe",
-          "Accurate diagnosis of seizure disorders",
-          "Customized treatment plans",
-        ],
-        icon: "activity", // Valid icon key
-      },
       {
         name: "Optical Coherence Tomography (OCT)",
         details: "Non-invasive imaging for detailed retina and optic nerve analysis.",
@@ -217,7 +150,7 @@ const services = [
           "Early detection of eye diseases",
           "Quick and painless procedure",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
       {
         name: "Visual Field Testing",
@@ -227,46 +160,36 @@ const services = [
           "Customized treatment plans",
           "Non-invasive and quick",
         ],
-        icon: "eye", // Valid icon key
+        icon: "eye",
       },
     ],
   },
 ];
-export default function ServicesPage() {
+
+export default function OphthalmologyPage() {
   return (
     <section className="bg-background py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
-        {/* Heading Section */}
         <HeaderSection
-          label="Our Services"
-          title="Comprehensive Neurology and Ophthalmology Care"
-          subtitle="At Neurovision Clinic, we provide advanced care for brain, eye, spine, and nerve conditions, serving patients from Ranchi, Jharkhand, Bihar, West Bengal, and Chhattisgarh."
+          label="Ophthalmology Services"
+          title="Expert Care for Eye Conditions"
+          subtitle="At Neurovision Clinic, we provide advanced ophthalmology services to diagnose and treat a wide range of eye disorders, serving patients from Ranchi, Jharkhand, and beyond."
         />
-
-        {/* Timeline Layout for Services */}
         <div className="mt-12 space-y-12">
           {services.map((service, index) => {
             const Icon = Icons[service.icon as keyof typeof Icons];
             return (
               <div key={index} className="relative">
-                {/* Timeline Line */}
                 <div className="absolute left-5 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
-
-                {/* Service Card */}
                 <div className="relative pl-16">
-                  {/* Icon */}
                   <div className="absolute left-0 top-0 flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
                     <Icon className="h-6 w-6 text-primary" />
                   </div>
-
-                  {/* Title and Description */}
                   <h2 className="text-2xl font-bold text-foreground">{service.title}</h2>
                   <p className="mt-2 text-muted-foreground">{service.description}</p>
-
-                  {/* Sub-Services */}
                   <div className="mt-6 space-y-4">
                     {service.services.map((subService, subIndex) => {
-                      const SubIcon = Icons[subService.icon as keyof typeof Icons] || Icons.arrowRight; // Fallback to a default icon
+                      const SubIcon = Icons[subService.icon as keyof typeof Icons] || Icons.arrowRight;
                       return (
                         <div
                           key={subIndex}

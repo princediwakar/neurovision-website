@@ -3,9 +3,16 @@ import Link from "next/link";
 import BookAppointmentBtn from "../BookAppointmentBtn";
 import { useState } from "react";
 import { Icons } from "../shared/icons";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isDepartmentsOpen, setIsDepartmentsOpen] = useState(false);
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-lg">
@@ -32,33 +39,82 @@ export const Navbar = () => {
           </div>
 
           {/* Mobile Menu Overlay */}
-          {isOpen && (
-            <div className="fixed inset-0 h-screen w-screen bg-secondary backdrop-blur-lg lg:hidden z-10">
-              <div className="flex flex-col items-center justify-center h-full space-y-6">
-                {/* Navigation Links (Mobile) */}
-                <Link href="/about" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
-                  About
-                </Link>
-                <Link href="/services" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
-                  Services
-                </Link>
 
-                {/* Book Appointment Button (Mobile) */}
-                <div className="mt-6">
-                  <BookAppointmentBtn buttonText="Consult with Us" />
-                </div>
+          
+
+{/* Mobile Menu Overlay */}
+{isOpen && (
+  <div className="fixed inset-0 h-screen w-screen bg-secondary backdrop-blur-lg lg:hidden z-10">
+    <div className="flex flex-col items-center justify-center h-full space-y-6">
+      {/* Navigation Links (Mobile) */}
+      <div className="w-full flex flex-col items-center">
+        <button
+          onClick={() => setIsDepartmentsOpen(!isDepartmentsOpen)}
+          className="text-xl font-medium hover:text-primary transition-colors flex items-center gap-2"
+        >
+          Departments
+          <Icons.chevronDown className={`h-4 w-4 transition-transform ${isDepartmentsOpen ? "rotate-180" : ""}`} />
+        </button>
+        {isDepartmentsOpen && (
+          <div className="mt-2 space-y-2 w-full flex flex-col items-center">
+            <Link href="/neurology" className="text-lg font-medium hover:text-primary transition-colors" onClick={() => { setIsOpen(false); setIsDepartmentsOpen(false); }}>
+              <div className="flex items-center gap-2">
+                <Icons.brain className="h-4 w-4" />
+                Neurology
               </div>
-            </div>
-          )}
+            </Link>
+            <Link href="/ophthalmology" className="text-lg font-medium hover:text-primary transition-colors" onClick={() => { setIsOpen(false); setIsDepartmentsOpen(false); }}>
+              <div className="flex items-center gap-2">
+                <Icons.eye className="h-4 w-4" />
+                Ophthalmology
+              </div>
+            </Link>
+          </div>
+        )}
+      </div>
+      <Link href="/doctors" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
+        Doctors
+      </Link>
+      <Link href="/learn" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
+        Learn
+      </Link>
 
+      {/* Book Appointment Button (Mobile) */}
+      <div className="mt-6">
+        <BookAppointmentBtn buttonText="Consult with Us" />
+      </div>
+    </div>
+  </div>
+)}
+
+
+
+          
           {/* Desktop Navigation Links and Book Appointment Button */}
           <div className="hidden lg:flex items-center gap-8">
             <nav className="flex items-center gap-8" role="navigation" aria-label="Main navigation">
-              <Link href="/about" className="text-sm font-medium hover:text-primary transition-colors">
-                About
-              </Link>
-              <Link href="/services" className="text-sm font-medium hover:text-primary transition-colors">
-                Services
+              <DropdownMenu>
+                <DropdownMenuTrigger className="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1 cursor-pointer">
+                  Departments
+                  <Icons.chevronDown className="h-4 w-4" />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent>
+                  <DropdownMenuItem asChild>
+                    <Link href="/neurology" className="flex items-center gap-2 w-full cursor-pointer" onClick={() => setIsDepartmentsOpen(false)}>
+                      <Icons.brain className="h-4 w-4" />
+                      Neurology
+                    </Link>
+                  </DropdownMenuItem>
+                  <DropdownMenuItem asChild>
+                    <Link href="/ophthalmology" className="flex items-center gap-2 w-full cursor-pointer" onClick={() => setIsDepartmentsOpen(false)}>
+                      <Icons.eye className="h-4 w-4" />
+                      Ophthalmology
+                    </Link>
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+              <Link href="/doctors" className="text-sm font-medium hover:text-primary transition-colors">
+                Doctors
               </Link>
               <Link href="/learn" className="text-sm font-medium hover:text-primary transition-colors">
                 Learn
@@ -66,6 +122,7 @@ export const Navbar = () => {
             </nav>
             <BookAppointmentBtn buttonText="Consult with Us" />
           </div>
+
         </div>
       </nav>
     </header>
