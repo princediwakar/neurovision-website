@@ -63,6 +63,36 @@ const services = [
     icon: "eye",
     services: [
       {
+        name: "Retinal Injection",
+        details: "Administering medications directly into the retina to treat conditions like macular degeneration and diabetic retinopathy.",
+        benefits: [
+          "Effective treatment for retinal diseases",
+          "Minimally invasive procedure",
+          "Quick recovery time",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "Retinal Laser",
+        details: "Using laser technology to treat retinal conditions such as diabetic retinopathy and retinal tears.",
+        benefits: [
+          "Precise and targeted treatment",
+          "Non-invasive procedure",
+          "Prevents further vision loss",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "Complex Retinal Surgery",
+        details: "Advanced surgical techniques to repair complex retinal conditions like retinal detachment and macular holes.",
+        benefits: [
+          "High success rates",
+          "Restores vision in severe cases",
+          "Minimally invasive options available",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
         name: "Cataract Surgery",
         details: "State-of-the-art cataract removal and lens replacement surgery to restore clear vision.",
         benefits: [
@@ -73,32 +103,82 @@ const services = [
         icon: "eye", // Valid icon key
       },
       {
-        name: "Glaucoma Management",
-        details: "Early detection and treatment of glaucoma to prevent vision loss.",
+        name: "Fundus Photograph",
+        details: "High-resolution imaging of the retina to diagnose and monitor eye conditions.",
         benefits: [
-          "Regular eye pressure monitoring",
-          "Laser and surgical treatments",
-          "Personalized care plans",
+          "Non-invasive and painless",
+          "Detailed images for accurate diagnosis",
+          "Quick results for timely treatment",
         ],
         icon: "eye", // Valid icon key
       },
       {
-        name: "Diabetic Retinopathy Care",
-        details: "Specialized care for diabetic retinopathy, including laser treatment and surgery.",
+        name: "OCT (Optical Coherence Tomography)",
+        details: "Non-invasive imaging for detailed retina and optic nerve analysis.",
         benefits: [
-          "Early detection through retinal imaging",
-          "Laser treatment to prevent progression",
-          "Surgical options for advanced cases",
+          "High-resolution images",
+          "Early detection of eye diseases",
+          "Quick and painless procedure",
         ],
         icon: "eye", // Valid icon key
       },
       {
-        name: "Retinal Detachment Surgery",
-        details: "Advanced surgical techniques to repair retinal detachments and restore vision.",
+        name: "OCTA (Optical Coherence Tomography Angiography)",
+        details: "Advanced imaging to visualize blood flow in the retina and choroid.",
+        benefits: [
+          "Non-invasive and detailed",
+          "Early detection of vascular eye diseases",
+          "Quick and painless procedure",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "Retinal Detachment",
+        details: "Specialized care for retinal detachment, including surgical repair.",
         benefits: [
           "High success rates",
-          "Minimally invasive procedures",
-          "Quick recovery time",
+          "Restores vision in severe cases",
+          "Minimally invasive options available",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "Endophthalmitis",
+        details: "Treatment for severe eye infections, including antibiotics and surgery.",
+        benefits: [
+          "Prevents vision loss",
+          "Customized treatment plans",
+          "Quick and effective care",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "Macular Hole",
+        details: "Surgical repair of macular holes to restore central vision.",
+        benefits: [
+          "High success rates",
+          "Restores central vision",
+          "Minimally invasive options available",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "ARMD (Age-Related Macular Degeneration)",
+        details: "Comprehensive care for ARMD, including medications and laser therapy.",
+        benefits: [
+          "Slows disease progression",
+          "Preserves vision",
+          "Personalized treatment plans",
+        ],
+        icon: "eye", // Valid icon key
+      },
+      {
+        name: "Ocular Oncology",
+        details: "Specialized care for eye tumors, including diagnosis and treatment.",
+        benefits: [
+          "Accurate diagnosis",
+          "Customized treatment plans",
+          "Preserves vision and eye health",
         ],
         icon: "eye", // Valid icon key
       },
@@ -152,7 +232,6 @@ const services = [
     ],
   },
 ];
-
 export default function ServicesPage() {
   return (
     <section className="bg-background py-12 sm:py-16 lg:py-20">

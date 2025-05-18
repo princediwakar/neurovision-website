@@ -7,13 +7,13 @@ export default function MeetTheDoctors() {
   const doctors = [
     {
       name: "Dr. Yuvraj Lahre",
-      credentials: "MBBS, MD Medicine (Ranchi), DM Neurology (AIIMS), Gold Medalist",
+      credentials: "MBBS, MD Medicine (RIMS Ranchi), DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
       image: "/_static/illustrations/yuvraj.png",
       description: "Specializes in neurology, providing expert care for brain, spine, and nerve conditions.",
     },
     {
       name: "Dr. Dibya Prabha",
-      credentials: "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous (LVP Eye Institute, Hyderabad)",
+      credentials: "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous (LV Prasad Eye Institute, Hyderabad)",
       image: "/_static/illustrations/dibya.png",
       description: "Specializes in ophthalmology, offering advanced care for eye and retina conditions.",
     },

@@ -19,9 +19,9 @@ export default function Services() {
     },
     {
       title: "Nerve Care",
-      description: "Advanced treatment for nerve-related conditions, including neuropathy, sciatica, and carpal tunnel syndrome.",
+      description: "Advanced treatment for nerve-related conditions, including neuropathy, and carpal tunnel syndrome.",
       icon: "activity",
-      conditions: ["Neuropathy", "Sciatica", "Carpal Tunnel Syndrome", "Nerve Pain"],
+      conditions: ["Neuropathy", "Carpal Tunnel Syndrome", "Nerve Pain"],
     },
     {
       title: "Retina Care",

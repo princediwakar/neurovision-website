@@ -1,28 +1,33 @@
-"use client"; // Ensure this is a Client Component
+"use client";
 
+import { useTheme } from "next-themes";
+import { Icons } from "./shared/icons";
 import { useEffect, useState } from "react";
-import { Sun, Moon } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<"light" | "dark">("light");
+  const { theme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
 
+  // Ensure the component is mounted before rendering the icon
   useEffect(() => {
-    const savedTheme = localStorage.getItem("theme") as "light" | "dark" || "light";
-    setTheme(savedTheme);
-    document.documentElement.classList.toggle("dark", savedTheme === "dark");
+    setMounted(true);
   }, []);
 
-  const toggleTheme = () => {
-    const newTheme = theme === "light" ? "dark" : "light";
-    setTheme(newTheme);
-    localStorage.setItem("theme", newTheme);
-    document.documentElement.classList.toggle("dark", newTheme === "dark");
-  };
+  if (!mounted) {
+    return null; // Return null to avoid rendering the wrong icon on the server
+  }
 
   return (
-    <Button variant="ghost" size="icon" onClick={toggleTheme}>
-      {theme === "light" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
-    </Button>
+    <button
+      onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+      className="p-2 rounded-md hover:bg-primary/10 transition-colors"
+      aria-label="Toggle theme"
+    >
+      {theme === "light" ? (
+        <Icons.moon className="h-5 w-5" />
+      ) : (
+        <Icons.sun className="h-5 w-5" />
+      )}
+    </button>
   );
 }
