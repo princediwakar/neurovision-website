@@ -1,25 +1,28 @@
+import React from "react";
+
 interface HeaderSectionProps {
-  label?: string;
+  label: string;
   title: string;
-  subtitle?: string;
+  subtitle: string;
 }
 
-export function HeaderSection({ label, title, subtitle }: HeaderSectionProps) {
+export const HeaderSection = ({ label, title, subtitle }: HeaderSectionProps) => {
   return (
-    <div className="flex flex-col items-center text-center">
-      {label ? (
-        <div className="text-gradient_indigo-purple mb-4 font-semibold">
-          {label}
-        </div>
-      ) : null}
-      <h2 className="font-heading text-3xl md:text-4xl lg:text-[40px]">
+    <div className="text-center space-y-4">
+      {/* Label */}
+      <span className="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
+        {label}
+      </span>
+
+      {/* Title */}
+      <h1 className="text-4xl sm:text-5xl font-bold text-foreground mt-4">
         {title}
-      </h2>
-      {subtitle ? (
-        <p className="mt-6 text-balance text-lg text-muted-foreground">
-          {subtitle}
-        </p>
-      ) : null}
+      </h1>
+
+      {/* Subtitle */}
+      <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
+        {subtitle}
+      </p>
     </div>
   );
-}
+};

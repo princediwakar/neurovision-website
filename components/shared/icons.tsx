@@ -42,6 +42,8 @@ import {
   Briefcase,
   Phone,
   ShieldCheckIcon,
+  Menu,
+  XIcon,
 } from "lucide-react";
 
 export type Icon = LucideIcon;
@@ -108,6 +110,8 @@ export const Icons = {
   laptop: Laptop,
   lineChart: LineChart,
   logo: Flame,
+  menu: Menu,
+  x: XIcon,
   media: Image,
   messages: MessagesSquare,
   moon: Moon,

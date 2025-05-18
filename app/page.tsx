@@ -12,7 +12,6 @@ const HomePage = () => {
       <Services />
       <Doctors />
       <Benefits />
-      {/* <BentoGrid /> */}
       <Testimonials />
       <CTA />
       {/* <SiteFooter /> */}

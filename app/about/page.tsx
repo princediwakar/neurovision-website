@@ -1,13 +1,13 @@
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
-import { HeaderSection } from "@/components/shared/header-section";
+import { HeaderSection } from "@/components/shared/page-header";
 import Image from "next/image";
 import CTA from "@/components/sections/cta";
 
 export default function AboutPage() {
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
-      <MaxWidthWrapper>
-        {/* Hero Section */}
+    <section className="bg-background">
+      {/* Hero Section */}
+      <MaxWidthWrapper className="py-12 sm:py-16 lg:py-20">
         <HeaderSection
           label="About Us"
           title="Welcome to Neurovision Clinic"
@@ -21,13 +21,13 @@ export default function AboutPage() {
             <p className="text-muted-foreground leading-relaxed">
               At Neurovision Clinic, we are committed to providing world-class care for brain, eye, spine, and nerve conditions. Our mission is to improve the quality of life for our patients through advanced diagnostics, personalized treatment plans, and compassionate care.
             </p>
-            <p className="text-muted-foreground leading-relaxed">
+            <p className="text极muted-foreground leading-relaxed">
               We serve patients from Ranchi, Jharkhand, Bihar, West Bengal, and Chhattisgarh, ensuring accessible and inclusive healthcare for all.
             </p>
           </div>
           <div className="relative h-64 sm:h-96 rounded-lg overflow-hidden">
             <Image
-              src="/_static/illustrations/hero-image-1.png"
+              src="/_static/illustrations/care.jpg"
               alt="Neurovision Clinic Exterior"
               fill
               className="object-cover"
@@ -37,34 +37,27 @@ export default function AboutPage() {
 
         {/* Dr. Yuvraj Lahre Section */}
         <div className="mt-16">
-          <h2 className="text-3xl font-bold text-foreground text-center">Dr. Yuvraj Lahre</h2>
-          <div className="mt-8 grid gap-8 sm:grid-cols-2">
+          <div className="grid gap-8 sm:grid-cols-2">
+            {/* Image on the Left */}
             <div className="relative h-full rounded-lg overflow-hidden">
               <Image
-                src="/_static/avatars/shadcn.jpeg"
+                src="/_static/illustrations/yuvraj.png"
                 alt="Dr. Yuvraj Lahre"
                 fill
                 className="object-cover"
               />
             </div>
+            {/* Name and Details on the Right */}
             <div className="space-y-6">
-              <p className="text-muted-foreground text-center">MBBS, MD Medicine, DM Neurology (AIIMS), Gold Medalist</p>
+              <h2 className="text-3xl font-bold text-foreground">Dr. Yuvraj Lahre</h2>
+              <p className="text-muted-foreground">MBBS, MD Medicine, DM Neurology (AIIMS), Gold Medalist</p>
               <div className="space-y-4">
                 <h4 className="text-xl font-semibold text-foreground">Education & Training</h4>
                 <ul className="list-disc list-inside text-muted-foreground">
                   <li>MBBS from Rajendra Institute of Medical Sciences, Ranchi</li>
                   <li>MD in Medicine from All India Institute of Medical Sciences (AIIMS), New Delhi</li>
-                  <li>DM in Neurology from AIIMS, New Delhi</li>
+                  <li>DM in Neurology from A极IIMS, New Delhi</li>
                   <li>Gold Medalist in Neurology during DM training</li>
-                </ul>
-              </div>
-              <div className="space-y-4">
-                <h4 className="text-xl font-semibold text-foreground">Experience</h4>
-                <ul className="list-disc list-inside text-muted-foreground">
-                  <li>Over 10 years of experience in neurology, including training at AIIMS and RIMS</li>
-                  <li>Former Senior Resident at AIIMS, New Delhi</li>
-                  <li>Specializes in stroke, epilepsy, Parkinson&apos;s disease, and migraines</li>
-                  <li>Has been running Neurovision Clinic for the past year, serving patients in Ranchi and nearby regions</li>
                 </ul>
               </div>
               <div className="space-y-4">
@@ -83,18 +76,20 @@ export default function AboutPage() {
 
         {/* Dr. Dibya Prabha Section */}
         <div className="mt-16">
-          <h2 className="text-3xl font-bold text-foreground text-center">Dr. Dibya Prabha</h2>
-          <div className="mt-8 grid gap-8 sm:grid-cols-2">
+          <div className="grid gap-8 sm:grid-cols-2">
+            {/* Image on the Left */}
             <div className="relative h-full rounded-lg overflow-hidden">
               <Image
-                src="/_static/avatars/mickasmt.png"
+                src="/_static/illustrations/dibya.png"
                 alt="Dr. Dibya Prabha"
                 fill
                 className="object-cover"
               />
             </div>
+            {/* Name and Details on the Right */}
             <div className="space-y-6">
-              <p className="text-muted-foreground text-center">MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous</p>
+              <h2 className="text-3xl font-bold text-foreground">Dr. Dibya Prabha</h2>
+              <p className="text-muted-foreground">MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous</p>
               <div className="space-y-4">
                 <h4 className="text-xl font-semibold text-foreground">Education & Training</h4>
                 <ul className="list-disc list-inside text-muted-foreground">
@@ -102,15 +97,6 @@ export default function AboutPage() {
                   <li>MS in Ophthalmology from LVP Eye Institute, Hyderabad</li>
                   <li>Fellowship in Retina & Vitreous from LVP Eye Institute, Hyderabad</li>
                   <li>FICO (Fellow of the International Council of Ophthalmology)</li>
-                </ul>
-              </div>
-              <div className="space-y-4">
-                <h4 className="text-xl font-semibold text-foreground">Experience</h4>
-                <ul className="list-disc list-inside text-muted-foreground">
-                  <li>Over 8 years of experience in ophthalmology, including training at LVP Eye Institute</li>
-                  <li>Former Consultant at LVP Eye Institute, Hyderabad</li>
-                  <li>Specializes in retinal disorders, diabetic retinopathy, and macular degeneration</li>
-                  <li>Has treated hundreds of patients during her MD, DM, and Fellowship years</li>
                 </ul>
               </div>
               <div className="space-y-4">

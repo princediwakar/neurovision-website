@@ -58,7 +58,7 @@
   --card-foreground: oklch(0.15 0.01 260); /* Navy blue for card text */
   --popover: oklch(1 0 0); /* White for popovers */
   --popover-foreground: oklch(0.15 0.01 260); /* Navy blue for popover text */
-  --primary: oklch(0.60 0.18 260); /* Vibrant blue for primary buttons */
+  --primary: oklch(0.55 0.22 260); /* Sharper, vibrant blue for primary buttons */
   --primary-foreground: oklch(0.98 0 0); /* White for primary text */
   --secondary: oklch(0.95 0.005 240); /* Light gray for secondary elements */
   --secondary-foreground: oklch(0.30 0.02 260); /* Mid-gray for secondary text */
@@ -69,7 +69,7 @@
   --destructive: oklch(0.60 0.20 20); /* Soft red for destructive actions */
   --border: oklch(0.90 0.005 240); /* Light gray for borders */
   --input: oklch(0.90 0.005 240); /* Light gray for inputs */
-  --ring: oklch(0.60 0.18 260); /* Blue for focus rings */
+  --ring: oklch(0.55 0.22 260); /* Sharper blue for focus rings */
   --chart-1: oklch(0.646 0.222 41.116); /* Teal for chart 1 */
   --chart-2: oklch(0.6 0.118 184.704); /* Blue for chart 2 */
   --chart-3: oklch(0.398 0.07 227.392); /* Purple for chart 3 */
@@ -77,12 +77,12 @@
   --chart-5: oklch(0.769 0.188 70.08); /* Yellow for chart 5 */
   --sidebar: oklch(0.98 0.005 240); /* Off-white for sidebar */
   --sidebar-foreground: oklch(0.15 0.01 260); /* Navy blue for sidebar text */
-  --sidebar-primary: oklch(0.60 0.18 260); /* Blue for sidebar primary */
+  --sidebar-primary: oklch(0.55 0.22 260); /* Sharper blue for sidebar primary */
   --sidebar-primary-foreground: oklch(0.98 0 0); /* White for sidebar primary text */
   --sidebar-accent: oklch(0.95 0.005 240); /* Light gray for sidebar accents */
   --sidebar-accent-foreground: oklch(0.30 0.02 260); /* Mid-gray for sidebar accent text */
   --sidebar-border: oklch(0.90 0.005 240); /* Light gray for sidebar borders */
-  --sidebar-ring: oklch(0.60 0.18 260); /* Blue for sidebar focus rings */
+  --sidebar-ring: oklch(0.55 0.22 260); /* Sharper blue for sidebar focus rings */
 }
 
 /* Line 83: Dark mode variables */
@@ -93,7 +93,7 @@
   --card-foreground: oklch(0.95 0.005 240); /* Off-white for dark mode card text */
   --popover: oklch(0.25 0.01 260); /* Dark navy for dark mode popovers */
   --popover-foreground: oklch(0.95 0.005 240); /* Off-white for dark mode popover text */
-  --primary: oklch(0.70 0.18 260); /* Lighter blue for dark mode primary buttons */
+  --primary: oklch(0.65 0.22 260); /* Sharper, vivid blue for dark mode primary buttons */
   --primary-foreground: oklch(0.98 0 0); /* White for dark mode primary text */
   --secondary: oklch(0.30 0.01 260); /* Dark gray for dark mode secondary */
   --secondary-foreground: oklch(0.90 0.005 240); /* Light gray for dark mode secondary text */
@@ -104,7 +104,7 @@
   --destructive: oklch(0.65 0.20 20); /* Soft red for dark mode destructive */
   --border: oklch(0.35 0.01 260); /* Mid-gray for dark mode borders */
   --input: oklch(0.35 0.01 260); /* Mid-gray for dark mode inputs */
-  --ring: oklch(0.70 0.18 260); /* Blue for dark mode focus rings */
+  --ring: oklch(0.65 0.22 260); /* Sharper blue for dark mode focus rings */
   --chart-1: oklch(0.488 0.243 264.376); /* Teal for dark mode chart 1 */
   --chart-2: oklch(0.696 0.17 162.48); /* Blue for dark mode chart 2 */
   --chart-3: oklch(0.769 0.188 70.08); /* Purple for dark mode chart 3 */
@@ -112,12 +112,12 @@
   --chart-5: oklch(0.645 0.246 16.439); /* Yellow for dark mode chart 5 */
   --sidebar: oklch(0.25 0.01 260); /* Dark navy for dark mode sidebar */
   --sidebar-foreground: oklch(0.95 0.005 240); /* Off-white for dark mode sidebar text */
-  --sidebar-primary: oklch(0.70 0.18 260); /* Blue for dark mode sidebar primary */
+  --sidebar-primary: oklch(0.65 0.22 260); /* Sharper blue for dark mode sidebar primary */
   --sidebar-primary-foreground: oklch(0.98 0 0); /* White for dark mode sidebar primary text */
   --sidebar-accent: oklch(0.30 0.01 260); /* Dark gray for dark mode sidebar accents */
   --sidebar-accent-foreground: oklch(0.90 0.005 240); /* Light gray for dark mode sidebar accent text */
   --sidebar-border: oklch(0.35 0.01 260); /* Mid-gray for dark mode sidebar borders */
-  --sidebar-ring: oklch(0.70 0.18 260); /* Blue for dark mode sidebar focus rings */
+  --sidebar-ring: oklch(0.65 0.22 260); /* Sharper blue for dark mode sidebar focus rings */
 }
 
 /* Line 120: Base layer for global styles */
