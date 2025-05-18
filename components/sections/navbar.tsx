@@ -60,6 +60,9 @@ export const Navbar = () => {
               <Link href="/services" className="text-sm font-medium hover:text-primary transition-colors">
                 Services
               </Link>
+              <Link href="/learn" className="text-sm font-medium hover:text-primary transition-colors">
+                Learn
+              </Link>
             </nav>
             <BookAppointmentBtn buttonText="Consult with Us" />
           </div>

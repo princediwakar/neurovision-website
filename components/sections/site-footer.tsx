@@ -11,7 +11,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
         { title: "Home", href: "/" },
         { title: "About", href: "/about" },
         { title: "Services", href: "/services" },
-        // { title: "Contact", href: "/contact" },
+        { title: "Learn", href: "/learn" },
       ],
     },
     {
@@ -55,14 +55,14 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
             Neurovision Clinic
           </h3>
           <p className="mt-2 text-sm text-muted-foreground">
-            <a
+            <Link
               href="https://maps.app.goo.gl/PD9U5XX71NtYhjDFA"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-primary transition-colors"
             >
               1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217
-            </a>
+            </Link>
           </p>
           <p className="mt-2 text-sm text-muted-foreground">
             Phone: <a href="tel:+919955707207" className="hover:text-primary transition-colors">+91 99557 07207</a>
