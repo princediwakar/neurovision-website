@@ -1,4 +1,6 @@
 import CTA from '@/components/sections/cta';
+import MaxWidthWrapper from '@/components/shared/max-width-wrapper';
+import { PageHeader } from '@/components/shared/page-header'; // Import the HeaderSection
 
 export default function VideosPage() {
   // Neurology videos by Dr. Yuvraj Lahre
@@ -16,20 +18,18 @@ export default function VideosPage() {
   ];
 
   return (
-    <div className="bg-background text-foreground min极h-screen">
-      {/* Header Section */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8 text-center">
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">
-          Learning Resources
-        </h1>
-        <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
-          Explore insightful videos on brain, spine, nerve, and eye health from Dr. Yuvraj Lahre and Dr. Dibya Prabha, Neurovision Clinic’s expert specialists.
-        </p>
-      </section>
-
+    <section className="bg-background">
+      {/* Hero Section */}
+      <MaxWidthWrapper className="py-12 sm:py-16 lg:py-20">      
+        {/* Header Section */}
+      <PageHeader
+        label="Learning Resources"
+        title="Insights from Our Experts"
+        subtitle="Explore insightful videos on brain, spine, nerve, and eye health from Dr. Yuvraj Lahre and Dr. Dibya Prabha, Neurovision Clinic’s expert specialists."
+      />
 
       {/* Neurology Videos Section */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8">
+      <section className="py-12">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl font-bold mb-8">Neurology Videos by Dr. Yuvraj Lahre</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -113,6 +113,7 @@ export default function VideosPage() {
       </section>
       {/* CTA Section */}
       <CTA />
-    </div>
+      </MaxWidthWrapper>
+      </section>
   );
 }

@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
-import { HeaderSection } from "@/components/shared/page-header";
+import { PageHeader } from "@/components/shared/page-header";
 import { Icons } from "@/components/shared/icons";
 import CTA from "@/components/sections/cta";
 
@@ -90,7 +90,7 @@ export default function NeurologyPage() {
   return (
     <section className="bg-background py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
-        <HeaderSection
+        <PageHeader
           label="Neurology Services"
           title="Expert Care for Brain, Spine, and Nerve Conditions"
           subtitle="At Neurovision Clinic, we provide advanced neurology services to diagnose and treat a wide range of neurological disorders, serving patients from Ranchi, Jharkhand, and beyond."

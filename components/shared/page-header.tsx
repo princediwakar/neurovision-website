@@ -1,18 +1,19 @@
 import Image from "next/image";
 
-interface HeaderSectionProps {
+interface PageHeaderProps {
   label: string;
   title: string;
   subtitle: string;
 }
 
-export const HeaderSection = ({ label, title, subtitle }: HeaderSectionProps) => {
+// ... existing code ...
+export const PageHeader = ({ label, title, subtitle }: PageHeaderProps) => {
   return (
-    <div className="relative h-[400px] sm:h-[500px] flex items-center justify-center text-center rounded-2xl overflow-hidden">
+    <div className="relative h-[250px] sm:h-[300px] flex items-center justify-center text-center rounded-2xl overflow-hidden"> {/* Reduced height */}
       {/* Background Image */}
       <Image
-              src="/_static/illustrations/clinic.jpg"
-              alt="Neurovision Clinic"
+        src="/_static/illustrations/clinic.jpg"
+        alt="Neurovision Clinic"
         fill
         className="object-cover"
       />

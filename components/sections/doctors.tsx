@@ -1,7 +1,7 @@
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import Image from "next/image";
-import { HeaderSection } from "../shared/header-section";
 import BookAppointmentBtn from "../BookAppointmentBtn";
+import { HeaderSection } from "../shared/header-section";
 
 export default function MeetTheDoctors() {
   const doctors = [

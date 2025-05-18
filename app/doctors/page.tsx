@@ -1,5 +1,5 @@
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
-import { HeaderSection } from "@/components/shared/page-header";
+import { PageHeader } from "@/components/shared/page-header";
 import Image from "next/image";
 import CTA from "@/components/sections/cta";
 
@@ -8,12 +8,11 @@ export default function AboutPage() {
     <section className="bg-background">
       {/* Hero Section */}
       <MaxWidthWrapper className="py-12 sm:py-16 lg:py-20">
-        <HeaderSection
-          label="About Us"
-          title="Welcome to Neurovision Clinic"
-          subtitle="Your trusted partner in neurology and ophthalmology care in Ranchi, Jharkhand."
-        />
-
+      <PageHeader
+          label="Our Specialists"
+          title="Meet the Doctors"
+          subtitle="Our specialists provide advanced care for brain, eye, spine, and nerve conditions, helping patients across Jharkhand, Bihar, West Bengal, and Chhattisgarh live healthier."
+          />
         {/* Mission Section */}
         <div className="mt-12 grid gap-8 sm:grid-cols-2">
           <div className="space-y-6">

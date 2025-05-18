@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
-import { HeaderSection } from "@/components/shared/page-header";
+import { PageHeader } from "@/components/shared/page-header";
 import { Icons } from "@/components/shared/icons";
 import CTA from "@/components/sections/cta";
 
@@ -170,7 +170,7 @@ export default function OphthalmologyPage() {
   return (
     <section className="bg-background py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
-        <HeaderSection
+        <PageHeader
           label="Ophthalmology Services"
           title="Expert Care for Eye Conditions"
           subtitle="At Neurovision Clinic, we provide advanced ophthalmology services to diagnose and treat a wide range of eye disorders, serving patients from Ranchi, Jharkhand, and beyond."

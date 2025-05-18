@@ -1,5 +1,3 @@
-import React from "react";
-
 interface HeaderSectionProps {
   label: string;
   title: string;
