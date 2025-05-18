@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     siteName: "Neurovision Clinic",
     images: [
       {
-        url: `${process.env.NEXT_PUBLIC_BASE_URL}/api/og?type=home`,
+        url: `${process.env.NEXT_PUBLIC_BASE_URL}/_static/illustrations/hero1.jpg`,
         width: 1200,
         height: 630,
       },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       "Neurovision Clinic offers world-class neurology and ophthalmology care in Ranchi, Jharkhand. Book your appointment today for expert brain, spine, and eye care.",
     images: [
-      `${process.env.NEXT_PUBLIC_BASE_URL}/api/og?type=home`,
+      `${process.env.NEXT_PUBLIC_BASE_URL}/_static/illustrations/hero1.jpg`,
     ],
   },
 };
