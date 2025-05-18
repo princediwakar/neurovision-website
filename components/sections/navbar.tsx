@@ -33,17 +33,8 @@ export const Navbar = () => {
 
           {/* Mobile Menu Overlay */}
           {isOpen && (
-            <div className="fixed inset-0 h-screen w-screen bg-white/95 backdrop-blur-lg lg:hidden z-10">
+            <div className="fixed inset-0 h-screen w-screen bg-secondary backdrop-blur-lg lg:hidden z-10">
               <div className="flex flex-col items-center justify-center h-full space-y-6">
-                {/* Close Button */}
-                <button
-                  onClick={() => setIsOpen(false)}
-                  className="absolute top-4 right-4 p-2 rounded-md hover:bg-primary/10 transition-colors"
-                  aria-label="Close menu"
-                >
-                  <Icons.x className="h-6 w-6 text-foreground" aria-hidden="true" />
-                </button>
-
                 {/* Navigation Links (Mobile) */}
                 <Link href="/about" className="text-xl font-medium hover:text-primary transition-colors" onClick={() => setIsOpen(false)}>
                   About
