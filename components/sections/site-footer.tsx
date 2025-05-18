@@ -1,0 +1,81 @@
+import * as React from "react";
+import Link from "next/link";
+import { cn } from "@/lib/utils";
+import { ThemeToggle } from "../ThemeToggle";
+
+export default function SiteFooter({ className }: React.HTMLAttributes<HTMLElement>) {
+  const footerLinks = [
+    {
+      title: "Quick Links",
+      items: [
+        { title: "Home", href: "/" },
+        { title: "About", href: "/about" },
+        { title: "Services", href: "/services" },
+        // { title: "Contact", href: "/contact" },
+      ],
+    },
+    {
+      title: "Legal",
+      items: [
+        { title: "Privacy Policy", href: "/privacy" },
+        { title: "Terms of Service", href: "/terms" },
+      ],
+    },
+  ];
+
+  return (
+    <footer
+      className={cn(
+        "border-t bg-background border-border", // layout → colors → borders
+        className
+      )}
+    >
+      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-1 gap-8 py-14 sm:grid-cols-2 md:grid-cols-4">
+        {footerLinks.map((section) => (
+          <div key={section.title}>
+            <span className="text-sm font-semibold text-foreground">
+              {section.title}
+            </span>
+            <ul className="mt-4 list-inside space-y-3">
+              {section.items?.map((link) => (
+                <li key={link.title}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-muted-foreground transition-all hover:underline hover:text-primary" // typography → colors → transitions → interactivity
+                  >
+                    {link.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <div className="col-span-1 sm:col-span-2 md:col-span-2"> {/* layout */}
+          <h3 className="text-sm font-semibold text-foreground">
+            Neurovision Clinic
+          </h3>
+          <p className="mt-2 text-sm text-muted-foreground">
+          1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217
+          </p>
+          <p className="mt-2 text-sm text-muted-foreground">
+          Phone: +91 8983229469
+          </p>
+          <p className="mt-2 text-sm text-muted-foreground">
+          Email: hello@neurovision.app
+          </p>
+        </div>
+      </div>
+
+      <div className="py-6 border-t border-border"> {/* spacing → borders */}
+        <div className="container max-w-5xl mx-auto px-4 flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
+          <p className="text-sm text-center text-muted-foreground sm:text-left">
+            © {new Date().getFullYear()} Neurovision Clinic, Ranchi.
+          </p>
+          <div className="flex items-center gap-4">
+          <ThemeToggle />
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
