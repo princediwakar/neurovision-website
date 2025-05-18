@@ -1,5 +1,4 @@
 import CTA from '@/components/sections/cta';
-import Link from 'next/link';
 
 export default function VideosPage() {
   // Neurology videos by Dr. Yuvraj Lahre
