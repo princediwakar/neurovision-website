@@ -32,7 +32,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <Navbar />
-          <div className="max-w-5xl mx-auto pt-16 px-4">
+          <div className="max-w-5xl mx-auto pt-16 px-6 md:px-12 xl:px-6">
             {children}
           </div>
           <SiteFooter />

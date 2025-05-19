@@ -37,7 +37,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
         className
       )}
     >
-      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-1 gap-8 py-14 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-2 gap-8 py-14 sm:grid-cols-3 lg:grid-cols-5">
         {footerLinks.map((section) => (
           <div key={section.title}>
             <span className="text-sm font-semibold text-foreground">
