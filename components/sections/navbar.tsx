@@ -10,6 +10,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import Image from "next/image";
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -32,6 +33,7 @@ export const Navbar = () => {
           {/* Logo */}
           <div className="relative z-20 w-full flex justify-between lg:w-max">
             <Link href="/" className="flex items-center space-x-2" aria-label="logo">
+              <Image src="/logo.svg" alt="Neurovision Logo" width={36} height={36} />
               <h1 className="text-3xl font-bold">Neurovision</h1>
             </Link>
 
