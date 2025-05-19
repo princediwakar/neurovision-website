@@ -1,5 +1,4 @@
 
-import { Button } from "@/components/ui/button";
 import { Stethoscope } from "lucide-react";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 
