@@ -3,11 +3,11 @@ import { PageHeader } from "@/components/shared/page-header";
 import Image from "next/image";
 import CTA from "@/components/sections/cta";
 
-export default function AboutPage() {
+export default function DoctorsPage() {
   return (
-    <section className="bg-background">
+    <section className="bg-background ">
       {/* Hero Section */}
-      <MaxWidthWrapper className="py-12 sm:py-16 lg:py-20">
+      <MaxWidthWrapper className="py-12 sm:py-16 space-y-24 lg:py-20">
       <PageHeader
           label="Our Specialists"
           title="Meet the Doctors"

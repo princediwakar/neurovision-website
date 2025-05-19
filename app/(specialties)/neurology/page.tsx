@@ -88,9 +88,9 @@ const services = [
 
 export default function NeurologyPage() {
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
-      <MaxWidthWrapper>
-        <PageHeader
+    <section className="bg-background">
+      <MaxWidthWrapper className="py-12 sm:py-16 space-y-24 lg:py-20">
+      <PageHeader
           label="Neurology Services"
           title="Expert Care for Brain, Spine, and Nerve Conditions"
           subtitle="At Neurovision Clinic, we provide advanced neurology services to diagnose and treat a wide range of neurological disorders, serving patients from Ranchi, Jharkhand, and beyond."

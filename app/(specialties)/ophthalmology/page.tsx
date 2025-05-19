@@ -168,9 +168,9 @@ const services = [
 
 export default function OphthalmologyPage() {
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
-      <MaxWidthWrapper>
-        <PageHeader
+    <section className="bg-background">
+      <MaxWidthWrapper className="py-12 sm:py-16 space-y-24 lg:py-20">
+      <PageHeader
           label="Ophthalmology Services"
           title="Expert Care for Eye Conditions"
           subtitle="At Neurovision Clinic, we provide advanced ophthalmology services to diagnose and treat a wide range of eye disorders, serving patients from Ranchi, Jharkhand, and beyond."

@@ -25,7 +25,7 @@ export default function VideosPage() {
       <PageHeader
         label="Learning Resources"
         title="Insights from Our Experts"
-        subtitle="Explore insightful videos on brain, spine, nerve, and eye health from Dr. Yuvraj Lahre and Dr. Dibya Prabha, Neurovision Clinic’s expert specialists."
+        subtitle="Explore insightful videos on brain, spine, nerve, and eye health from Dr. Yuvraj Lahre and Dr. Dibya Prabha, Neurovision Clinic's expert specialists."
       />
 
       {/* Neurology Videos Section */}
@@ -62,7 +62,7 @@ export default function VideosPage() {
               href="https://www.youtube.com/@dr.yuvrajneuro"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md bg-secondary hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md bg-secondary text-secondary-foreground hover:bg-primary hover:text-white transition-colors"
             >
               View All Neurology Videos
             </a>
@@ -71,7 +71,7 @@ export default function VideosPage() {
       </section>
 
       {/* Ophthalmology Videos Section */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8">
+      <section className="py-12 px-4 sm:px-6 space-y-24 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl font-bold mb-8">Ophthalmology Videos by Dr. Dibya Prabha</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -104,7 +104,7 @@ export default function VideosPage() {
               href="https://www.youtube.com/@DrDibyaPrabha"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md bg-secondary hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md bg-secondary text-secondary-foreground hover:bg-primary hover:text-white transition-colors"
             >
               View All Ophthalmology Videos
             </a>
