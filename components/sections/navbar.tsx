@@ -157,8 +157,14 @@ export const Navbar = () => {
               >
                 Resources
               </Link>
+              <Link
+                href="/gallery"
+                className={`text-sm font-medium hover:text-primary transition-colors ${isActive("/resources") ? "text-primary" : ""}`}
+              >
+                Gallery
+              </Link>
             </nav>
-            <BookAppointmentBtn buttonText="Consult with Us" />
+            <BookAppointmentBtn buttonText="Book Appointment" />
           </div>
         </div>
       </nav>

@@ -28,7 +28,7 @@ export default function HeroLanding() {
       <div className="container flex max-w-5xl flex-col items-center gap-6 lg:flex-row lg:gap-8 lg:items-center">
         <div className="space-y-8 lg:w-1/2">
           <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
-            Expert Care for Brain, Eyes, Spine in <span className="text-primary">Ranchi</span>
+            Expert Care for <span className="text-primary">Brain, Eyes & Spine</span> in Ranchi
           </h1>
           <p className="max-w-lg text-base text-muted-foreground sm:text-lg">
             Neurovision’s trusted specialists deliver world-class neurology and ophthalmology care in <strong>Ranchi, Jharkhand</strong>, serving patients from Jharkhand, Bihar, West Bengal, and Chhattisgarh. Book instantly on WhatsApp.
