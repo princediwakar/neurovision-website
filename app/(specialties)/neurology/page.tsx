@@ -139,8 +139,8 @@ export default function NeurologyPage() {
             );
           })}
         </div>
-        <CTA />
       </MaxWidthWrapper>
+        <CTA />
     </section>
   );
 }

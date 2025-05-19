@@ -155,8 +155,8 @@ export default function AboutPage() {
 </div>
 
         {/* Call-to-Action Section */}
-        <CTA />
       </MaxWidthWrapper>
+        <CTA />
     </section>
   );
 }

@@ -112,8 +112,8 @@ export default function VideosPage() {
         </div>
       </section>
       {/* CTA Section */}
-      <CTA />
       </MaxWidthWrapper>
+      <CTA />
       </section>
   );
 }

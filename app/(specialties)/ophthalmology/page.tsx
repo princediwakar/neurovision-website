@@ -219,8 +219,8 @@ export default function OphthalmologyPage() {
             );
           })}
         </div>
-        <CTA />
       </MaxWidthWrapper>
+        <CTA />
     </section>
   );
 }

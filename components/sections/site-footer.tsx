@@ -9,9 +9,15 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
       title: "Quick Links",
       items: [
         { title: "Home", href: "/" },
-        { title: "About", href: "/about" },
-        { title: "Services", href: "/services" },
+        { title: "Doctors", href: "/doctors" },
         { title: "Resources", href: "/resources" },
+      ],
+    },
+    {
+      title: "Departments",
+      items: [
+        { title: "Neurology", href: "/neurology" },
+        { title: "Opthalmology", href: "/ophthalmology" },
       ],
     },
     {
@@ -30,7 +36,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
         className
       )}
     >
-      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-1 gap-8 py-14 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-1 gap-8 py-14 sm:grid-cols-2 lg:grid-cols-5">
         {footerLinks.map((section) => (
           <div key={section.title}>
             <span className="text-sm font-semibold text-foreground">
