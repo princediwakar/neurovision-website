@@ -47,6 +47,9 @@ import {
   XIcon,
   MapPin,
   Mail,
+  Activity,
+  Users,
+  Heart,
 } from "lucide-react";
 
 export type Icon = LucideIcon;
@@ -168,4 +171,7 @@ export const Icons = {
   warning: AlertTriangle,
   mapPin: MapPin,
   mail: Mail,
+  activity: Activity,
+  users: Users,
+  heart: Heart
 };

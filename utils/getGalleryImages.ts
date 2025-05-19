@@ -23,7 +23,7 @@ export async function getGalleryImages() {
   );
 
   // Sort images by creation date (most recent first)
-  images.sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
+  // images.sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
 
   return images;
 }

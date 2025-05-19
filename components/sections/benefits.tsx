@@ -29,7 +29,7 @@ export default function Benefits() {
   return (
     <section className="bg-background py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
-      <HeaderSection
+        <HeaderSection
           label="What We Do"
           title="Why Neurovision Excels"
           subtitle="Our specialists provide advanced care for brain, eye, spine, and nerve conditions, helping patients across Jharkhand, Bihar, West Bengal, and Chhattisgarh live healthier."
@@ -43,9 +43,9 @@ export default function Benefits() {
                 className="group relative col-span-full overflow-hidden rounded-2xl border bg-card p-8 transition-all hover:shadow-lg hover:border-primary/70 sm:col-span-3 lg:col-span-3"
               >
                 <div className="relative">
-                <div className="relative flex size-14 rounded-xl border border-border bg-background shadow-sm transition-all group-hover:rotate-6">
-  <Icon className="relative m-auto size-7 text-primary transition-colors group-hover:text-secondary" />
-</div>
+                  <div className="relative flex size-14 rounded-xl border border-border bg-background shadow-sm transition-all group-hover:rotate-6">
+                    <Icon className="relative m-auto size-7 text-primary transition-colors group-hover:text-secondary" />
+                  </div>
                   <h3 className="mt-6 text-xl font-semibold text-foreground">{strength.title}</h3>
                   <p className="mt-2 text-muted-foreground leading-relaxed">{strength.description}</p>
                 </div>

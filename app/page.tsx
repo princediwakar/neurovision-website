@@ -5,18 +5,22 @@ import Testimonials from '@/components/sections/testimonials'
 import CTA from '@/components/sections/cta'
 import Benefits from '@/components/sections/benefits'
 import FAQSection from '@/components/sections/faq'
-import ClinicMap from '@/components/sections/clinic-map'
+import GalleryCarousel from '@/components/sections/GalleryCarousel'
+import { getGalleryImages } from '@/utils/getGalleryImages'
+import MapAddress from '@/components/sections/map-location'
 
-const HomePage = () => {
+const HomePage = async () => {
+  const images = await getGalleryImages();
   return (
     <div>
       <HeroSection />
       <Services />
       <Doctors />
+      <GalleryCarousel images={images}/>
       <Benefits />
       <Testimonials />
       <FAQSection />
-      <ClinicMap />
+      <MapAddress />
       <CTA />
       {/* <SiteFooter /> */}
     </div>
