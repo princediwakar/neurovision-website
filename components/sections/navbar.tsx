@@ -159,7 +159,7 @@ export const Navbar = () => {
               </Link>
               <Link
                 href="/gallery"
-                className={`text-sm font-medium hover:text-primary transition-colors ${isActive("/resources") ? "text-primary" : ""}`}
+                className={`text-sm font-medium hover:text-primary transition-colors ${isActive("/gallery") ? "text-primary" : ""}`}
               >
                 Gallery
               </Link>
