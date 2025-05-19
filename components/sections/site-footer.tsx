@@ -2,6 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "../ThemeToggle";
+import { Icons } from "../shared/icons";
 
 export default function SiteFooter({ className }: React.HTMLAttributes<HTMLElement>) {
   const footerLinks = [
@@ -60,22 +61,35 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
           <h3 className="text-sm font-semibold text-foreground">
             Neurovision Clinic
           </h3>
-          <p className="mt-2 text-sm text-muted-foreground">
+          <div className="mt-2 flex items-center gap-2">
+            <Icons.mapPin className="h-4 w-4 text-muted-foreground" />
             <Link
               href="https://maps.app.goo.gl/PD9U5XX71NtYhjDFA"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-primary transition-colors"
+              className="text-sm text-muted-foreground hover:text-primary transition-colors"
             >
               1st floor, above DCB Bank, Vikas Sadar, <br />Neori, Ranchi, Jharkhand 835217
             </Link>
-          </p>
-          <p className="mt-2 text-sm text-muted-foreground">
-            Phone: <a href="tel:+919955707207" className="hover:text-primary transition-colors">+91 99557 07207</a>
-          </p>
-          <p className="mt-2 text-sm text-muted-foreground">
-            Email: hello@neurovision.app
-          </p>
+          </div>
+          <div className="mt-2 flex items-center gap-2">
+            <Icons.phone className="h-4 w-4 text-muted-foreground" />
+            <a
+              href="tel:+919955707207"
+              className="text-sm text-muted-foreground hover:text-primary transition-colors"
+            >
+              +91 99557 07207
+            </a>
+          </div>
+          <div className="mt-2 flex items-center gap-2">
+            <Icons.mail className="h-4 w-4 text-muted-foreground" />
+            <a
+              href="mailto:hello@neurovision.app"
+              className="text-sm text-muted-foreground hover:text-primary transition-colors"
+            >
+              hello@neurovision.app
+            </a>
+          </div>
         </div>
       </div>
 

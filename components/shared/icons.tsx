@@ -45,6 +45,8 @@ import {
   ShieldCheckIcon,
   Menu,
   XIcon,
+  MapPin,
+  Mail,
 } from "lucide-react";
 
 export type Icon = LucideIcon;
@@ -164,4 +166,6 @@ export const Icons = {
   ),
   user: User,
   warning: AlertTriangle,
+  mapPin: MapPin,
+  mail: Mail,
 };
