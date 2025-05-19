@@ -11,7 +11,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
         { title: "Home", href: "/" },
         { title: "About", href: "/about" },
         { title: "Services", href: "/services" },
-        { title: "Learn", href: "/learn" },
+        { title: "Resources", href: "/resources" },
       ],
     },
     {
