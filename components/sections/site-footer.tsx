@@ -30,7 +30,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
         className
       )}
     >
-      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-1 gap-8 py-14 sm:grid-cols-2 md:grid-cols-4">
+      <div className="container max-w-5xl mx-auto px-4 grid grid-cols-1 gap-8 py-14 sm:grid-cols-2 lg:grid-cols-4">
         {footerLinks.map((section) => (
           <div key={section.title}>
             <span className="text-sm font-semibold text-foreground">
@@ -50,7 +50,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
             </ul>
           </div>
         ))}
-        <div className="col-span-1 sm:col-span-2 md:col-span-2"> {/* layout */}
+        <div className="col-span-1 sm:col-span-2 lg:col-span-2"> {/* Adjusted column span */}
           <h3 className="text-sm font-semibold text-foreground">
             Neurovision Clinic
           </h3>
@@ -61,7 +61,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
               rel="noopener noreferrer"
               className="hover:text-primary transition-colors"
             >
-              1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217
+              1st floor, above DCB Bank, Vikas Sadar, <br />Neori, Ranchi, Jharkhand 835217
             </Link>
           </p>
           <p className="mt-2 text-sm text-muted-foreground">
