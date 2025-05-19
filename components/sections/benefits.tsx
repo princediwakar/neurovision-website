@@ -1,6 +1,5 @@
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { Icons } from "@/components/shared/icons";
-import BookAppointmentBtn from "../BookAppointmentBtn";
 import { HeaderSection } from "../shared/header-section";
 
 export default function Benefits() {
@@ -54,9 +53,9 @@ export default function Benefits() {
             );
           })}
         </div>
-        <div className="mt-12 text-center">
+        {/* <div className="mt-12 text-center">
           <BookAppointmentBtn />
-        </div>
+        </div> */}
       </MaxWidthWrapper>
     </section>
   );

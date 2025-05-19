@@ -40,7 +40,7 @@ export default function AboutPage() {
             {/* Image on the Left */}
             <div className="relative h-full rounded-lg overflow-hidden">
               <Image
-                src="/_static/illustrations/yuvraj.png"
+                src="/_static/illustrations/yuvraj.jpeg"
                 alt="Dr. Yuvraj Lahre"
                 fill
                 className="object-cover"

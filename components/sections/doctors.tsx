@@ -8,7 +8,7 @@ export default function MeetTheDoctors() {
     {
       name: "Dr. Yuvraj Lahre",
       credentials: "MBBS, MD Medicine (RIMS Ranchi), DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
-      image: "/_static/illustrations/yuvraj.png",
+      image: "/_static/illustrations/yuvraj.jpeg",
       description: "Specializes in neurology, providing expert care for brain, spine, and nerve conditions.",
     },
     {
@@ -31,24 +31,21 @@ export default function MeetTheDoctors() {
           {doctors.map((doctor, index) => (
             <div
               key={index}
-              className="group relative overflow-hidden rounded-2xl border bg-card p-8 transition-all hover:shadow-lg hover:border-primary/70"
+              className="group relative overflow-hidden rounded-2xl border bg-card transition-all hover:shadow-lg hover:border-primary/70"
             >
-              <div className="flex flex-col items-center text-center">
-                {/* Large Circular Profile Image */}
-                <div className="relative size-48 rounded-full border-4 border-primary/10 overflow-hidden">
-                  <Image
-                    src={doctor.image}
-                    alt={doctor.name}
-                    width={192}
-                    height={192}
-                    className="object-cover object-center w-full h-full" // Ensure the image fills the circle and is centered
-                  />
-                </div>
-                {/* Doctor Name (Prominent) */}
-                <h3 className="mt-8 text-3xl font-bold text-foreground">{doctor.name}</h3>
-                {/* Credentials (Secondary) */}
+              {/* Upper Half: Image */}
+              <div className="relative h-72 w-full overflow-hidden">
+                <Image
+                  src={doctor.image}
+                  alt={doctor.name}
+                  fill
+                  className="object-cover object-top"
+                />
+              </div>
+              {/* Lower Half: Details */}
+              <div className="p-6">
+                <h3 className="text-2xl font-bold text-foreground">{doctor.name}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{doctor.credentials}</p>
-                {/* Description (Secondary) */}
                 <p className="mt-4 text-base text-muted-foreground leading-relaxed">{doctor.description}</p>
               </div>
             </div>
