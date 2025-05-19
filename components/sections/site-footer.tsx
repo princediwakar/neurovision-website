@@ -81,10 +81,10 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
           </div>
           <div className="mt-2 flex items-center gap-2">
             <a
-              href="mailto:hello@neurovision.app"
+              href="mailto:hello@neurovisionhospital.com"
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
             >
-              hello@neurovision.app
+              hello@neurovisionhospital.com
             </a>
           </div>
         </div>
