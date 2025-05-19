@@ -5,7 +5,7 @@ import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 
 export default function NotFound() {
   return (
-    <div className="flex flex-col items-center justify-center p-4 bg-background min-h-screen">
+    <div className="flex flex-col items-center justify-center p-4  min-h-screen">
       <div className="max-w-md w-full space-y-6">
         {/* Header */}
         <div className="text-center space-y-3">
@@ -23,9 +23,7 @@ export default function NotFound() {
 
         {/* Navigation */}
         <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
-          <Button variant="outline" asChild className="gap-2">
             <BookAppointmentBtn buttonText="Book a visit today"/>
-          </Button>
         </div>
       </div>
     </div>

@@ -3,7 +3,7 @@ import { patientTestimonials } from "@/config/landing";
 
 export default function Testimonials() {
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
+    <section className=" py-12 sm:py-16 lg:py-20">
       <div className="container flex max-w-6xl flex-col gap-10">
         <HeaderSection
           label="Patient Stories"

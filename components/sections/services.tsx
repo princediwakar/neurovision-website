@@ -7,9 +7,9 @@ export default function Services() {
   const services = [
     {
       title: "Brain Care",
-      description: "Expert diagnosis and treatment for brain conditions, including migraines, epilepsy, stroke, and Parkinson’s disease.",
+      description: "Expert diagnosis and treatment for brain conditions, including migraines, epilepsy, stroke, and Parkinson's disease.",
       icon: "brain",
-      conditions: ["Migraines", "Epilepsy", "Stroke Recovery", "Parkinson’s"],
+      conditions: ["Migraines", "Epilepsy", "Stroke Recovery", "Parkinson's"],
     },
     {
       title: "Eye Care",
@@ -38,7 +38,7 @@ export default function Services() {
   ];
 
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
+    <section className=" py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
         <HeaderSection
           label="What We Do"
@@ -56,11 +56,11 @@ export default function Services() {
               >
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -translate-y-1/2 rounded-full border bg-gradient-to-b from-primary/40 to-card opacity-15 blur-2xl transition-all duration-300 group-hover:-translate-y-1/4 group-hover:opacity-25 dark:from-primary/20 dark:to-card dark:opacity-10 dark:group-hover:opacity-20"
+                  className="absolute inset-0 -translate-y-1/2 rounded-full border bg-gradient-to-b from-primary/20 to-card/10 opacity-20 blur-2xl transition-all duration-300 group-hover:-translate-y-1/4 group-hover:opacity-30 dark:from-primary/10 dark:to-card/5 dark:opacity-15 dark:group-hover:opacity-20"
                 />
                 <div className="relative">
-                <div className="relative flex size-14 rounded-xl border border-border bg-background shadow-sm transition-all group-hover:rotate-6">
-  <Icon className="relative m-auto size-7 text-primary transition-colors group-hover:text-secondary" />
+                <div className="relative flex size-14 rounded-xl border border-border  shadow-sm transition-all group-hover:rotate-6">
+  <Icon className="relative m-auto size-7 text-primary" />
 </div>
                   <h3 className="mt-6 text-xl font-semibold text-foreground">{service.title}</h3>
                   <p className="mt-2 text-muted-foreground leading-relaxed">{service.description}</p>
@@ -90,11 +90,11 @@ export default function Services() {
               >
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 -translate-y-1/2 rounded-full border bg-gradient-to-b from-primary/40 to-card opacity-15 blur-2xl transition-all duration-300 group-hover:-translate-y-1/4 group-hover:opacity-25 dark:from-primary/20 dark:to-card dark:opacity-10 dark:group-hover:opacity-20"
+                  className="absolute inset-0 -translate-y-1/2 rounded-full border bg-gradient-to-b from-primary/20 to-card/10 opacity-20 blur-2xl transition-all duration-300 group-hover:-translate-y-1/4 group-hover:opacity-30 dark:from-primary/10 dark:to-card/5 dark:opacity-15 dark:group-hover:opacity-20"
                 />
                 <div className="relative">
-                  <div className="relative flex size-14 rounded-xl border border-border bg-background shadow-sm transition-all group-hover:rotate-6">
-                    <Icon className="relative m-auto size-7 text-primary transition-colors group-hover:text-secondary" />
+                  <div className="relative flex size-14 rounded-xl border border-border  shadow-sm transition-all group-hover:rotate-6">
+                    <Icon className="relative m-auto size-7 text-primary" />
                   </div>
                   <h3 className="mt-6 text-xl font-semibold text-foreground">{service.title}</h3>
                   <p className="mt-2 text-muted-foreground leading-relaxed">{service.description}</p>
@@ -115,7 +115,7 @@ export default function Services() {
         </div>
         {/* Book Appointment Button */}
         <div className="mt-12 text-center">
-          <BookAppointmentBtn buttonText="Book Appointment" />
+          <BookAppointmentBtn buttonText="Ask any question" />
         </div>
       </MaxWidthWrapper>
     </section>

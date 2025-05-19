@@ -24,7 +24,7 @@ export default function HeroLanding() {
   }, [api]);
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-background">
+    <section className="py-12 sm:py-16 lg:py-20 ">
       <div className="container flex max-w-5xl flex-col items-center gap-6 lg:flex-row lg:gap-8 lg:items-center">
         <div className="space-y-8 lg:w-1/2">
           <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
@@ -37,7 +37,7 @@ export default function HeroLanding() {
             Trusted Across the Region | Board-Certified Specialists
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
-            <BookAppointmentBtn />
+            <BookAppointmentBtn buttonText="Book Appointment"/>
           </div>
         </div>
         <div className="w-full max-w-md lg:w-1/2 lg:max-w-none">

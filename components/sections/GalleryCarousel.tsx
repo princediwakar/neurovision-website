@@ -32,7 +32,7 @@ export default function GalleryCarousel({ images }: GalleryPageProps) {
   }, [api]);
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-background">
+    <section className="py-12 sm:py-16 lg:py-20 ">
       <div className="container max-w-5xl">
         <div className="text-center mb-12">
           <h2 className="text-5xl font-bold text-foreground">Gallery</h2>

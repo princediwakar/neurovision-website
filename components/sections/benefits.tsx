@@ -27,7 +27,7 @@ export default function Benefits() {
   ];
 
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
+    <section className=" py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
         <HeaderSection
           label="What We Do"
@@ -42,9 +42,13 @@ export default function Benefits() {
                 key={index}
                 className="group relative col-span-full overflow-hidden rounded-2xl border bg-card p-8 transition-all hover:shadow-lg hover:border-primary/70 sm:col-span-3 lg:col-span-3"
               >
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 -translate-y-1/2 rounded-full border bg-gradient-to-b from-blue-500/20 to-teal-500/10 opacity-20 blur-2xl transition-all duration-300 group-hover:-translate-y-1/4 group-hover:opacity-30 dark:from-blue-500/10 dark:to-teal-500/5 dark:opacity-15 dark:group-hover:opacity-20"
+                />
                 <div className="relative">
-                  <div className="relative flex size-14 rounded-xl border border-border bg-background shadow-sm transition-all group-hover:rotate-6">
-                    <Icon className="relative m-auto size-7 text-primary transition-colors group-hover:text-secondary" />
+                  <div className="relative flex size-14 rounded-xl border border-border shadow-sm transition-all group-hover:rotate-6">
+                    <Icon className="relative m-auto size-7 text-primary" />
                   </div>
                   <h3 className="mt-6 text-xl font-semibold text-foreground">{strength.title}</h3>
                   <p className="mt-2 text-muted-foreground leading-relaxed">{strength.description}</p>

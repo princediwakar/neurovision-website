@@ -26,7 +26,7 @@ export default function GalleryPage({ images }: GalleryPageProps) {
   };
 
   return (
-    <section className="bg-background">
+    <section className="">
       {/* Page Header and Gallery Content */}
       <MaxWidthWrapper className="py-12 sm:py-16 space-y-24 lg:py-20">
         <PageHeader

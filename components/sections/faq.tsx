@@ -31,7 +31,7 @@ const faqs = [
 
 export default function FAQSection() {
   return (
-    <section className="py-12 bg-background">
+    <section className="py-12 ">
       <MaxWidthWrapper>
         <HeaderSection
           label="FAQs"

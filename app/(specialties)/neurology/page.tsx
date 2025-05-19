@@ -88,7 +88,7 @@ const services = [
 
 export default function NeurologyPage() {
   return (
-    <section className="bg-background">
+    <section className="">
       <MaxWidthWrapper className="py-12 sm:py-16 space-y-24 lg:py-20">
       <PageHeader
           label="Neurology Services"

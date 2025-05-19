@@ -2,7 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "../ThemeToggle";
-import { Icons } from "../shared/icons";
+// import { Icons } from "../shared/icons";
 
 export default function SiteFooter({ className }: React.HTMLAttributes<HTMLElement>) {
   const footerLinks = [
@@ -11,7 +11,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
       items: [
         { title: "Home", href: "/" },
         { title: "Doctors", href: "/doctors" },
-        { title: "Resources", href: "/resources" },
+        { title: "VIdeos", href: "/videos" },
       ],
     },
     {
@@ -33,7 +33,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
   return (
     <footer
       className={cn(
-        "border-t bg-background border-border", // layout → colors → borders
+        "border-t  border-border", // layout → colors → borders
         className
       )}
     >
@@ -61,19 +61,17 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
           <h3 className="text-sm font-semibold text-foreground">
             Neurovision Clinic
           </h3>
-          <div className="mt-2 flex items-center gap-2">
-            <Icons.mapPin className="h-4 w-4 text-muted-foreground" />
+          <div className="mt-2 flex gap-2">
             <Link
               href="https://maps.app.goo.gl/PD9U5XX71NtYhjDFA"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
             >
-              1st floor, above DCB Bank, Vikas Sadar, <br />Neori, Ranchi, Jharkhand 835217
+              1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217
             </Link>
           </div>
           <div className="mt-2 flex items-center gap-2">
-            <Icons.phone className="h-4 w-4 text-muted-foreground" />
             <a
               href="tel:+919955707207"
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
@@ -82,7 +80,6 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
             </a>
           </div>
           <div className="mt-2 flex items-center gap-2">
-            <Icons.mail className="h-4 w-4 text-muted-foreground" />
             <a
               href="mailto:hello@neurovision.app"
               className="text-sm text-muted-foreground hover:text-primary transition-colors"

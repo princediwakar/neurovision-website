@@ -20,7 +20,7 @@ export default function MeetTheDoctors() {
   ];
 
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
+    <section className=" py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
         <HeaderSection
           label="Our Specialists"

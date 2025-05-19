@@ -27,7 +27,7 @@ export default function WhyNeurovisionExcels() {
   ];
 
   return (
-    <section className="bg-background py-12 sm:py-16 lg:py-20">
+    <section className=" py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
         <h2 className="text-center font-heading text-2xl text-foreground md:text-4xl lg:text-[40px] mb-12">
           Why Neurovision Excels
@@ -41,7 +41,7 @@ export default function WhyNeurovisionExcels() {
                 className="group relative overflow-hidden rounded-2xl border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/70"
               >
                 <div className="relative">
-                  <div className="relative flex size-14 rounded-xl border border-border bg-background shadow-sm transition-all group-hover:rotate-6">
+                  <div className="relative flex size-14 rounded-xl border border-border  shadow-sm transition-all group-hover:rotate-6">
                     <Icon className="relative m-auto size-7 text-primary transition-colors group-hover:text-secondary" />
                   </div>
                   <h3 className="mt-6 text-xl font-semibold text-foreground">{strength.title}</h3>
