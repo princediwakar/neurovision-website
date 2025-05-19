@@ -25,6 +25,13 @@ export default function HeroLanding() {
 
   return (
     <section className="py-12 sm:py-16 lg:py-20 ">
+      <div
+				aria-hidden="true"
+				className="absolute inset-0 grid grid-cols-2 -space-x-52 opacity-40 dark:opacity-20"
+			>
+				<div className="blur-[106px] h-56 bg-gradient-to-br from-blue-500 to-green-400 dark:from-blue-800"></div>
+				<div className="blur-[106px] h-32 bg-gradient-to-r from-yellow-400 to-orange-500 dark:to-yellow-600"></div>
+			</div>
       <div className="container flex max-w-5xl flex-col items-center gap-6 lg:flex-row lg:gap-8 lg:items-center">
         <div className="space-y-8 lg:w-1/2">
           <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
