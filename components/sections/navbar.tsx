@@ -59,7 +59,7 @@ export const Navbar = () => {
                 <div className="w-full flex flex-col items-center">
                   <button
                     onClick={() => setIsDepartmentsOpen(!isDepartmentsOpen)}
-                    className={`text-xl font-medium hover:text-primary transition-colors ${isDepartmentsActive() ? "text-primary" : ""}`}
+                    className={`flex items-center gap-2 text-xl font-medium hover:text-primary transition-colors ${isDepartmentsActive() ? "text-primary" : ""}`}
                   >
                     Departments
                     <Icons.chevronDown className={`h-4 w-4 transition-transform ${isDepartmentsOpen ? "rotate-180" : ""}`} />
