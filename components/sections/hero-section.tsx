@@ -18,7 +18,7 @@ export default function HeroLanding() {
 
     const interval = setInterval(() => {
       api.scrollNext();
-    }, 4500); // Change slide every 3 seconds
+    }, 4500); // Change slide every 4.5 seconds
 
     return () => clearInterval(interval);
   }, [api]);

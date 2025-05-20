@@ -2,6 +2,8 @@
 import { Carousel, CarouselContent, CarouselItem, CarouselApi, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
 
 // Define the type for the image object
 interface ImageType {
@@ -68,6 +70,13 @@ export default function GalleryCarousel({ images }: GalleryPageProps) {
           <CarouselPrevious />
           <CarouselNext />
         </Carousel>
+        <div className="flex justify-center mt-8">
+          <Link href="/gallery">
+            <Button variant="outline" className="text-lg px-8 py-6 rounded-4xl cursor-pointer">
+              View All Images
+            </Button>
+          </Link>
+        </div>
       </div>
     </section>
   );
