@@ -23,6 +23,9 @@ interface GalleryPageProps {
 export default function GalleryCarousel({ images }: GalleryPageProps) {
   const [api, setApi] = useState<CarouselApi>();
 
+  // Sort images by createdAt descending (latest first)
+  const sortedImages = [...images].sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
+
   useEffect(() => {
     if (!api) return;
 
@@ -51,7 +54,7 @@ export default function GalleryCarousel({ images }: GalleryPageProps) {
           className="w-full"
         >
           <CarouselContent>
-            {images.map((image, index) => (
+            {sortedImages.map((image, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="relative h-[400px]">
                   <Image

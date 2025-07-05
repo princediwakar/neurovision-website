@@ -21,6 +21,9 @@ interface GalleryPageProps {
 export default function GalleryPage({ images }: GalleryPageProps) {
   const [visibleImages, setVisibleImages] = useState(6); // Initially show 6 images
 
+  // Sort images by createdAt descending (latest first)
+  const sortedImages = [...images].sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
+
   const loadMoreImages = () => {
     setVisibleImages((prev) => prev + 6); // Load 6 more images
   };
@@ -37,7 +40,7 @@ export default function GalleryPage({ images }: GalleryPageProps) {
 
         {/* Gallery Content */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          {images.slice(0, visibleImages).map((image, index) => (
+          {sortedImages.slice(0, visibleImages).map((image, index) => (
             <div
               key={index}
               className="relative rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
@@ -54,7 +57,7 @@ export default function GalleryPage({ images }: GalleryPageProps) {
             </div>
           ))}
         </div>
-        {visibleImages < images.length && (
+        {visibleImages < sortedImages.length && (
           <div className="flex justify-center mt-12">
             <button
               onClick={loadMoreImages}
