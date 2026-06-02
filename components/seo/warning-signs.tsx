@@ -1,0 +1,20 @@
+export default function WarningSigns({ items, title }: { items: string[]; title: string }) {
+  if (items.length === 0) return null;
+  return (
+    <section className="bg-amber-50 border-t border-b border-amber-200 py-10">
+      <div className="max-w-4xl mx-auto px-4">
+        <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
+          <span>⚠️</span> {title}
+        </h2>
+        <ul className="space-y-2">
+          {items.map((item, i) => (
+            <li key={i} className="flex items-start gap-3">
+              <span className="text-amber-600 font-bold mt-0.5 shrink-0">!</span>
+              <span className="text-gray-700">{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
