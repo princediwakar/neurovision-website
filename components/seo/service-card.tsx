@@ -4,12 +4,12 @@ export default function ServiceCard({
   service: { name: string; description: string; icon: string };
 }) {
   return (
-    <div className="p-5 bg-white border border-gray-200 rounded-lg hover:shadow-md transition-all">
+    <div className="p-5 bg-card border border-border rounded-lg hover:shadow-md transition-all">
       <div className="flex items-center gap-3 mb-3">
         <span className="text-2xl">{getIcon(service.icon)}</span>
-        <h3 className="font-semibold text-gray-900">{service.name}</h3>
+        <h3 className="font-semibold text-foreground">{service.name}</h3>
       </div>
-      <p className="text-gray-600 text-sm leading-relaxed">{service.description}</p>
+      <p className="text-muted-foreground text-sm leading-relaxed">{service.description}</p>
     </div>
   );
 }

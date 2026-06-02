@@ -6,12 +6,12 @@ export default function ConditionCard({
   return (
     <a
       href={`/${condition.slug}`}
-      className="block p-5 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all group"
+      className="block p-5 bg-card border border-border rounded-lg hover:border-primary/40 hover:shadow-md transition-all group"
     >
-      <h3 className="font-semibold text-blue-800 group-hover:text-blue-600 transition-colors mb-2">
+      <h3 className="font-semibold text-primary group-hover:text-primary transition-colors mb-2">
         {condition.name}
       </h3>
-      <p className="text-gray-600 text-sm leading-relaxed">{condition.description}</p>
+      <p className="text-muted-foreground text-sm leading-relaxed">{condition.description}</p>
     </a>
   );
 }

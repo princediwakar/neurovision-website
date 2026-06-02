@@ -4,10 +4,10 @@ export const locationPages: LocationSeoPage[] = [
   {
     slug: "neurologist-in-jamshedpur",
     category: "location",
-    title: "Neurologist in Jamshedpur",
-    metaTitle: "Best Neurologist in Jamshedpur | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
+    title: "Neurology Care Near Jamshedpur",
+    metaTitle: "Neurology Care Near Jamshedpur | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
     metaDescription:
-      "Looking for the best neurologist in Jamshedpur? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, at Neurovision Clinic Ranchi provides expert care for migraines, epilepsy, stroke, and all neurological conditions. Just ~130 km from Jamshedpur.",
+      "Need neurology care near Jamshedpur? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, at Neurovision Clinic Ranchi provides expert care for migraines, epilepsy, stroke, and all neurological conditions. Just ~130 km from Jamshedpur.",
     keywords: [
       "neurologist in Jamshedpur",
       "best neurologist Jamshedpur",
@@ -20,7 +20,7 @@ export const locationPages: LocationSeoPage[] = [
     ],
     hero: {
       label: "Neurology Care Near Jamshedpur",
-      title: "Expert Neurologist Serving Jamshedpur",
+      title: "Expert Neurology Care Near Jamshedpur",
       subtitle:
         "Access advanced neurological care just ~130 km from Jamshedpur. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, provides comprehensive brain, nerve, and spine care at Neurovision Clinic, Ranchi.",
     },
@@ -81,10 +81,10 @@ export const locationPages: LocationSeoPage[] = [
   {
     slug: "neurologist-in-dhanbad",
     category: "location",
-    title: "Neurologist in Dhanbad",
-    metaTitle: "Best Neurologist in Dhanbad | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
+    title: "Neurology Care Near Dhanbad",
+    metaTitle: "Neurology Care Near Dhanbad | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
     metaDescription:
-      "Looking for a trusted neurologist near Dhanbad? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), at Neurovision Clinic Ranchi treats migraines, epilepsy, stroke, Parkinson's, and all neurological disorders. About 160 km from Dhanbad.",
+      "Need neurology care near Dhanbad? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), at Neurovision Clinic Ranchi treats migraines, epilepsy, stroke, Parkinson's, and all neurological disorders. About 160 km from Dhanbad.",
     keywords: [
       "neurologist in Dhanbad",
       "best neurologist Dhanbad",
@@ -97,7 +97,7 @@ export const locationPages: LocationSeoPage[] = [
     ],
     hero: {
       label: "Neurology Care Near Dhanbad",
-      title: "Expert Neurologist Serving Dhanbad",
+      title: "Expert Neurology Care Near Dhanbad",
       subtitle:
         "Get access to advanced neurology care just ~160 km from Dhanbad. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), provides world-class diagnosis and treatment for all brain, nerve, and spine conditions at Neurovision Clinic, Ranchi.",
     },
@@ -159,10 +159,10 @@ export const locationPages: LocationSeoPage[] = [
   {
     slug: "neurologist-in-bokaro",
     category: "location",
-    title: "Neurologist in Bokaro",
-    metaTitle: "Best Neurologist in Bokaro | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
+    title: "Neurology Care Near Bokaro",
+    metaTitle: "Neurology Care Near Bokaro | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
     metaDescription:
-      "Need a neurologist near Bokaro Steel City? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), provides expert neurology care for migraines, epilepsy, stroke, and nerve disorders at Neurovision Clinic Ranchi, just ~110 km from Bokaro.",
+      "Need neurology care near Bokaro Steel City? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), provides expert neurology care for migraines, epilepsy, stroke, and nerve disorders at Neurovision Clinic Ranchi, just ~110 km from Bokaro.",
     keywords: [
       "neurologist in Bokaro",
       "best neurologist Bokaro",
@@ -175,7 +175,7 @@ export const locationPages: LocationSeoPage[] = [
     ],
     hero: {
       label: "Neurology Care Near Bokaro",
-      title: "Expert Neurologist Serving Bokaro",
+      title: "Expert Neurology Care Near Bokaro",
       subtitle:
         "Compassionate and advanced neurological care just ~110 km from Bokaro Steel City. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), delivers precise diagnosis and treatment for all neurological conditions at Neurovision Clinic, Ranchi.",
     },
@@ -237,10 +237,10 @@ export const locationPages: LocationSeoPage[] = [
   {
     slug: "eye-doctor-in-jamshedpur",
     category: "location",
-    title: "Eye Doctor in Jamshedpur",
-    metaTitle: "Best Eye Doctor in Jamshedpur | Dr. Dibya Prabha | Neurovision Clinic Ranchi",
+    title: "Eye Care Near Jamshedpur",
+    metaTitle: "Eye Care Near Jamshedpur | Dr. Dibya Prabha | Neurovision Clinic Ranchi",
     metaDescription:
-      "Looking for the best eye doctor near Jamshedpur? Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute), at Neurovision Clinic Ranchi provides expert retinal care, cataract surgery, and comprehensive eye treatments.",
+      "Need eye care near Jamshedpur? Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute), at Neurovision Clinic Ranchi provides expert retinal care, cataract surgery, and comprehensive eye treatments.",
     keywords: [
       "eye doctor in Jamshedpur",
       "best eye doctor Jamshedpur",
@@ -253,7 +253,7 @@ export const locationPages: LocationSeoPage[] = [
     ],
     hero: {
       label: "Eye Care Near Jamshedpur",
-      title: "Expert Eye Doctor Serving Jamshedpur",
+      title: "Expert Eye Care Near Jamshedpur",
       subtitle:
         "Advanced retinal and ophthalmic care just ~130 km from Jamshedpur. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care at Neurovision Clinic, Ranchi.",
     },
@@ -316,10 +316,10 @@ export const locationPages: LocationSeoPage[] = [
   {
     slug: "eye-doctor-in-dhanbad",
     category: "location",
-    title: "Eye Doctor in Dhanbad",
-    metaTitle: "Best Eye Doctor in Dhanbad | Dr. Dibya Prabha | Neurovision Clinic Ranchi",
+    title: "Eye Care Near Dhanbad",
+    metaTitle: "Eye Care Near Dhanbad | Dr. Dibya Prabha | Neurovision Clinic Ranchi",
     metaDescription:
-      "Looking for a trusted eye doctor near Dhanbad? Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute), at Neurovision Clinic Ranchi provides advanced retinal care, cataract surgery, and comprehensive eye treatments. ~160 km from Dhanbad.",
+      "Need eye care near Dhanbad? Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute), at Neurovision Clinic Ranchi provides advanced retinal care, cataract surgery, and comprehensive eye treatments. ~160 km from Dhanbad.",
     keywords: [
       "eye doctor in Dhanbad",
       "best eye doctor Dhanbad",
@@ -332,7 +332,7 @@ export const locationPages: LocationSeoPage[] = [
     ],
     hero: {
       label: "Eye Care Near Dhanbad",
-      title: "Expert Eye Doctor Serving Dhanbad",
+      title: "Expert Eye Care Near Dhanbad",
       subtitle:
         "Receive advanced retinal and ophthalmic care just ~160 km from Dhanbad. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), delivers comprehensive eye care at Neurovision Clinic, Ranchi.",
     },
@@ -394,10 +394,10 @@ export const locationPages: LocationSeoPage[] = [
   {
     slug: "neurologist-in-patna",
     category: "location",
-    title: "Neurologist in Patna",
-    metaTitle: "Best Neurologist in Patna | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
+    title: "Neurology Care Near Patna",
+    metaTitle: "Neurology Care Near Patna | Dr. Yuvraj Lahre | Neurovision Clinic Ranchi",
     metaDescription:
-      "Looking for an AIIMS-trained neurologist near Patna? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, at Neurovision Clinic Ranchi provides expert care for epilepsy, stroke, migraines, and all neurological disorders. Patients across Bihar trust his expertise.",
+      "Need neurology care near Patna? Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, at Neurovision Clinic Ranchi provides expert care for epilepsy, stroke, migraines, and all neurological disorders. Patients across Bihar trust his expertise.",
     keywords: [
       "neurologist in Patna",
       "best neurologist Patna",
@@ -410,7 +410,7 @@ export const locationPages: LocationSeoPage[] = [
     ],
     hero: {
       label: "Neurology Care Near Patna",
-      title: "Expert Neurologist Serving Patna & Bihar",
+      title: "Expert Neurology Care Near Patna",
       subtitle:
         "Travel from Patna for world-class neurological care. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, provides specialized diagnosis and treatment for all brain, nerve, and spine conditions at Neurovision Clinic, Ranchi.",
     },
@@ -544,6 +544,22 @@ export const locationPages: LocationSeoPage[] = [
     ],
     servingRegions: [
       "Ranchi",
+      "Bariatu",
+      "Morabadi",
+      "Kanke",
+      "Lalpur",
+      "Doranda",
+      "Upper Bazar",
+      "Mesra",
+      "Hinoo",
+      "Dhurwa",
+      "Harmu",
+      "Argora",
+      "Ashok Nagar",
+      "Ratu",
+      "Namkum",
+      "Hatia",
+      "Neori",
       "Jamshedpur",
       "Dhanbad",
       "Bokaro",
@@ -552,6 +568,13 @@ export const locationPages: LocationSeoPage[] = [
       "Gumla",
       "Lohardaga",
       "Khunti",
+      "Latehar",
+      "Seraikela",
+      "Chaibasa",
+      "Chatra",
+      "Simdega",
+      "Koderma",
+      "Palamu",
     ],
   },
   {
@@ -627,6 +650,22 @@ export const locationPages: LocationSeoPage[] = [
     ],
     servingRegions: [
       "Ranchi",
+      "Bariatu",
+      "Morabadi",
+      "Kanke",
+      "Lalpur",
+      "Doranda",
+      "Upper Bazar",
+      "Mesra",
+      "Hinoo",
+      "Dhurwa",
+      "Harmu",
+      "Argora",
+      "Ashok Nagar",
+      "Ratu",
+      "Namkum",
+      "Hatia",
+      "Neori",
       "Jamshedpur",
       "Dhanbad",
       "Bokaro",
@@ -636,6 +675,12 @@ export const locationPages: LocationSeoPage[] = [
       "Simdega",
       "Lohardaga",
       "Khunti",
+      "Latehar",
+      "Seraikela",
+      "Chaibasa",
+      "Chatra",
+      "Koderma",
+      "Palamu",
     ],
   },
 ];

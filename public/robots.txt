@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://neurovisionhospital.com/sitemap.xml
+Sitemap: https://www.neurovisionhospital.com/sitemap.xml

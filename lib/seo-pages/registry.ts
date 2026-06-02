@@ -3,6 +3,8 @@ import { conditionPages } from "./data/conditions";
 import { diagnosticPages } from "./data/diagnostics";
 import { symptomPages } from "./data/symptoms";
 import { locationPages } from "./data/locations";
+import { locationPages as districtLocationPages } from "./data/locations-districts";
+import { locationPages as ranchiLocationPages } from "./data/locations-ranchi";
 import { infoPages } from "./data/info";
 import { doctorPages } from "./data/doctors";
 import { SeoPage, SeoPageCategory } from "./types";
@@ -14,6 +16,8 @@ export const allSeoPages: SeoPage[] = [
   ...diagnosticPages,
   ...symptomPages,
   ...locationPages,
+  ...districtLocationPages,
+  ...ranchiLocationPages,
   ...infoPages,
   ...doctorPages,
 ];
@@ -60,7 +64,7 @@ export function getPageCounts(): Record<SeoPageCategory, number> {
     condition: conditionPages.length,
     diagnostic: diagnosticPages.length,
     symptom: symptomPages.length,
-    location: locationPages.length,
+    location: locationPages.length + districtLocationPages.length + ranchiLocationPages.length,
     info: infoPages.length,
     doctor: doctorPages.length,
   };

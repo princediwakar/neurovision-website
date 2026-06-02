@@ -26,35 +26,35 @@ export default function InfoTemplate({ page }: { page: InfoSeoPage }) {
   return (
     <main>
       {/* Hero */}
-      <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white py-16 px-4">
+      <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
-          <span className="text-sm font-semibold tracking-wider uppercase text-blue-400">{page.hero.label}</span>
+          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
           <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{page.hero.title}</h1>
-          <p className="text-lg text-slate-300 max-w-3xl mx-auto">{page.hero.subtitle}</p>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
         </div>
       </section>
 
       {/* Content sections */}
       <div className="max-w-4xl mx-auto px-4 py-10 space-y-10">
         {page.sections.map((section, i) => (
-          <section key={i} className={i % 2 === 0 ? "" : "bg-gray-50 -mx-4 px-4 py-8 rounded-lg"}>
+          <section key={i} className={i % 2 === 0 ? "" : "bg-muted -mx-4 px-4 py-8 rounded-lg"}>
             <h2 className="text-2xl font-bold mb-4 flex items-center gap-3">
               {section.icon && iconMap[section.icon] && <span>{iconMap[section.icon]}</span>}
               {section.heading}
             </h2>
-            <p className="text-gray-700 leading-relaxed text-lg">{section.content}</p>
+            <p className="text-foreground leading-relaxed text-lg">{section.content}</p>
           </section>
         ))}
       </div>
 
       {/* CTA */}
-      <section className="bg-gradient-to-r from-blue-600 to-blue-700 text-white py-12 px-4 text-center">
+      <section className="bg-primary text-primary-foreground py-12 px-4 text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold mb-4">{page.callToAction}</h2>
-          <p className="text-blue-100 mb-6">Consult {doctorName} at Neurovision Clinic, Ranchi.</p>
+          <p className="text-primary-foreground/90 mb-6">Consult {doctorName} at Neurovision Clinic, Ranchi.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${"+91 99557 07207"}`} className="bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">Call +91 99557 07207</a>
-            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition-colors">WhatsApp Us</a>
+            <a href={`tel:${"+91 99557 07207"}`} className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">Call +91 99557 07207</a>
+            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">WhatsApp Us</a>
           </div>
         </div>
       </section>
