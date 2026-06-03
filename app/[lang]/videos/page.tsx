@@ -4,6 +4,27 @@ import { PageHeader } from '@/components/shared/page-header';
 import { resolveSlug } from '@/lib/seo-pages/registry';
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
+import type { Metadata } from 'next';
+
+interface PageProps {
+  params: Promise<{ lang: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { lang } = await params;
+  const t = await getTranslations({ locale: lang, namespace: "videos" });
+  return {
+    title: { absolute: t("title") },
+    description: t("subtitle"),
+    alternates: {
+      canonical: lang === "hi" ? "https://www.neurovisionhospital.com/hi/videos" : "https://www.neurovisionhospital.com/videos",
+      languages: {
+        en: "https://www.neurovisionhospital.com/videos",
+        hi: "https://www.neurovisionhospital.com/hi/videos",
+      },
+    },
+  };
+}
 
 const VIDEO_SLUG_MAP: Record<string, string> = {
   'Brain Stroke': 'stroke-rehabilitation-in-ranchi',
@@ -21,7 +42,7 @@ function getHref(title: string, lang: string): string | null {
   return lang === 'hi' ? `/hi/${slug}` : `/${slug}`;
 }
 
-export default async function VideosPage({ params }: { params: Promise<{ lang: string }> }) {
+export default async function VideosPage({ params }: PageProps) {
   const { lang } = await params;
   const t = await getTranslations("videos");
 

@@ -4,8 +4,29 @@ import Image from "next/image";
 import CTA from "@/components/sections/cta";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
+import type { Metadata } from "next";
 
-export default async function DoctorsPage({ params }: { params: Promise<{ lang: string }> }) {
+interface PageProps {
+  params: Promise<{ lang: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { lang } = await params;
+  const t = await getTranslations({ locale: lang, namespace: "doctors" });
+  return {
+    title: { absolute: t("title") },
+    description: t("subtitle"),
+    alternates: {
+      canonical: lang === "hi" ? "https://www.neurovisionhospital.com/hi/doctors" : "https://www.neurovisionhospital.com/doctors",
+      languages: {
+        en: "https://www.neurovisionhospital.com/doctors",
+        hi: "https://www.neurovisionhospital.com/hi/doctors",
+      },
+    },
+  };
+}
+
+export default async function DoctorsPage({ params }: PageProps) {
   const { lang } = await params;
   const t = await getTranslations("doctors");
 

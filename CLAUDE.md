@@ -24,6 +24,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Ask: "Would a senior engineer say this is overcomplicated?" If yes, simplify.
 
+- Source files (.ts/.tsx) should stay under 300 lines. If a file crosses 400, split it or refactor into smaller modules.
+- JSON data files and auto-generated files (package-lock.json, content-dates.json) are exempt.
+
 ### 3. Surgical Changes
 
 **Touch only what you must. Clean up only your own mess.**
