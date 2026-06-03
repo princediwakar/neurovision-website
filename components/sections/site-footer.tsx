@@ -2,10 +2,26 @@ import * as React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "../ThemeToggle";
-// import { Icons } from "../shared/icons";
+import { resolveSlug } from "@/lib/seo-pages/registry";
 
-export default function SiteFooter({ className }: React.HTMLAttributes<HTMLElement>) {
-  const footerLinks = [
+interface FooterLink {
+  title: string;
+  href: string;
+}
+
+interface FooterSection {
+  title: string;
+  items: FooterLink[];
+}
+
+function resolve(lang: string, slug: string) {
+  return lang === "hi" ? resolveSlug(slug, "hi") : slug;
+}
+
+export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTMLElement> & { lang: string }) {
+  const prefix = lang === "hi" ? "/hi" : "";
+
+  const footerLinks: FooterSection[] = [
     {
       title: "Quick Links",
       items: [
@@ -18,31 +34,31 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
     {
       title: "Our Specialists",
       items: [
-        { title: "Neurologist", href: "/neurologist-in-ranchi" },
-        { title: "Ophthalmologist", href: "/ophthalmologist-in-ranchi" },
-        { title: "Eye Specialist", href: "/eye-doctor-in-ranchi" },
-        { title: "Retina Specialist", href: "/retina-specialist-in-ranchi" },
+        { title: "Neurologist", href: `/${resolve(lang, "neurologist-in-ranchi")}` },
+        { title: "Ophthalmologist", href: `/${resolve(lang, "ophthalmologist-in-ranchi")}` },
+        { title: "Eye Specialist", href: `/${resolve(lang, "eye-doctor-in-ranchi")}` },
+        { title: "Retina Specialist", href: `/${resolve(lang, "retina-specialist-in-ranchi")}` },
       ],
     },
     {
       title: "Neuro Conditions",
       items: [
-        { title: "Migraine", href: "/migraine-treatment-in-ranchi" },
-        { title: "Epilepsy", href: "/epilepsy-treatment-in-ranchi" },
-        { title: "Stroke", href: "/stroke-rehabilitation-in-ranchi" },
-        { title: "Spine & Back Pain", href: "/spine-treatment-in-ranchi" },
-        { title: "Parkinson's Disease", href: "/parkinsons-disease-treatment-in-ranchi" },
-        { title: "Neuropathy", href: "/neuropathy-treatment-in-ranchi" },
+        { title: "Migraine", href: `/${resolve(lang, "migraine-treatment-in-ranchi")}` },
+        { title: "Epilepsy", href: `/${resolve(lang, "epilepsy-treatment-in-ranchi")}` },
+        { title: "Stroke", href: `/${resolve(lang, "stroke-rehabilitation-in-ranchi")}` },
+        { title: "Spine & Back Pain", href: `/${resolve(lang, "spine-treatment-in-ranchi")}` },
+        { title: "Parkinson's Disease", href: `/${resolve(lang, "parkinsons-disease-treatment-in-ranchi")}` },
+        { title: "Neuropathy", href: `/${resolve(lang, "neuropathy-treatment-in-ranchi")}` },
       ],
     },
     {
       title: "Eye Conditions",
       items: [
-        { title: "Cataract", href: "/cataract-surgery-in-ranchi" },
-        { title: "Glaucoma", href: "/glaucoma-treatment-in-ranchi" },
-        { title: "Diabetic Retinopathy", href: "/diabetic-retinopathy-treatment-in-ranchi" },
-        { title: "Retinal Detachment", href: "/retinal-detachment-surgery-in-ranchi" },
-        { title: "Macular Degeneration", href: "/macular-degeneration-treatment-in-ranchi" },
+        { title: "Cataract", href: `/${resolve(lang, "cataract-surgery-in-ranchi")}` },
+        { title: "Glaucoma", href: `/${resolve(lang, "glaucoma-treatment-in-ranchi")}` },
+        { title: "Diabetic Retinopathy", href: `/${resolve(lang, "diabetic-retinopathy-treatment-in-ranchi")}` },
+        { title: "Retinal Detachment", href: `/${resolve(lang, "retinal-detachment-surgery-in-ranchi")}` },
+        { title: "Macular Degeneration", href: `/${resolve(lang, "macular-degeneration-treatment-in-ranchi")}` },
       ],
     },
     {
@@ -59,7 +75,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
   return (
     <footer
       className={cn(
-        "border-t  border-border", // layout → colors → borders
+        "border-t  border-border",
         className
       )}
     >
@@ -73,8 +89,8 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
               {section.items?.map((link) => (
                 <li key={link.title}>
                   <Link
-                    href={link.href}
-                    className="text-sm text-muted-foreground transition-all hover:underline hover:text-primary" // typography → colors → transitions → interactivity
+                    href={`${prefix}${link.href}`}
+                    className="text-sm text-muted-foreground transition-all hover:underline hover:text-primary"
                   >
                     {link.title}
                   </Link>
@@ -105,14 +121,13 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
               +91 99557 07207
             </a>
           </div>
-
         </div>
       </div>
 
-      <div className="py-6 border-t border-border"> {/* spacing → borders */}
+      <div className="py-6 border-t border-border">
         <div className="container max-w-5xl mx-auto px-4 flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
           <p className="text-sm text-center text-muted-foreground sm:text-left">
-            © {new Date().getFullYear()} Neurovision Clinic, Ranchi.
+            &copy; {new Date().getFullYear()} Neurovision Clinic, Ranchi.
           </p>
           <div className="flex items-center gap-4">
             <ThemeToggle />

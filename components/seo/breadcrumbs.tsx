@@ -1,11 +1,11 @@
-import { CLINIC } from "@/lib/seo-pages/constants";
-
-export default function Breadcrumbs({ slug, title }: { slug: string; title: string }) {
+export default function Breadcrumbs({ slug, title, lang }: { slug: string; title: string; lang: string }) {
+  const homeLabel = lang === "hi" ? "होम" : "Home";
+  const homeHref = lang === "hi" ? "/hi" : "/";
   return (
     <nav aria-label="Breadcrumb" className="max-w-6xl mx-auto px-4 py-3 text-sm">
       <ol className="flex items-center gap-2 text-muted-foreground flex-wrap">
         <li>
-          <a href="/" className="hover:text-primary transition-colors">Home</a>
+          <a href={homeHref} className="hover:text-primary transition-colors">{homeLabel}</a>
         </li>
         <li className="text-muted-foreground/50">/</li>
         <li className="text-foreground font-medium truncate max-w-[300px]" aria-current="page">

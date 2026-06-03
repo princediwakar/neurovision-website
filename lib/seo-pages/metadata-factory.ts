@@ -1,8 +1,8 @@
 import { Metadata } from "next";
-import { SeoPage, SpecialistSeoPage, DoctorSeoPage } from "./types";
+import { SeoPage, SpecialistSeoPage, DoctorSeoPage, LocalizedString } from "./types";
 import { CLINIC, DOCTORS } from "./constants";
+import { resolveLocale } from "@/i18n/utils";
 
-// Types for JSON-LD
 interface JsonLdBase {
   "@context": "https://schema.org";
   "@type": string;
@@ -52,16 +52,16 @@ function getBreadcrumbLd(slug: string, title: string) {
   };
 }
 
-function getFaqLd(faqs: { question: string; answer: string }[]) {
+function getFaqLd(faqs: { question: LocalizedString; answer: LocalizedString }[], lang: string) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
-      name: faq.question,
+      name: resolveLocale(faq.question, lang),
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.answer,
+        text: resolveLocale(faq.answer, lang),
       },
     })),
   };
@@ -73,9 +73,10 @@ function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
     "@type": "Physician",
     name: page.doctorName,
     image: `${CLINIC.url}${page.doctorImage}`,
-    medicalSpecialty: page.category === "doctor"
-      ? (page as DoctorSeoPage).specializations[0]
-      : (page as SpecialistSeoPage).specialistType,
+    medicalSpecialty:
+      page.category === "doctor"
+        ? (page as DoctorSeoPage).specializations[0]
+        : (page as SpecialistSeoPage).specialistType.en,
     affiliation: {
       "@type": "MedicalClinic",
       name: CLINIC.name,
@@ -93,21 +94,23 @@ function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
   };
 }
 
-function getMedicalConditionLd(name: string) {
+function getMedicalConditionLd(name: string, lang: string) {
+  const loc = lang === "hi" ? "में आमतौर पर इलाज किया जाता है" : "Commonly treated at";
   return {
     "@context": "https://schema.org",
     "@type": "MedicalCondition",
     name,
-    epidemiology: `Commonly treated at ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
+    epidemiology: `${loc} ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
   };
 }
 
-function getMedicalProcedureLd(name: string) {
+function getMedicalProcedureLd(name: string, lang: string) {
+  const loc = lang === "hi" ? "पर किया जाता है" : "Performed at";
   return {
     "@context": "https://schema.org",
     "@type": "MedicalProcedure",
     name,
-    howPerformed: `Performed at ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
+    howPerformed: `${loc} ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
   };
 }
 
@@ -137,56 +140,76 @@ function getClinicLd(): MedicalClinicLd {
   };
 }
 
-// Generate all JSON-LD blocks for a page
-export function generateJsonLd(page: SeoPage): object[] {
-  const blocks: object[] = [getClinicLd(), getBreadcrumbLd(page.slug, page.title)];
+export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
+  const slug = resolveLocale(page.slug, lang);
+  const title = resolveLocale(page.title, lang);
+  const blocks: object[] = [getClinicLd(), getBreadcrumbLd(slug, title)];
 
   if (page.faqs.length > 0) {
-    blocks.push(getFaqLd(page.faqs));
+    blocks.push(getFaqLd(page.faqs, lang));
   }
 
   switch (page.jsonLdType) {
     case "Physician":
       blocks.push(getPhysicianLd(page as SpecialistSeoPage | DoctorSeoPage));
       break;
-    case "MedicalCondition":
-      blocks.push(getMedicalConditionLd(
-        "conditionName" in page ? (page as any).conditionName || page.title : page.title
-      ));
+    case "MedicalCondition": {
+      const name =
+        "conditionName" in page
+          ? resolveLocale((page as any).conditionName, lang)
+          : title;
+      blocks.push(getMedicalConditionLd(name, lang));
       break;
-    case "MedicalProcedure":
-      blocks.push(getMedicalProcedureLd(
-        "testName" in page ? (page as any).testName || page.title : page.title
-      ));
+    }
+    case "MedicalProcedure": {
+      const name =
+        "testName" in page
+          ? resolveLocale((page as any).testName, lang)
+          : title;
+      blocks.push(getMedicalProcedureLd(name, lang));
       break;
+    }
   }
 
   return blocks;
 }
 
-// Generate Next.js Metadata from a page
-export function generateMetadata(page: SeoPage): Metadata {
+export function generateMetadata(page: SeoPage, lang: string = "en"): Metadata {
+  const slug = resolveLocale(page.slug, lang);
+  const metaTitle = resolveLocale(page.metaTitle, lang);
+  const metaDescription = resolveLocale(page.metaDescription, lang);
+  const keywords = resolveLocale(page.keywords, lang);
+  const enSlug = page.slug.en;
+  const hiSlug = page.slug.hi;
+  const enUrl = `${CLINIC.url}/${enSlug}`;
+  const hiUrl = `${CLINIC.url}/hi/${hiSlug}`;
+
   return {
     title: {
-      absolute: page.metaTitle,
+      absolute: metaTitle,
     },
-    description: page.metaDescription,
-    keywords: page.keywords,
+    description: metaDescription,
+    keywords,
     alternates: {
-      canonical: page.canonical || `${CLINIC.url}/${page.slug}`,
+      canonical: lang === "hi" ? hiUrl : enUrl,
+      languages: {
+        en: enUrl,
+        hi: hiUrl,
+        "x-default": enUrl,
+      },
     },
     openGraph: {
-      title: page.metaTitle,
-      description: page.metaDescription,
-      url: `${CLINIC.url}/${page.slug}`,
+      title: metaTitle,
+      description: metaDescription,
+      url: lang === "hi" ? hiUrl : enUrl,
       siteName: CLINIC.name,
       type: "website",
-      locale: "en_IN",
+      locale: lang === "hi" ? "hi_IN" : "en_IN",
     },
     twitter: {
       card: "summary_large_image",
-      title: page.metaTitle,
-      description: page.metaDescription,
+      title: metaTitle,
+      description: metaDescription,
     },
     robots: {
       index: true,

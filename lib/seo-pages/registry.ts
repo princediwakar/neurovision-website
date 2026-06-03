@@ -8,8 +8,8 @@ import { locationPages as ranchiLocationPages } from "./data/locations-ranchi";
 import { infoPages } from "./data/info";
 import { doctorPages } from "./data/doctors";
 import { SeoPage, SeoPageCategory } from "./types";
+import { resolveLocale } from "@/i18n/utils";
 
-// Merge all page arrays into one
 export const allSeoPages: SeoPage[] = [
   ...specialistPages,
   ...conditionPages,
@@ -22,19 +22,31 @@ export const allSeoPages: SeoPage[] = [
   ...doctorPages,
 ];
 
-// Map from slug to page for O(1) lookup
-export const seoPageMap = new Map<string, SeoPage>(
-  allSeoPages.map((page) => [page.slug, page])
+// Dual maps: slug lookup by English slug AND by Hindi slug
+const seoPageMapByEn = new Map<string, SeoPage>(
+  allSeoPages.map((page) => [page.slug.en, page])
 );
 
-// Get a page by slug
-export function getSeoPage(slug: string): SeoPage | undefined {
-  return seoPageMap.get(slug);
+const seoPageMapByHi = new Map<string, SeoPage>(
+  allSeoPages.map((page) => [page.slug.hi, page])
+);
+
+// Get a page by slug and language
+export function getSeoPage(slug: string, lang: string = "en"): SeoPage | undefined {
+  if (lang === "hi") return seoPageMapByHi.get(slug) ?? seoPageMapByEn.get(slug);
+  return seoPageMapByEn.get(slug) ?? seoPageMapByHi.get(slug);
 }
 
-// Get all slugs (for generateStaticParams)
-export function getAllSlugs(): string[] {
-  return allSeoPages.map((p) => p.slug);
+export function resolveSlug(englishSlug: string, lang: string): string {
+  if (lang === "en") return englishSlug;
+  const page = seoPageMapByEn.get(englishSlug);
+  return page?.slug.hi ?? englishSlug;
+}
+
+// Get all slugs for a given language (for generateStaticParams)
+export function getAllSlugs(lang?: string): string[] {
+  if (lang === "hi") return allSeoPages.map((p) => p.slug.hi);
+  return allSeoPages.map((p) => p.slug.en);
 }
 
 // Get pages by category
@@ -42,19 +54,26 @@ export function getPagesByCategory(category: SeoPageCategory): SeoPage[] {
   return allSeoPages.filter((p) => p.category === category);
 }
 
-// Get related pages (resolves slugs to { slug, title } objects)
-export function getRelatedPages(slugs: string[]): { slug: string; title: string }[] {
+// Get related pages (resolves slugs to { slug, title } objects, language-aware)
+export function getRelatedPages(
+  slugs: string[],
+  lang: string = "en"
+): { slug: string; title: string }[] {
+  const map = lang === "hi" ? seoPageMapByHi : seoPageMapByEn;
   return slugs
     .map((slug) => {
-      const page = seoPageMap.get(slug);
-      return page ? { slug: page.slug, title: page.title } : null;
+      const page = map.get(slug) ?? seoPageMapByEn.get(slug);
+      if (!page) return null;
+      const resolvedSlug = lang === "hi" ? page.slug.hi : page.slug.en;
+      const resolvedTitle = resolveLocale(page.title, lang);
+      return { slug: resolvedSlug, title: resolvedTitle };
     })
     .filter((p): p is { slug: string; title: string } => p !== null);
 }
 
 // Get all unique keywords across all pages (for keyword research)
 export function getAllKeywords(): string[] {
-  return [...new Set(allSeoPages.flatMap((p) => p.keywords))];
+  return [...new Set(allSeoPages.flatMap((p) => p.keywords.en))];
 }
 
 // Get page count by category
@@ -64,8 +83,11 @@ export function getPageCounts(): Record<SeoPageCategory, number> {
     condition: conditionPages.length,
     diagnostic: diagnosticPages.length,
     symptom: symptomPages.length,
-    location: locationPages.length + districtLocationPages.length + ranchiLocationPages.length,
+    location:
+      locationPages.length + districtLocationPages.length + ranchiLocationPages.length,
     info: infoPages.length,
     doctor: doctorPages.length,
   };
 }
+
+export { resolveLocale };

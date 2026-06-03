@@ -55,7 +55,7 @@ export const DOCTORS = {
     name: "Dr. Yuvraj Lahre",
     slug: "dr-yuvraj-lahre-neurologist-ranchi",
     title: "Neurologist",
-    image: "/_static/illustrations/dr-yuvraj-lahre.jpg",
+    image: "/_static/illustrations/yuvraj.jpeg",
     qualifications: "MBBS, MD Medicine, DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
     shortBio:
       "Dr. Yuvraj Lahre is a highly skilled neurologist with training from AIIMS Bhubaneswar. He specializes in diagnosing and treating complex neurological disorders including migraines, epilepsy, stroke, Parkinson's disease, and peripheral nerve conditions.",
@@ -77,7 +77,7 @@ export const DOCTORS = {
     name: "Dr. Dibya Prabha",
     slug: "dr-dibya-prabha-ophthalmologist-ranchi",
     title: "Ophthalmologist & Retina Specialist",
-    image: "/_static/illustrations/dr-dibya-prabha.jpg",
+    image: "/_static/illustrations/dibya.png",
     qualifications:
       "MBBS, MS Ophthalmology (RIMS Ranchi), FICO, Fellow - Retina & Vitreous (LVP Eye Institute, Hyderabad)",
     shortBio:

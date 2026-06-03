@@ -15,20 +15,23 @@ export type JsonLdType =
   | "MedicalProcedure"
   | "MedicalCondition";
 
+export type LocalizedString = { en: string; hi: string };
+export type LocalizedStringArray = { en: string[]; hi: string[] };
+
 interface SeoPageBase {
-  slug: string;
+  slug: { en: string; hi: string };
   category: SeoPageCategory;
-  title: string;
-  metaTitle: string;
-  metaDescription: string;
-  keywords: string[];
+  title: LocalizedString;
+  metaTitle: LocalizedString;
+  metaDescription: LocalizedString;
+  keywords: { en: string[]; hi: string[] };
   canonical?: string;
   hero: {
-    label: string;
-    title: string;
-    subtitle: string;
+    label: LocalizedString;
+    title: LocalizedString;
+    subtitle: LocalizedString;
   };
-  faqs: { question: string; answer: string }[];
+  faqs: { question: LocalizedString; answer: LocalizedString }[];
   relatedPages: string[];
   clinician: Clinician;
   jsonLdType: JsonLdType;
@@ -36,79 +39,79 @@ interface SeoPageBase {
 
 export interface SpecialistSeoPage extends SeoPageBase {
   category: "specialist";
-  specialistType: string;
+  specialistType: LocalizedString;
   doctorName: string;
   doctorImage: string;
   doctorQualifications: string[];
   conditionsTreated: {
-    name: string;
-    description: string;
+    name: LocalizedString;
+    description: LocalizedString;
     slug: string;
   }[];
   servicesOffered: {
-    name: string;
-    description: string;
+    name: LocalizedString;
+    description: LocalizedString;
     icon: string;
   }[];
-  specialistIntro: string;
-  whyChooseUs: string[];
+  specialistIntro: LocalizedString;
+  whyChooseUs: LocalizedStringArray;
 }
 
 export interface ConditionSeoPage extends SeoPageBase {
   category: "condition";
-  conditionName: string;
+  conditionName: LocalizedString;
   parentDepartment: "neurology" | "ophthalmology";
-  whatIsIt: string;
-  symptoms: string[];
-  causes: string[];
+  whatIsIt: LocalizedString;
+  symptoms: LocalizedStringArray;
+  causes: LocalizedStringArray;
   diagnosticTests: {
-    name: string;
-    description: string;
+    name: LocalizedString;
+    description: LocalizedString;
     slug: string;
   }[];
   treatmentApproach: {
-    intro: string;
-    methods: { name: string; description: string }[];
+    intro: LocalizedString;
+    methods: { name: LocalizedString; description: LocalizedString }[];
   };
-  whenToSeeDoctor: string[];
-  testimonials?: { quote: string; name: string; location: string }[];
+  whenToSeeDoctor: LocalizedStringArray;
+  testimonials?: { quote: LocalizedString; name: string; location: string }[];
 }
 
 export interface DiagnosticSeoPage extends SeoPageBase {
   category: "diagnostic";
-  testName: string;
+  testName: LocalizedString;
   parentDepartment: "neurology" | "ophthalmology" | "both";
-  whatIsIt: string;
-  whyItIsDone: string[];
-  procedureSteps: { step: number; title: string; description: string }[];
-  preparation: string[];
+  whatIsIt: LocalizedString;
+  whyItIsDone: LocalizedStringArray;
+  procedureSteps: { step: number; title: LocalizedString; description: LocalizedString }[];
+  preparation: LocalizedStringArray;
   relatedConditions: string[];
 }
 
 export interface SymptomSeoPage extends SeoPageBase {
   category: "symptom";
-  symptomName: string;
-  whenToWorry: string[];
-  possibleCauses: { cause: string; description: string }[];
-  whichSpecialistToSee: string;
-  diagnosticApproach: string;
+  symptomName: LocalizedString;
+  whenToWorry: LocalizedStringArray;
+  possibleCauses: { cause: LocalizedString; description: LocalizedString }[];
+  whichSpecialistToSee: LocalizedString;
+  diagnosticApproach: LocalizedString;
   relatedConditions: string[];
 }
 
 export interface LocationSeoPage extends SeoPageBase {
   category: "location";
-  targetCity: string;
-  targetState: string;
-  distanceFromRanchi: string;
-  travelInfo: string;
-  servicesOffered: string[];
-  servingRegions: string[];
+  targetCity: LocalizedString;
+  targetState: LocalizedString;
+  distanceFromRanchi: LocalizedString;
+  travelInfo: LocalizedString;
+  servicesOffered: LocalizedStringArray;
+  servingRegions: LocalizedStringArray;
 }
 
 export interface InfoSeoPage extends SeoPageBase {
   category: "info";
-  sections: { heading: string; content: string; icon?: string }[];
-  callToAction: string;
+  sections: { heading: LocalizedString; content: LocalizedString; icon?: string }[];
+  callToAction: LocalizedString;
 }
 
 export interface DoctorSeoPage extends SeoPageBase {
@@ -118,8 +121,8 @@ export interface DoctorSeoPage extends SeoPageBase {
   qualifications: string;
   education: { degree: string; institution: string }[];
   specializations: string[];
-  bio: string;
-  achievements: { title: string; description: string }[];
+  bio: LocalizedString;
+  achievements: { title: LocalizedString; description: LocalizedString }[];
 }
 
 export type SeoPage =

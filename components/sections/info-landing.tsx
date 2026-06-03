@@ -1,40 +1,22 @@
 import { Icons } from "@/components/shared/icons";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 export default function WhyNeurovisionExcels() {
-  const strengths = [
-    {
-      icon: "star",
-      title: "Unmatched Expertise",
-      description: "Our specialists are board-certified and bring years of experience in neurology and ophthalmology.",
-    },
-    {
-      icon: "heart",
-      title: "Comprehensive Care",
-      description: "We provide end-to-end care for brain, eye, spine, and nerve conditions, ensuring holistic treatment.",
-    },
-    {
-      icon: "activity",
-      title: "Cutting-Edge Diagnostics",
-      description: "We use the latest technology for accurate diagnosis and effective treatment plans.",
-    },
-    {
-      icon: "users",
-      title: "Accessible for All",
-      description: "Our services are designed to be inclusive, catering to patients from urban and rural areas alike.",
-    },
-  ];
+  const t = useTranslations("sections.infoLanding");
+  const strengths = t.raw("strengths") as Array<{ title: string; description: string }>;
+  const icons = ["star", "heart", "activity", "users"];
 
   return (
     <section className=" py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
         <h2 className="text-center font-heading text-2xl text-foreground md:text-4xl lg:text-[40px] mb-12">
-          Why Neurovision Excels
+          {t("heading")}
         </h2>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {strengths.map((strength, index) => {
-            const Icon = Icons[strength.icon as keyof typeof Icons] || Icons.arrowRight;
+            const Icon = Icons[icons[index] as keyof typeof Icons] || Icons.arrowRight;
             return (
               <div
                 key={index}
@@ -58,7 +40,7 @@ export default function WhyNeurovisionExcels() {
             rel="noopener noreferrer"
             className="inline-flex items-center px-6 py-3 bg-primary text-primary-foreground rounded-full transition-all hover:bg-primary/90"
           >
-            Book on WhatsApp
+            {t("buttonText")}
             <Icons.arrowRight className="ml-2 size-4" />
           </Link>
         </div>

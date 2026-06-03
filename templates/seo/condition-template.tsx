@@ -1,37 +1,39 @@
 import { ConditionSeoPage } from "@/lib/seo-pages/types";
 import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
+import { resolveLocale } from "@/i18n/utils";
+import { resolveSlug } from "@/lib/seo-pages/registry";
+import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ConditionCard from "@/components/seo/condition-card";
 import ProcedureSteps from "@/components/seo/procedure-steps";
 import WarningSigns from "@/components/seo/warning-signs";
 
-export default function ConditionTemplate({ page }: { page: ConditionSeoPage }) {
+export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPage; lang: string }) {
+  const t = useTranslations("templates.condition");
   const doctorName = page.parentDepartment === "neurology" ? DOCTORS.lahre.name : DOCTORS.prabha.name;
+  const conditionName = resolveLocale(page.conditionName, lang);
   return (
     <main>
-      {/* Hero */}
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
-          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
-          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{page.hero.title}</h1>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
+          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{resolveLocale(page.hero.label, lang)}</span>
+          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{resolveLocale(page.hero.title, lang)}</h1>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{resolveLocale(page.hero.subtitle, lang)}</p>
         </div>
       </section>
 
-      {/* What is it */}
       <section className="max-w-4xl mx-auto px-4 py-10">
-        <h2 className="text-2xl font-bold mb-4">What is {page.conditionName}?</h2>
-        <p className="text-foreground leading-relaxed text-lg">{page.whatIsIt}</p>
+        <h2 className="text-2xl font-bold mb-4">{t("whatIs", { condition: conditionName })}</h2>
+        <p className="text-foreground leading-relaxed text-lg">{resolveLocale(page.whatIsIt, lang)}</p>
       </section>
 
-      {/* Symptoms */}
       <section className="bg-muted py-10">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold mb-4">Symptoms of {page.conditionName}</h2>
+          <h2 className="text-2xl font-bold mb-4">{t("symptomsOf", { condition: conditionName })}</h2>
           <ul className="space-y-2">
-            {page.symptoms.map((s, i) => (
+            {resolveLocale(page.symptoms, lang).map((s, i) => (
               <li key={i} className="flex items-start gap-3">
-                <span className="text-primary font-bold mt-0.5 shrink-0">•</span>
+                <span className="text-primary font-bold mt-0.5 shrink-0">&bull;</span>
                 <span className="text-foreground">{s}</span>
               </li>
             ))}
@@ -39,50 +41,45 @@ export default function ConditionTemplate({ page }: { page: ConditionSeoPage }) 
         </div>
       </section>
 
-      {/* Causes */}
       <section className="max-w-4xl mx-auto px-4 py-10">
-        <h2 className="text-2xl font-bold mb-4">Causes & Risk Factors</h2>
+        <h2 className="text-2xl font-bold mb-4">{t("causesAndRiskFactors")}</h2>
         <ul className="space-y-2">
-          {page.causes.map((c, i) => (
+          {resolveLocale(page.causes, lang).map((c, i) => (
             <li key={i} className="flex items-start gap-3">
-              <span className="text-primary font-bold mt-0.5 shrink-0">•</span>
+              <span className="text-primary font-bold mt-0.5 shrink-0">&bull;</span>
               <span className="text-foreground">{c}</span>
             </li>
           ))}
         </ul>
       </section>
 
-      {/* Diagnostic tests */}
       <section className="bg-muted py-10">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold mb-4">Diagnostic Tests</h2>
+          <h2 className="text-2xl font-bold mb-4">{t("diagnosticTests")}</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {page.diagnosticTests.map((test) => (
-              <ConditionCard key={test.slug} condition={test} />
+              <ConditionCard key={test.slug} condition={test} lang={lang} resolvedSlug={resolveSlug(test.slug, lang)} />
             ))}
           </div>
         </div>
       </section>
 
-      {/* Treatment approach */}
       <section className="max-w-4xl mx-auto px-4 py-10">
-        <h2 className="text-2xl font-bold mb-4">Treatment Approach</h2>
-        <p className="text-foreground mb-6">{page.treatmentApproach.intro}</p>
+        <h2 className="text-2xl font-bold mb-4">{t("treatmentApproach")}</h2>
+        <p className="text-foreground mb-6">{resolveLocale(page.treatmentApproach.intro, lang)}</p>
         <div className="space-y-4">
           {page.treatmentApproach.methods.map((m, i) => (
             <div key={i} className="border border-border rounded-lg p-5">
-              <h3 className="text-lg font-semibold mb-2 text-primary">{m.name}</h3>
-              <p className="text-muted-foreground">{m.description}</p>
+              <h3 className="text-lg font-semibold mb-2 text-primary">{resolveLocale(m.name, lang)}</h3>
+              <p className="text-muted-foreground">{resolveLocale(m.description, lang)}</p>
             </div>
           ))}
         </div>
       </section>
 
-      {/* When to see doctor */}
-      <WarningSigns items={page.whenToSeeDoctor} title="When to See a Doctor" />
+      <WarningSigns items={resolveLocale(page.whenToSeeDoctor, lang)} title={t("whenToSeeDoctor")} />
 
-      {/* Related pages */}
-      <RelatedPages slugs={page.relatedPages} />
+      <RelatedPages slugs={page.relatedPages} lang={lang} />
     </main>
   );
 }

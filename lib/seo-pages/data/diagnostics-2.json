@@ -1,0 +1,578 @@
+[
+  {
+    "slug": {
+      "en": "oct-scan-in-ranchi",
+      "hi": "ranchi-mein-oct-scan"
+    },
+    "category": "diagnostic",
+    "title": {
+      "en": "OCT Scan in Ranchi",
+      "hi": "राँची में ओसीटी स्कैन"
+    },
+    "metaTitle": {
+      "en": "OCT Scan in Ranchi | Retinal Imaging | Neurovision Clinic",
+      "hi": "राँची में ओसीटी स्कैन | रेटिना इमेजिंग | Neurovision Clinic"
+    },
+    "metaDescription": {
+      "en": "Get an OCT scan in Ranchi at Neurovision Clinic. Dr. Dibya Prabha (Retina Specialist) performs high-resolution OCT retinal imaging for diagnosis of macular degeneration, diabetic retinopathy, glaucoma, and all retinal conditions.",
+      "hi": "Neurovision Clinic में राँची में ओसीटी स्कैन करवाएँ। Dr. Dibya Prabha (रेटिना विशेषज्ञ) मैक्यूलर डीजनरेशन, डायबिटिक रेटिनोपैथी, ग्लूकोमा और सभी रेटिनल स्थितियों के निदान के लिए उच्च-रिज़ॉल्यूशन ओसीटी रेटिनल इमेजिंग करती हैं।"
+    },
+    "keywords": {
+      "en": [
+        "OCT scan Ranchi",
+        "OCT test Ranchi",
+        "retinal scan Ranchi",
+        "eye scan Ranchi",
+        "OCT imaging Ranchi",
+        "macular scan Ranchi",
+        "best OCT scan Jharkhand",
+        "retina scan Ranchi"
+      ],
+      "hi": [
+        "राँची में ओसीटी स्कैन",
+        "राँची में ओसीटी टेस्ट",
+        "राँची में रेटिनल स्कैन",
+        "राँची में आँख का स्कैन",
+        "राँची में ओसीटी इमेजिंग",
+        "राँची में मैक्यूलर स्कैन",
+        "Jharkhand में सबसे अच्छा ओसीटी स्कैन",
+        "राँची में रेटिना स्कैन"
+      ]
+    },
+    "hero": {
+      "label": {
+        "en": "OCT Diagnostics",
+        "hi": "ओसीटी डायग्नोस्टिक्स"
+      },
+      "title": {
+        "en": "OCT Scan in Ranchi",
+        "hi": "राँची में ओसीटी स्कैन"
+      },
+      "subtitle": {
+        "en": "Optical Coherence Tomography (OCT) — high-resolution, non-invasive retinal imaging — performed and interpreted by Dr. Dibya Prabha, Retina Specialist, at Neurovision Clinic.",
+        "hi": "ऑप्टिकल कोहेरेंस टोमोग्राफी (ओसीटी) — उच्च-रिज़ॉल्यूशन, गैर-आक्रामक रेटिनल इमेजिंग — Neurovision Clinic में रेटिना विशेषज्ञ Dr. Dibya Prabha द्वारा की जाती है और व्याख्या की जाती है।"
+      }
+    },
+    "faqs": [
+      {
+        "question": {
+          "en": "What is an OCT scan of the eye?",
+          "hi": "आँख का ओसीटी स्कैन क्या है?"
+        },
+        "answer": {
+          "en": "OCT (Optical Coherence Tomography) is a non-invasive imaging test that uses light waves to take detailed cross-sectional pictures of your retina — the light-sensitive tissue at the back of the eye. It can measure retinal thickness and detect abnormalities at the micron level. It's like an 'MRI of the eye' but faster and completely painless.",
+          "hi": "ओसीटी (ऑप्टिकल कोहेरेंस टोमोग्राफी) एक गैर-आक्रामक इमेजिंग जाँच है जो आपके रेटिना — आँख के पीछे प्रकाश-संवेदनशील ऊतक — की विस्तृत क्रॉस-सेक्शनल तस्वीरें लेने के लिए प्रकाश तरंगों का उपयोग करती है। यह रेटिना की मोटाई माप सकती है और माइक्रोन स्तर पर असामान्यताओं का पता लगा सकती है। यह 'आँख का एमआरआई' जैसा है लेकिन तेज़ और पूरी तरह से दर्द रहित।"
+        }
+      },
+      {
+        "question": {
+          "en": "How much does an OCT scan cost in Ranchi?",
+          "hi": "राँची में ओसीटी स्कैन की लागत कितनी है?"
+        },
+        "answer": {
+          "en": "At Neurovision Clinic, OCT scanning is priced affordably. Contact +91 99557 07207 for current pricing. We ensure advanced retinal diagnostics remain accessible to all patients in Jharkhand.",
+          "hi": "Neurovision Clinic में, ओसीटी स्कैनिंग किफायती मूल्य पर उपलब्ध है। वर्तमान मूल्य निर्धारण के लिए +91 99557 07207 पर संपर्क करें। हम सुनिश्चित करते हैं कि Jharkhand में सभी रोगियों के लिए उन्नत रेटिनल डायग्नोस्टिक्स सुलभ रहें।"
+        }
+      },
+      {
+        "question": {
+          "en": "Is OCT scan painful?",
+          "hi": "क्या ओसीटी स्कैन दर्द देता है?"
+        },
+        "answer": {
+          "en": "Not at all. OCT is completely non-invasive and painless. You simply look at a target light while the machine scans your eye — there is no contact with the eye, no dye injection, and no radiation. The scan takes only a few seconds per eye.",
+          "hi": "बिल्कुल नहीं। ओसीटी पूरी तरह से गैर-आक्रामक और दर्द रहित है। जब मशीन आपकी आँख को स्कैन करती है तो आप बस एक लक्ष्य प्रकाश को देखते हैं — आँख से कोई संपर्क नहीं, कोई डाई इंजेक्शन नहीं, और कोई विकिरण नहीं। स्कैन में प्रति आँख केवल कुछ सेकंड लगते हैं।"
+        }
+      }
+    ],
+    "relatedPages": [
+      "octa-scan-in-ranchi",
+      "fundus-photography-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "macular-degeneration-treatment-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "ophthalmologist-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "MedicalProcedure",
+    "testName": {
+      "en": "OCT (Optical Coherence Tomography)",
+      "hi": "ओसीटी (ऑप्टिकल कोहेरेंस टोमोग्राफी)"
+    },
+    "parentDepartment": "ophthalmology",
+    "whatIsIt": {
+      "en": "Optical Coherence Tomography (OCT) is a advanced, non-invasive imaging test that uses light waves to create high-resolution, cross-sectional images of the retina — the light-sensitive tissue lining the back of the eye. Think of it as an 'optical ultrasound' that can visualize the retina's distinct layers with incredible detail, down to a few microns (thousandths of a millimeter). OCT can detect subtle retinal changes long before they cause visible symptoms, making it invaluable for early diagnosis and monitoring of conditions like diabetic retinopathy, macular degeneration, glaucoma, and macular holes. At Neurovision Clinic, Dr. Dibya Prabha uses OCT as a cornerstone of retinal evaluation — the test takes only a few minutes and provides immediate, detailed information about your retinal health.",
+      "hi": "ऑप्टिकल कोहेरेंस टोमोग्राफी (ओसीटी) एक उन्नत, गैर-आक्रामक इमेजिंग जाँच है जो रेटिना — आँख के पीछे की प्रकाश-संवेदनशील ऊतक परत — की उच्च-रिज़ॉल्यूशन, क्रॉस-सेक्शनल छवियां बनाने के लिए प्रकाश तरंगों का उपयोग करती है। इसे एक 'ऑप्टिकल अल्ट्रासाउंड' के रूप में सोचें जो कुछ माइक्रोन (मिलीमीटर के हज़ारवें हिस्से) तक अविश्वसनीय विस्तार से रेटिना की अलग-अलग परतों की कल्पना कर सकता है। ओसीटी दृश्य लक्षण पैदा करने से बहुत पहले सूक्ष्म रेटिनल परिवर्तनों का पता लगा सकता है, जिससे यह डायबिटिक रेटिनोपैथी, मैक्यूलर डीजनरेशन, ग्लूकोमा और मैक्यूलर होल जैसी स्थितियों के शुरुआती निदान और निगरानी के लिए अमूल्य है। Neurovision Clinic में, Dr. Dibya Prabha रेटिनल मूल्यांकन की आधारशिला के रूप में ओसीटी का उपयोग करती हैं — जाँच में केवल कुछ मिनट लगते हैं और आपके रेटिना स्वास्थ्य के बारे में तत्काल, विस्तृत जानकारी प्रदान करता है।"
+    },
+    "whyItIsDone": {
+      "en": [
+        "Diagnose and monitor wet and dry age-related macular degeneration (ARMD)",
+        "Detect diabetic macular edema — fluid accumulation in the retina from diabetic retinopathy",
+        "Evaluate the optic nerve and retinal nerve fiber layer for glaucoma diagnosis and monitoring",
+        "Diagnose macular holes, epiretinal membranes (macular pucker), and vitreomacular traction",
+        "Assess retinal vein or artery occlusions",
+        "Monitor response to treatment — anti-VEGF injections, laser, or surgery",
+        "Screen for hydroxychloroquine (Plaquenil) retinal toxicity in patients on long-term therapy"
+      ],
+      "hi": [
+        "गीले और सूखे आयु-संबंधित मैक्यूलर डीजनरेशन (ARMD) का निदान और निगरानी",
+        "डायबिटिक मैक्यूलर एडिमा का पता लगाना — डायबिटिक रेटिनोपैथी से रेटिना में द्रव संचय",
+        "ग्लूकोमा निदान और निगरानी के लिए ऑप्टिक तंत्रिका और रेटिनल तंत्रिका फाइबर परत का मूल्यांकन",
+        "मैक्यूलर होल, एपिरेटिनल मेंब्रेन और विट्रियोमैक्यूलर ट्रैक्शन का निदान",
+        "रेटिनल नस या धमनी अवरोधों का आकलन",
+        "उपचार — एंटी-VEGF इंजेक्शन, लेज़र या सर्जरी — के प्रति प्रतिक्रिया की निगरानी",
+        "दीर्घकालिक चिकित्सा पर रोगियों में हाइड्रोक्सीक्लोरोक्वीन (Plaquenil) रेटिनल विषाक्तता के लिए जाँच"
+      ]
+    },
+    "procedureSteps": [
+      {
+        "step": 1,
+        "title": {
+          "en": "Positioning",
+          "hi": "स्थिति निर्धारण"
+        },
+        "description": {
+          "en": "You sit comfortably in front of the OCT machine. Your chin rests on a support and your forehead against a bar — similar to a slit-lamp exam.",
+          "hi": "आप ओसीटी मशीन के सामने आराम से बैठते हैं। आपकी ठुड्डी एक सहारे पर और माथा एक बार पर टिका होता है — स्लिट-लैंप परीक्षा के समान।"
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "en": "Dilation (sometimes)",
+          "hi": "डाइलेशन (कभी-कभी)"
+        },
+        "description": {
+          "en": "For some scans, your pupils may be dilated with eye drops for a wider view of the retina. Many modern OCT machines can scan through undilated pupils as well.",
+          "hi": "कुछ स्कैन के लिए, रेटिना का व्यापक दृश्य प्राप्त करने के लिए आपकी पुतलियों को आई ड्रॉप से फैलाया जा सकता है। कई आधुनिक ओसीटी मशीनें बिना फैली हुई पुतलियों के भी स्कैन कर सकती हैं।"
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "en": "Scanning",
+          "hi": "स्कैनिंग"
+        },
+        "description": {
+          "en": "You focus on a target light (a dot or crosshair) while the OCT machine scans your retina. The scan takes only seconds per eye. You may see a faint red line moving across your vision — this is the scanning beam.",
+          "hi": "आप एक लक्ष्य प्रकाश (एक बिंदु या क्रॉसहेयर) पर ध्यान केंद्रित करते हैं जबकि ओसीटी मशीन आपके रेटिना को स्कैन करती है। स्कैन में प्रति आँख केवल सेकंड लगते हैं। आपको अपनी दृष्टि में एक हल्की लाल रेखा चलती दिखाई दे सकती है — यह स्कैनिंग बीम है।"
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "en": "Analysis & Review",
+          "hi": "विश्लेषण और समीक्षा"
+        },
+        "description": {
+          "en": "Dr. Dibya Prabha immediately reviews the high-resolution cross-sectional and 3D images, explains the findings, and determines if any treatment or monitoring is needed.",
+          "hi": "Dr. Dibya Prabha तुरंत उच्च-रिज़ॉल्यूशन क्रॉस-सेक्शनल और 3D छवियों की समीक्षा करती हैं, निष्कर्षों की व्याख्या करती हैं, और यह निर्धारित करती हैं कि कोई उपचार या निगरानी आवश्यक है या नहीं।"
+        }
+      }
+    ],
+    "preparation": {
+      "en": [
+        "No special preparation is needed for most OCT scans",
+        "If dilation is required, bring sunglasses for after the appointment (you'll be sensitive to light for a few hours)",
+        "If dilation is used, arrange transportation — your vision will be blurry for 2–4 hours",
+        "Bring your current glasses or contact lens prescription if available",
+        "Inform the doctor of any medications you are taking, especially hydroxychloroquine"
+      ],
+      "hi": [
+        "अधिकांश ओसीटी स्कैन के लिए किसी विशेष तैयारी की आवश्यकता नहीं है",
+        "यदि डाइलेशन की आवश्यकता है, तो अपॉइंटमेंट के बाद के लिए धूप का चश्मा लाएँ (आप कुछ घंटों के लिए प्रकाश के प्रति संवेदनशील होंगे)",
+        "यदि डाइलेशन का उपयोग किया जाता है, तो परिवहन की व्यवस्था करें — आपकी दृष्टि 2–4 घंटे के लिए धुंधली होगी",
+        "यदि उपलब्ध हो तो अपना वर्तमान चश्मा या कॉन्टैक्ट लेंस प्रिस्क्रिप्शन लाएँ",
+        "आप जो भी दवाएँ ले रहे हैं, विशेष रूप से हाइड्रोक्सीक्लोरोक्वीन, के बारे में डॉक्टर को सूचित करें"
+      ]
+    },
+    "relatedConditions": [
+      "macular-degeneration-treatment-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "macular-hole-surgery-in-ranchi",
+      "retinal-detachment-surgery-in-ranchi"
+    ]
+  },
+  {
+    "slug": {
+      "en": "octa-scan-in-ranchi",
+      "hi": "ranchi-mein-octa-scan"
+    },
+    "category": "diagnostic",
+    "title": {
+      "en": "OCTA Scan in Ranchi",
+      "hi": "राँची में ओसीटीए स्कैन"
+    },
+    "metaTitle": {
+      "en": "OCTA Scan in Ranchi | Retinal Angiography | Neurovision Clinic",
+      "hi": "राँची में ओसीटीए स्कैन | रेटिनल एंजियोग्राफी | Neurovision Clinic"
+    },
+    "metaDescription": {
+      "en": "Get an OCTA scan in Ranchi at Neurovision Clinic. Dr. Dibya Prabha (Retina Specialist) provides advanced OCT Angiography — dye-free retinal blood vessel imaging for diabetic retinopathy, macular degeneration, and retinal vascular diseases.",
+      "hi": "Neurovision Clinic में राँची में ओसीटीए स्कैन करवाएँ। Dr. Dibya Prabha (रेटिना विशेषज्ञ) उन्नत ओसीटी एंजियोग्राफी प्रदान करती हैं — डायबिटिक रेटिनोपैथी, मैक्यूलर डीजनरेशन और रेटिनल वैस्कुलर रोगों के लिए डाई-मुक्त रेटिनल रक्त वाहिका इमेजिंग।"
+    },
+    "keywords": {
+      "en": [
+        "OCTA scan Ranchi",
+        "OCT angiography Ranchi",
+        "retinal angiography Ranchi",
+        "OCTA test Ranchi",
+        "eye angiography Ranchi",
+        "blood vessel eye scan Ranchi",
+        "best OCTA scan Jharkhand"
+      ],
+      "hi": [
+        "राँची में ओसीटीए स्कैन",
+        "राँची में ओसीटी एंजियोग्राफी",
+        "राँची में रेटिनल एंजियोग्राफी",
+        "राँची में ओसीटीए टेस्ट",
+        "राँची में आँख की एंजियोग्राफी",
+        "राँची में रक्त वाहिका आँख स्कैन",
+        "Jharkhand में सबसे अच्छा ओसीटीए स्कैन"
+      ]
+    },
+    "hero": {
+      "label": {
+        "en": "OCTA Diagnostics",
+        "hi": "ओसीटीए डायग्नोस्टिक्स"
+      },
+      "title": {
+        "en": "OCTA Scan in Ranchi",
+        "hi": "राँची में ओसीटीए स्कैन"
+      },
+      "subtitle": {
+        "en": "OCT Angiography (OCTA) — advanced, dye-free imaging of retinal blood vessels — performed and interpreted by Dr. Dibya Prabha, Retina Specialist, at Neurovision Clinic.",
+        "hi": "ओसीटी एंजियोग्राफी (ओसीटीए) — रेटिना रक्त वाहिकाओं की उन्नत, डाई-मुक्त इमेजिंग — Neurovision Clinic में रेटिना विशेषज्ञ Dr. Dibya Prabha द्वारा की जाती है और व्याख्या की जाती है।"
+      }
+    },
+    "faqs": [
+      {
+        "question": {
+          "en": "What is OCTA and how is it different from OCT?",
+          "hi": "ओसीटीए क्या है और यह ओसीटी से कैसे अलग है?"
+        },
+        "answer": {
+          "en": "OCTA (OCT Angiography) is an advanced form of OCT that specifically visualizes blood flow in the retina and choroid — without any dye injection. While standard OCT shows retinal structure (layers), OCTA shows retinal blood vessels and can detect abnormal blood vessel growth, blocked vessels, and areas of poor circulation. It provides information similar to traditional fluorescein angiography but is faster, dye-free, and completely non-invasive.",
+          "hi": "ओसीटीए (ओसीटी एंजियोग्राफी) ओसीटी का एक उन्नत रूप है जो बिना किसी डाई इंजेक्शन के विशेष रूप से रेटिना और कोरॉइड में रक्त प्रवाह की कल्पना करता है। जबकि मानक ओसीटी रेटिना संरचना (परतें) दिखाता है, ओसीटीए रेटिना रक्त वाहिकाओं को दिखाता है और असामान्य रक्त वाहिका वृद्धि, अवरुद्ध वाहिकाओं और खराब परिसंचरण के क्षेत्रों का पता लगा सकता है। यह पारंपरिक फ्लोरेसिन एंजियोग्राफी के समान जानकारी प्रदान करता है लेकिन तेज़, डाई-मुक्त और पूरी तरह से गैर-आक्रामक है।"
+        }
+      },
+      {
+        "question": {
+          "en": "Who needs an OCTA scan?",
+          "hi": "किसे ओसीटीए स्कैन की आवश्यकता है?"
+        },
+        "answer": {
+          "en": "OCTA is particularly valuable for patients with diabetic retinopathy, age-related macular degeneration (to detect abnormal blood vessels), retinal vein occlusions, and other retinal vascular diseases. It helps Dr. Dibya Prabha detect disease earlier and monitor treatment response more precisely.",
+          "hi": "ओसीटीए डायबिटिक रेटिनोपैथी, आयु-संबंधित मैक्यूलर डीजनरेशन (असामान्य रक्त वाहिकाओं का पता लगाने के लिए), रेटिनल नस अवरोध और अन्य रेटिनल वैस्कुलर रोगों वाले रोगियों के लिए विशेष रूप से मूल्यवान है। यह Dr. Dibya Prabha को पहले बीमारी का पता लगाने और उपचार प्रतिक्रिया की अधिक सटीक निगरानी करने में मदद करता है।"
+        }
+      },
+      {
+        "question": {
+          "en": "Is OCTA scan safe?",
+          "hi": "क्या ओसीटीए स्कैन सुरक्षित है?"
+        },
+        "answer": {
+          "en": "Yes, OCTA is very safe. Unlike traditional fluorescein angiography, OCTA does not require dye injection, so there is no risk of allergic reaction, no nausea, and no needle. It uses the same safe light-based technology as standard OCT.",
+          "hi": "हाँ, ओसीटीए बहुत सुरक्षित है। पारंपरिक फ्लोरेसिन एंजियोग्राफी के विपरीत, ओसीटीए में डाई इंजेक्शन की आवश्यकता नहीं होती है, इसलिए एलर्जी प्रतिक्रिया, मतली या सुई का कोई खतरा नहीं है। यह मानक ओसीटी के समान सुरक्षित प्रकाश-आधारित तकनीक का उपयोग करता है।"
+        }
+      }
+    ],
+    "relatedPages": [
+      "oct-scan-in-ranchi",
+      "fundus-photography-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "macular-degeneration-treatment-in-ranchi",
+      "retinal-laser-treatment-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "MedicalProcedure",
+    "testName": {
+      "en": "OCTA (OCT Angiography)",
+      "hi": "ओसीटीए (ओसीटी एंजियोग्राफी)"
+    },
+    "parentDepartment": "ophthalmology",
+    "whatIsIt": {
+      "en": "OCTA (Optical Coherence Tomography Angiography) is the latest advancement in retinal imaging that captures detailed 3D maps of blood vessels in the retina and choroid — entirely without injecting any dye. It uses the movement of red blood cells through retinal vessels to create high-resolution images of blood flow. Compared to traditional fluorescein angiography which requires IV dye injection and takes 20+ minutes, OCTA is completely non-invasive, takes only seconds, and provides depth-resolved images showing exactly which retinal layer is affected. At Neurovision Clinic, Dr. Dibya Prabha uses OCTA to detect and monitor retinal vascular diseases with unprecedented precision.",
+      "hi": "ओसीटीए (ऑप्टिकल कोहेरेंस टोमोग्राफी एंजियोग्राफी) रेटिनल इमेजिंग में नवीनतम प्रगति है जो बिना किसी डाई के रेटिना और कोरॉइड में रक्त वाहिकाओं के विस्तृत 3D मानचित्र कैप्चर करती है। यह उच्च-रिज़ॉल्यूशन रक्त प्रवाह छवियां बनाने के लिए रेटिनल वाहिकाओं के माध्यम से लाल रक्त कोशिकाओं की गति का उपयोग करती है। पारंपरिक फ्लोरेसिन एंजियोग्राफी की तुलना में, जिसमें IV डाई इंजेक्शन की आवश्यकता होती है और 20+ मिनट लगते हैं, ओसीटीए पूरी तरह से गैर-आक्रामक है, केवल सेकंड लेता है, और गहराई-समाधान छवियां प्रदान करता है जो दिखाती हैं कि वास्तव में कौन सी रेटिनल परत प्रभावित है। Neurovision Clinic में, Dr. Dibya Prabha अभूतपूर्व सटीकता के साथ रेटिनल वैस्कुलर रोगों का पता लगाने और निगरानी करने के लिए ओसीटीए का उपयोग करती हैं।"
+    },
+    "whyItIsDone": {
+      "en": [
+        "Detect abnormal blood vessel growth (choroidal neovascularization) in wet macular degeneration",
+        "Identify areas of retinal non-perfusion (poor blood flow) in diabetic retinopathy",
+        "Evaluate retinal vein and artery occlusions — map areas of ischemia",
+        "Monitor response to anti-VEGF therapy — visualize regression or persistence of abnormal vessels",
+        "Assess macular ischemia in diabetic patients",
+        "Detect early microvascular changes before structural damage occurs",
+        "Evaluate foveal avascular zone (FAZ) changes in various retinal diseases"
+      ],
+      "hi": [
+        "गीले मैक्यूलर डीजनरेशन में असामान्य रक्त वाहिका वृद्धि (कोरॉइडल नियोवैस्कुलराइजेशन) का पता लगाना",
+        "डायबिटिक रेटिनोपैथी में रेटिनल नॉन-परफ्यूजन (खराब रक्त प्रवाह) के क्षेत्रों की पहचान",
+        "रेटिनल नस और धमनी अवरोधों का मूल्यांकन — इस्केमिया के क्षेत्रों का मानचित्रण",
+        "एंटी-VEGF थेरेपी के प्रति प्रतिक्रिया की निगरानी — असामान्य वाहिकाओं के प्रतिगमन या दृढ़ता की कल्पना",
+        "मधुमेह रोगियों में मैक्यूलर इस्केमिया का आकलन",
+        "संरचनात्मक क्षति होने से पहले प्रारंभिक माइक्रोवैस्कुलर परिवर्तनों का पता लगाना",
+        "विभिन्न रेटिनल रोगों में फोवियल अवैस्कुलर ज़ोन (FAZ) परिवर्तनों का मूल्यांकन"
+      ]
+    },
+    "procedureSteps": [
+      {
+        "step": 1,
+        "title": {
+          "en": "Positioning",
+          "hi": "स्थिति निर्धारण"
+        },
+        "description": {
+          "en": "You sit comfortably at the OCTA machine with your chin on the chin rest and forehead against the support bar.",
+          "hi": "आप ओसीटीए मशीन पर अपनी ठुड्डी को चिन रेस्ट पर और माथे को सपोर्ट बार पर टिकाकर आराम से बैठते हैं।"
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "en": "Fixation",
+          "hi": "फिक्सेशन"
+        },
+        "description": {
+          "en": "You focus on a target light while the machine performs rapid, repeated OCT scans. No dye, no injection, no contact with the eye.",
+          "hi": "आप एक लक्ष्य प्रकाश पर ध्यान केंद्रित करते हैं जबकि मशीन तेज़, दोहराए गए ओसीटी स्कैन करती है। कोई डाई नहीं, कोई इंजेक्शन नहीं, आँख से कोई संपर्क नहीं।"
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "en": "Acquisition",
+          "hi": "अधिग्रहण"
+        },
+        "description": {
+          "en": "The machine captures thousands of scans over a small area of your retina in just a few seconds. Motion correction software ensures clear images even if you blink or move slightly.",
+          "hi": "मशीन कुछ ही सेकंड में आपके रेटिना के एक छोटे से क्षेत्र पर हज़ारों स्कैन कैप्चर करती है। मोशन करेक्शन सॉफ़्टवेयर यह सुनिश्चित करता है कि पलक झपकने या थोड़ा हिलने पर भी स्पष्ट छवियाँ प्राप्त हों।"
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "en": "Review",
+          "hi": "समीक्षा"
+        },
+        "description": {
+          "en": "Dr. Dibya Prabha reviews the 3D vascular maps, identifies areas of abnormal blood flow or vessel growth, and discusses findings and treatment decisions immediately.",
+          "hi": "Dr. Dibya Prabha 3D वैस्कुलर मानचित्रों की समीक्षा करती हैं, असामान्य रक्त प्रवाह या वाहिका वृद्धि के क्षेत्रों की पहचान करती हैं, और तुरंत निष्कर्षों और उपचार निर्णयों पर चर्चा करती हैं।"
+        }
+      }
+    ],
+    "preparation": {
+      "en": [
+        "No special preparation is needed — no fasting, no dye, no IV",
+        "If dilation is required, bring sunglasses for after your appointment",
+        "Bring a list of current medications, especially blood thinners or diabetes medications",
+        "The test takes only 5–10 minutes for both eyes"
+      ],
+      "hi": [
+        "किसी विशेष तैयारी की आवश्यकता नहीं — कोई उपवास नहीं, कोई डाई नहीं, कोई IV नहीं",
+        "यदि डाइलेशन की आवश्यकता है, तो अपॉइंटमेंट के बाद के लिए धूप का चश्मा लाएँ",
+        "वर्तमान दवाओं की एक सूची लाएँ, विशेष रूप से रक्त पतला करने वाली या मधुमेह की दवाएँ",
+        "जाँच में दोनों आँखों के लिए केवल 5–10 मिनट लगते हैं"
+      ]
+    },
+    "relatedConditions": [
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "macular-degeneration-treatment-in-ranchi",
+      "retinal-laser-treatment-in-ranchi",
+      "retinal-detachment-surgery-in-ranchi"
+    ]
+  },
+  {
+    "slug": {
+      "en": "fundus-photography-in-ranchi",
+      "hi": "ranchi-mein-fundus-photography"
+    },
+    "category": "diagnostic",
+    "title": {
+      "en": "Fundus Photography in Ranchi",
+      "hi": "राँची में फंडस फोटोग्राफी"
+    },
+    "metaTitle": {
+      "en": "Fundus Photography in Ranchi | Retinal Imaging | Neurovision Clinic",
+      "hi": "राँची में फंडस फोटोग्राफी | रेटिनल इमेजिंग | Neurovision Clinic"
+    },
+    "metaDescription": {
+      "en": "Get fundus photography in Ranchi at Neurovision Clinic. Dr. Dibya Prabha (Retina Specialist) provides high-resolution retinal photography for documentation and monitoring of diabetic retinopathy, glaucoma, macular degeneration, and all eye conditions.",
+      "hi": "Neurovision Clinic में राँची में फंडस फोटोग्राफी करवाएँ। Dr. Dibya Prabha (रेटिना विशेषज्ञ) डायबिटिक रेटिनोपैथी, ग्लूकोमा, मैक्यूलर डीजनरेशन और सभी आँखों की स्थितियों के दस्तावेज़ीकरण और निगरानी के लिए उच्च-रिज़ॉल्यूशन रेटिनल फोटोग्राफी प्रदान करती हैं।"
+    },
+    "keywords": {
+      "en": [
+        "fundus photography Ranchi",
+        "retinal photography Ranchi",
+        "eye photography Ranchi",
+        "fundus camera Ranchi",
+        "retina photo Ranchi",
+        "eye imaging Ranchi",
+        "best fundus photography Jharkhand"
+      ],
+      "hi": [
+        "राँची में फंडस फोटोग्राफी",
+        "राँची में रेटिनल फोटोग्राफी",
+        "राँची में आँख की फोटोग्राफी",
+        "राँची में फंडस कैमरा",
+        "राँची में रेटिना फोटो",
+        "राँची में आँख की इमेजिंग",
+        "Jharkhand में सबसे अच्छी फंडस फोटोग्राफी"
+      ]
+    },
+    "hero": {
+      "label": {
+        "en": "Fundus Imaging",
+        "hi": "फंडस इमेजिंग"
+      },
+      "title": {
+        "en": "Fundus Photography in Ranchi",
+        "hi": "राँची में फंडस फोटोग्राफी"
+      },
+      "subtitle": {
+        "en": "High-resolution retinal photography for precise documentation and monitoring of eye diseases — performed and interpreted by Dr. Dibya Prabha, Retina Specialist, at Neurovision Clinic.",
+        "hi": "आँखों के रोगों के सटीक दस्तावेज़ीकरण और निगरानी के लिए उच्च-रिज़ॉल्यूशन रेटिनल फोटोग्राफी — Neurovision Clinic में रेटिना विशेषज्ञ Dr. Dibya Prabha द्वारा की जाती है और व्याख्या की जाती है।"
+      }
+    },
+    "faqs": [
+      {
+        "question": {
+          "en": "What is fundus photography?",
+          "hi": "फंडस फोटोग्राफी क्या है?"
+        },
+        "answer": {
+          "en": "Fundus photography is a specialized medical imaging technique that captures detailed, high-resolution color photographs of the retina (the back of the eye), including the optic nerve, macula, and retinal blood vessels. It creates a permanent visual record for disease monitoring and comparison over time.",
+          "hi": "फंडस फोटोग्राफी एक विशेष चिकित्सा इमेजिंग तकनीक है जो ऑप्टिक तंत्रिका, मैक्युला और रेटिनल रक्त वाहिकाओं सहित रेटिना (आँख के पीछे) की विस्तृत, उच्च-रिज़ॉल्यूशन रंगीन तस्वीरें लेती है। यह रोग निगरानी और समय के साथ तुलना के लिए एक स्थायी दृश्य रिकॉर्ड बनाती है।"
+        }
+      },
+      {
+        "question": {
+          "en": "Why is fundus photography done?",
+          "hi": "फंडस फोटोग्राफी क्यों की जाती है?"
+        },
+        "answer": {
+          "en": "Fundus photography documents the current state of the retina for comparison at future visits — essential for monitoring progressive conditions like diabetic retinopathy, glaucoma, and macular degeneration. It also helps educate patients by showing them what their retina looks like and explaining visible changes.",
+          "hi": "फंडस फोटोग्राफी भविष्य के दौरों पर तुलना के लिए रेटिना की वर्तमान स्थिति का दस्तावेज़ीकरण करती है — डायबिटिक रेटिनोपैथी, ग्लूकोमा और मैक्यूलर डीजनरेशन जैसी प्रगतिशील स्थितियों की निगरानी के लिए आवश्यक है। यह रोगियों को यह दिखाकर शिक्षित करने में भी मदद करती है कि उनका रेटिना कैसा दिखता है और दृश्य परिवर्तनों की व्याख्या करती है।"
+        }
+      },
+      {
+        "question": {
+          "en": "How long does fundus photography take?",
+          "hi": "फंडस फोटोग्राफी में कितना समय लगता है?"
+        },
+        "answer": {
+          "en": "The actual photography takes only a few minutes. Including dilation (if needed) and the overall eye examination, plan for 20–30 minutes at Neurovision Clinic.",
+          "hi": "वास्तविक फोटोग्राफी में केवल कुछ मिनट लगते हैं। डाइलेशन (यदि आवश्यक हो) और समग्र आँख परीक्षा सहित, Neurovision Clinic में 20–30 मिनट का समय निर्धारित करें।"
+        }
+      }
+    ],
+    "relatedPages": [
+      "oct-scan-in-ranchi",
+      "octa-scan-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "ophthalmologist-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "MedicalProcedure",
+    "testName": {
+      "en": "Fundus Photography",
+      "hi": "फंडस फोटोग्राफी"
+    },
+    "parentDepartment": "ophthalmology",
+    "whatIsIt": {
+      "en": "Fundus photography is a specialized ophthalmic imaging technique that captures high-resolution, full-color photographs of the fundus — the interior back surface of the eye including the retina, optic nerve head, macula, and retinal blood vessels. A fundus camera is essentially a specialized low-power microscope with an attached camera. The images serve as a permanent, objective record of retinal appearance, allowing Dr. Dibya Prabha at Neurovision Clinic to precisely monitor even subtle changes over time. This is critically important for chronic, progressive conditions like diabetic retinopathy, glaucoma, and age-related macular degeneration where year-over-year comparison guides treatment decisions.",
+      "hi": "फंडस फोटोग्राफी एक विशेष नेत्र इमेजिंग तकनीक है जो फंडस — रेटिना, ऑप्टिक तंत्रिका सिर, मैक्युला और रेटिनल रक्त वाहिकाओं सहित आँख की आंतरिक पिछली सतह — की उच्च-रिज़ॉल्यूशन, पूर्ण-रंगीन तस्वीरें लेती है। एक फंडस कैमरा अनिवार्य रूप से एक संलग्न कैमरे के साथ एक विशेष कम-शक्ति वाला माइक्रोस्कोप है। छवियाँ रेटिनल उपस्थिति के स्थायी, उद्देश्यपूर्ण रिकॉर्ड के रूप में काम करती हैं, जिससे Neurovision Clinic में Dr. Dibya Prabha समय के साथ सूक्ष्म परिवर्तनों की भी सटीक निगरानी कर सकती हैं। यह डायबिटिक रेटिनोपैथी, ग्लूकोमा और आयु-संबंधित मैक्यूलर डीजनरेशन जैसी पुरानी, प्रगतिशील स्थितियों के लिए अत्यंत महत्वपूर्ण है जहाँ साल-दर-साल तुलना उपचार निर्णयों का मार्गदर्शन करती है।"
+    },
+    "whyItIsDone": {
+      "en": [
+        "Document baseline retinal appearance for future comparison and disease monitoring",
+        "Monitor diabetic retinopathy progression by comparing serial photographs over time",
+        "Track glaucoma by documenting optic nerve head appearance and cupping",
+        "Record macular degeneration changes — drusen size, number, and progression",
+        "Document retinal findings for patient education — seeing their own retina helps patients understand their condition",
+        "Provide permanent medical record for medico-legal documentation",
+        "Screen for retinal toxicity from medications like hydroxychloroquine"
+      ],
+      "hi": [
+        "भविष्य की तुलना और रोग निगरानी के लिए आधारभूत रेटिनल उपस्थिति का दस्तावेज़ीकरण",
+        "समय के साथ क्रमिक तस्वीरों की तुलना करके डायबिटिक रेटिनोपैथी की प्रगति की निगरानी",
+        "ऑप्टिक तंत्रिका सिर की उपस्थिति और कपिंग का दस्तावेज़ीकरण करके ग्लूकोमा पर नज़र रखना",
+        "मैक्यूलर डीजनरेशन परिवर्तनों को रिकॉर्ड करना — ड्रूज़न आकार, संख्या और प्रगति",
+        "रोगी शिक्षा के लिए रेटिनल निष्कर्षों का दस्तावेज़ीकरण — अपना स्वयं का रेटिना देखने से रोगियों को अपनी स्थिति समझने में मदद मिलती है",
+        "मेडिको-लीगल दस्तावेज़ीकरण के लिए स्थायी चिकित्सा रिकॉर्ड प्रदान करना",
+        "हाइड्रोक्सीक्लोरोक्वीन जैसी दवाओं से रेटिनल विषाक्तता की जाँच"
+      ]
+    },
+    "procedureSteps": [
+      {
+        "step": 1,
+        "title": {
+          "en": "Pupil Dilation",
+          "hi": "पुतली फैलाना"
+        },
+        "description": {
+          "en": "Eye drops are instilled to dilate your pupils for a wide, clear view of the retina. Dilation takes 15–20 minutes to fully take effect.",
+          "hi": "रेटिना का व्यापक, स्पष्ट दृश्य प्राप्त करने के लिए आपकी पुतलियों को फैलाने के लिए आई ड्रॉप दी जाती हैं। फैलने में पूरी तरह से प्रभावी होने में 15–20 मिनट लगते हैं।"
+        }
+      },
+      {
+        "step": 2,
+        "title": {
+          "en": "Positioning",
+          "hi": "स्थिति निर्धारण"
+        },
+        "description": {
+          "en": "You sit at the fundus camera with your chin on the chin rest and forehead against the support bar — very similar to a slit-lamp exam.",
+          "hi": "आप अपनी ठुड्डी को चिन रेस्ट पर और माथे को सपोर्ट बार पर टिकाकर फंडस कैमरे पर बैठते हैं — स्लिट-लैंप परीक्षा के समान।"
+        }
+      },
+      {
+        "step": 3,
+        "title": {
+          "en": "Image Capture",
+          "hi": "छवि कैप्चर"
+        },
+        "description": {
+          "en": "You look at a fixation target while the camera captures images. A brief flash of light indicates each photo being taken. Multiple images are captured of different retinal areas. The process takes 2–5 minutes.",
+          "hi": "आप एक फिक्सेशन लक्ष्य को देखते हैं जबकि कैमरा छवियाँ कैप्चर करता है। प्रकाश की एक संक्षिप्त चमक प्रत्येक फोटो लिए जाने का संकेत देती है। विभिन्न रेटिनल क्षेत्रों की कई छवियाँ कैप्चर की जाती हैं। इस प्रक्रिया में 2–5 मिनट लगते हैं।"
+        }
+      },
+      {
+        "step": 4,
+        "title": {
+          "en": "Review",
+          "hi": "समीक्षा"
+        },
+        "description": {
+          "en": "Dr. Dibya Prabha reviews the images immediately, compares them to any previous photographs, and discusses the findings with you.",
+          "hi": "Dr. Dibya Prabha तुरंत छवियों की समीक्षा करती हैं, उनकी तुलना किसी भी पिछली तस्वीरों से करती हैं, और आपके साथ निष्कर्षों पर चर्चा करती हैं।"
+        }
+      }
+    ],
+    "preparation": {
+      "en": [
+        "Bring sunglasses — your eyes will be light-sensitive for 2–4 hours after dilation",
+        "Arrange transportation if possible — dilated pupils make driving difficult and potentially unsafe",
+        "Bring your previous eye records or fundus photographs if taken elsewhere",
+        "No fasting or other special preparation is required"
+      ],
+      "hi": [
+        "धूप का चश्मा लाएँ — डाइलेशन के बाद आपकी आँखें 2–4 घंटे के लिए प्रकाश के प्रति संवेदनशील होंगी",
+        "यदि संभव हो तो परिवहन की व्यवस्था करें — फैली हुई पुतलियाँ ड्राइविंग को कठिन और संभावित रूप से असुरक्षित बनाती हैं",
+        "यदि कहीं और लिए गए हों तो अपने पिछले आँख के रिकॉर्ड या फंडस तस्वीरें लाएँ",
+        "किसी उपवास या अन्य विशेष तैयारी की आवश्यकता नहीं है"
+      ]
+    },
+    "relatedConditions": [
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "macular-degeneration-treatment-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "retinal-detachment-surgery-in-ranchi"
+    ]
+  }
+]

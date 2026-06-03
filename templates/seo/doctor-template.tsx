@@ -1,20 +1,29 @@
 import { DoctorSeoPage } from "@/lib/seo-pages/types";
 import { CLINIC } from "@/lib/seo-pages/constants";
+import { resolveLocale } from "@/i18n/utils";
+import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
+import { Icons } from "@/components/shared/icons";
 
-export default function DoctorTemplate({ page }: { page: DoctorSeoPage }) {
+function getEducationIcon(degree: string) {
+  if (degree.includes("MBBS")) return Icons.graduationCap;
+  if (degree.includes("MD") || degree.includes("MS")) return Icons.bookOpen;
+  if (degree.includes("DM") || degree.includes("Fellow")) return Icons.microscope;
+  return Icons.building2;
+}
+
+export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; lang: string }) {
+  const t = useTranslations("templates.doctor");
   return (
     <main>
-      {/* Hero */}
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
-          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
-          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{page.hero.title}</h1>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
+          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{resolveLocale(page.hero.label, lang)}</span>
+          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{resolveLocale(page.hero.title, lang)}</h1>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{resolveLocale(page.hero.subtitle, lang)}</p>
         </div>
       </section>
 
-      {/* Doctor profile */}
       <section className="max-w-4xl mx-auto px-4 py-10">
         <div className="flex flex-col md:flex-row gap-8 items-start">
           <div className="shrink-0">
@@ -27,78 +36,76 @@ export default function DoctorTemplate({ page }: { page: DoctorSeoPage }) {
           <div>
             <h2 className="text-2xl font-bold mb-2">{page.doctorName}</h2>
             <p className="text-primary font-medium mb-4">{page.qualifications}</p>
-            <p className="text-foreground leading-relaxed">{page.bio}</p>
+            <p className="text-foreground leading-relaxed">{resolveLocale(page.bio, lang)}</p>
           </div>
         </div>
       </section>
 
-      {/* Education */}
       <section className="bg-muted py-10">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold mb-6">Education & Training</h2>
+          <h2 className="text-2xl font-bold mb-6">{t("educationAndTraining")}</h2>
           <div className="space-y-4">
-            {page.education.map((edu, i) => (
+            {page.education.map((edu, i) => {
+              const EduIcon = getEducationIcon(edu.degree);
+              return (
               <div key={i} className="flex items-center gap-4 bg-card p-4 rounded-lg border border-border">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold shrink-0">
-                  {edu.degree.includes("MBBS") ? "🎓" : edu.degree.includes("MD") || edu.degree.includes("MS") ? "📚" : edu.degree.includes("DM") || edu.degree.includes("Fellow") ? "🔬" : "🏥"}
+                  <EduIcon className="size-5" />
                 </div>
                 <div>
                   <h3 className="font-semibold text-foreground">{edu.degree}</h3>
                   <p className="text-muted-foreground">{edu.institution}</p>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* Specializations */}
       <section className="max-w-4xl mx-auto px-4 py-10">
-        <h2 className="text-2xl font-bold mb-6">Specializations & Expertise</h2>
+        <h2 className="text-2xl font-bold mb-6">{t("specializationsAndExpertise")}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {page.specializations.map((spec, i) => (
             <div key={i} className="flex items-center gap-3 p-3 bg-primary/5 rounded-lg border border-primary/20">
-              <span className="text-primary font-bold shrink-0">✦</span>
+              <Icons.star className="size-4 text-primary shrink-0 mt-0.5" />
               <span className="text-foreground">{spec}</span>
             </div>
           ))}
         </div>
       </section>
 
-      {/* Achievements */}
       <section className="bg-muted py-10">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold mb-6">Achievements & Recognition</h2>
+          <h2 className="text-2xl font-bold mb-6">{t("achievementsAndRecognition")}</h2>
           <div className="space-y-4">
             {page.achievements.map((achievement, i) => (
               <div key={i} className="bg-card border border-border rounded-lg p-5">
-                <h3 className="text-lg font-semibold text-primary mb-2">{achievement.title}</h3>
-                <p className="text-muted-foreground">{achievement.description}</p>
+                <h3 className="text-lg font-semibold text-primary mb-2">{resolveLocale(achievement.title, lang)}</h3>
+                <p className="text-muted-foreground">{resolveLocale(achievement.description, lang)}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* CTA */}
       <section className="bg-primary text-primary-foreground py-12 px-4 text-center">
         <div className="max-w-2xl mx-auto">
-          <h2 className="text-2xl font-bold mb-4">Book an Appointment with {page.doctorName}</h2>
-          <p className="text-primary-foreground/90 mb-2">Visit {CLINIC.name}, Ranchi. Open Mon–Sat, 9 AM – 8 PM.</p>
+          <h2 className="text-2xl font-bold mb-4">{t("bookAppointmentWith", { doctor: page.doctorName })}</h2>
+          <p className="text-primary-foreground/90 mb-2">{t("visitClinic", { clinic: CLINIC.name })}</p>
           <a href={page.clinician === "dr-lahre" ? CLINIC.maps.lahre : CLINIC.maps.prabha}
-             target="_blank" rel="noopener noreferrer"
-             className="inline-flex items-center gap-2 text-primary-foreground/90 hover:text-primary-foreground hover:underline mb-6 font-medium">
-            Get directions on Google Maps →
+            target="_blank" rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-primary-foreground/90 hover:text-primary-foreground hover:underline mb-6 font-medium">
+            Get directions on Google Maps &rarr;
           </a>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`tel:${"+91 99557 07207"}`} className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">Call +91 99557 07207</a>
+            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">Call +91 99557 07207</a>
             <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">WhatsApp Us</a>
           </div>
         </div>
       </section>
 
-      {/* Related pages */}
-      <RelatedPages slugs={page.relatedPages} />
+      <RelatedPages slugs={page.relatedPages} lang={lang} />
     </main>
   );
 }

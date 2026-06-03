@@ -50,6 +50,18 @@ import {
   Activity,
   Users,
   Heart,
+  Bone,
+  Microscope,
+  Pill,
+  Handshake,
+  Zap,
+  Camera,
+  Target,
+  Syringe,
+  Stethoscope,
+  ClipboardList,
+  GraduationCap,
+  Building2,
 } from "lucide-react";
 
 export type Icon = LucideIcon;
@@ -66,6 +78,7 @@ export const Icons = {
   chevronRight: ChevronRight,
   chevronDown: ChevronDown,
   brain: Brain,
+  bone: Bone,
   bookOpen: BookOpen,
   check: Check,
   share: Share,
@@ -127,7 +140,17 @@ export const Icons = {
     </svg>
   ),
 
-
+  microscope: Microscope,
+  pill: Pill,
+  handshake: Handshake,
+  zap: Zap,
+  camera: Camera,
+  target: Target,
+  syringe: Syringe,
+  stethoscope: Stethoscope,
+  clipboardList: ClipboardList,
+  graduationCap: GraduationCap,
+  building2: Building2,
 
   help: HelpCircle,
   home: Home,

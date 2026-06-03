@@ -1,14 +1,19 @@
 import { CLINIC } from "@/lib/seo-pages/constants";
+import { useTranslations } from "next-intl";
+import { Icons } from "@/components/shared/icons";
 
-export default function ClinicInfoBar() {
+export default function ClinicInfoBar({ lang }: { lang: string }) {
+  const t = useTranslations("clinic");
+  const common = useTranslations("common");
+
   return (
     <section className="bg-card text-foreground py-10 px-4 border-t">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl font-bold mb-6 text-center">{CLINIC.name}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="p-4">
-            <div className="text-2xl mb-2">📍</div>
-            <h3 className="font-semibold mb-1">Address</h3>
+            <Icons.mapPin className="size-6 mx-auto mb-2 text-primary" />
+            <h3 className="font-semibold mb-1">{t("address")}</h3>
             <p className="text-muted-foreground text-sm">{CLINIC.address.full}</p>
             <a
               href={CLINIC.mapsUrl}
@@ -16,31 +21,31 @@ export default function ClinicInfoBar() {
               rel="noopener noreferrer"
               className="text-primary/80 text-sm hover:underline mt-1 inline-block"
             >
-              View on Google Maps
+              {common("viewOnGoogleMaps")}
             </a>
           </div>
           <div className="p-4">
-            <div className="text-2xl mb-2">📞</div>
-            <h3 className="font-semibold mb-1">Phone</h3>
+            <Icons.phone className="size-6 mx-auto mb-2 text-primary" />
+            <h3 className="font-semibold mb-1">{t("phone")}</h3>
             <a href={`tel:${CLINIC.phone}`} className="text-primary/80 hover:underline">
               {CLINIC.phoneDisplay}
             </a>
           </div>
           <div className="p-4">
-            <div className="text-2xl mb-2">💬</div>
-            <h3 className="font-semibold mb-1">WhatsApp</h3>
+            <Icons.messages className="size-6 mx-auto mb-2 text-primary" />
+            <h3 className="font-semibold mb-1">{t("whatsapp")}</h3>
             <a
               href={CLINIC.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
               className="text-green-400 dark:text-green-300 hover:underline"
             >
-              Chat with us
+              {t("chatWithUs")}
             </a>
           </div>
           <div className="p-4">
-            <div className="text-2xl mb-2">🕐</div>
-            <h3 className="font-semibold mb-1">Hours</h3>
+            <Icons.clock className="size-6 mx-auto mb-2 text-primary" />
+            <h3 className="font-semibold mb-1">{t("hours")}</h3>
             <p className="text-muted-foreground text-sm">{CLINIC.hours.full}</p>
           </div>
         </div>

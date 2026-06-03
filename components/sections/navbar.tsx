@@ -1,16 +1,41 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
 import BookAppointmentBtn from "../BookAppointmentBtn";
+import { ThemeToggle } from "../ThemeToggle";
 import { useState } from "react";
 import { Icons } from "../shared/icons";
 import Image from "next/image";
+import LanguageSwitcher from "../shared/language-switcher";
 
-export const Navbar = () => {
+export const Navbar = ({
+  lang,
+  enHref,
+  hiHref,
+}: {
+  lang: string;
+  enHref?: string;
+  hiHref?: string;
+}) => {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
+  const t = useTranslations("nav");
+  const cta = useTranslations("cta");
 
-  const isActive = (href: string) => pathname === href;
+  const prefix = lang === "hi" ? "/hi" : "";
+
+  const isActive = (href: string) => {
+    if (lang === "hi") return pathname === `/hi${href}` || pathname === href;
+    return pathname === href;
+  };
+
+  const navLinks = [
+    { href: "/neurology", icon: Icons.brain },
+    { href: "/ophthalmology", icon: Icons.eye },
+    { href: "/doctors", icon: null },
+    { href: "/videos", icon: null },
+  ];
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-lg">
@@ -18,7 +43,7 @@ export const Navbar = () => {
         <div className="flex flex-wrap items-center justify-between py-4 gap-6 md:gap-0">
           {/* Logo */}
           <div className="relative z-20 w-full flex justify-between lg:w-max">
-            <Link href="/" className="flex items-center space-x-2" aria-label="logo">
+            <Link href={lang === "hi" ? "/hi" : "/"} className="flex items-center space-x-2" aria-label="logo">
               <Image src="/logo.svg" alt="Neurovision Logo" width={36} height={36} />
               <h1 className="text-3xl font-bold">Neurovision</h1>
             </Link>
@@ -41,75 +66,48 @@ export const Navbar = () => {
           {isOpen && (
             <div className="fixed inset-0 h-screen w-screen bg-secondary backdrop-blur-lg lg:hidden z-10">
               <div className="flex flex-col items-center justify-center h-full space-y-6">
-                <Link
-                  href="/neurology"
-                  className={`flex items-center gap-2 text-xl font-medium hover:text-primary transition-colors ${isActive("/neurology") ? "text-primary" : ""}`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  <Icons.brain className="h-4 w-4" />
-                  Neurology
-                </Link>
-                <Link
-                  href="/ophthalmology"
-                  className={`flex items-center gap-2 text-xl font-medium hover:text-primary transition-colors ${isActive("/ophthalmology") ? "text-primary" : ""}`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  <Icons.eye className="h-4 w-4" />
-                  Ophthalmology
-                </Link>
-                <Link
-                  href="/doctors"
-                  className={`text-xl font-medium hover:text-primary transition-colors ${isActive("/doctors") ? "text-primary" : ""}`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  Doctors
-                </Link>
-                <Link
-                  href="/videos"
-                  className={`text-xl font-medium hover:text-primary transition-colors ${isActive("/videos") ? "text-primary" : ""}`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  Videos
-                </Link>
+                {navLinks.map(({ href, icon: Icon }) => (
+                  <Link
+                    key={href}
+                    href={`${prefix}${href}`}
+                    className={`flex items-center gap-2 text-xl font-medium hover:text-primary transition-colors ${isActive(href) ? "text-primary" : ""}`}
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {Icon && <Icon className="h-4 w-4" />}
+                    {t(href.slice(1) as "neurology" | "ophthalmology" | "doctors" | "videos")}
+                  </Link>
+                ))}
 
-                <div className="mt-6">
-                  <BookAppointmentBtn buttonText="Book Appointment" />
+                <div className="mt-4">
+                  <ThemeToggle />
+                </div>
+                <div className="mt-4">
+                  <LanguageSwitcher currentLang={lang} enHref={enHref} hiHref={hiHref} />
+                </div>
+                <div className="mt-4">
+                  <BookAppointmentBtn buttonText={cta("bookAppointment")} />
                 </div>
               </div>
             </div>
           )}
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-6">
             <nav className="flex items-center gap-8" role="navigation" aria-label="Main navigation">
-              <Link
-                href="/neurology"
-                className={`flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors ${isActive("/neurology") ? "text-primary" : ""}`}
-              >
-                <Icons.brain className="h-4 w-4" />
-                Neurology
-              </Link>
-              <Link
-                href="/ophthalmology"
-                className={`flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors ${isActive("/ophthalmology") ? "text-primary" : ""}`}
-              >
-                <Icons.eye className="h-4 w-4" />
-                Ophthalmology
-              </Link>
-              <Link
-                href="/doctors"
-                className={`text-sm font-medium hover:text-primary transition-colors ${isActive("/doctors") ? "text-primary" : ""}`}
-              >
-                Doctors
-              </Link>
-              <Link
-                href="/videos"
-                className={`text-sm font-medium hover:text-primary transition-colors ${isActive("/videos") ? "text-primary" : ""}`}
-              >
-                Videos
-              </Link>
+              {navLinks.map(({ href, icon: Icon }) => (
+                <Link
+                  key={href}
+                  href={`${prefix}${href}`}
+                  className={`flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors ${isActive(href) ? "text-primary" : ""}`}
+                >
+                  {Icon && <Icon className="h-4 w-4" />}
+                  {t(href.slice(1) as "neurology" | "ophthalmology" | "doctors" | "videos")}
+                </Link>
+              ))}
             </nav>
-            <BookAppointmentBtn buttonText="Contact Us" />
+            <LanguageSwitcher currentLang={lang} enHref={enHref} hiHref={hiHref} />
+            <ThemeToggle />
+            <BookAppointmentBtn buttonText={cta("contactUs")} />
           </div>
         </div>
       </nav>

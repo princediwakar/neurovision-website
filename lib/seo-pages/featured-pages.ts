@@ -1,20 +1,33 @@
-import { seoPageMap } from "./registry";
+import { getSeoPage } from "./registry";
+import { resolveLocale } from "@/i18n/utils";
 
 interface FeaturedPage {
   slug: string;
   title: string;
-  description: string;
+  shortName: string;
+  label: string;
+  department: "neurology" | "ophthalmology";
 }
 
-function resolve(slugs: string[]): FeaturedPage[] {
+function resolve(slugs: string[], lang: string = "en"): FeaturedPage[] {
   return slugs
     .map((slug) => {
-      const page = seoPageMap.get(slug);
+      const page = getSeoPage(slug, "en");
       if (!page) return null;
+      const resolvedSlug = lang === "hi" ? page.slug.hi : page.slug.en;
+      const department =
+        page.category === "condition" && "parentDepartment" in page
+          ? (page as { parentDepartment: string }).parentDepartment as "neurology" | "ophthalmology"
+          : "neurology";
       return {
-        slug: page.slug,
-        title: page.title,
-        description: page.hero.subtitle,
+        slug: resolvedSlug,
+        title: resolveLocale(page.title, lang),
+        shortName: resolveLocale(
+          "conditionName" in page ? (page as { conditionName: { en: string; hi: string } }).conditionName : page.title,
+          lang
+        ),
+        label: resolveLocale(page.hero.label, lang),
+        department,
       };
     })
     .filter((p): p is FeaturedPage => p !== null);
@@ -59,18 +72,18 @@ const footerEyeSlugs = [
   "macular-degeneration-treatment-in-ranchi",
 ];
 
-export function getFeaturedHomepageConditions(): FeaturedPage[] {
-  return resolve(homepageSlugs);
+export function getFeaturedHomepageConditions(lang: string = "en"): FeaturedPage[] {
+  return resolve(homepageSlugs, lang);
 }
 
-export function getFeaturedFooterSpecialists(): FeaturedPage[] {
-  return resolve(footerSpecialistSlugs);
+export function getFeaturedFooterSpecialists(lang: string = "en"): FeaturedPage[] {
+  return resolve(footerSpecialistSlugs, lang);
 }
 
-export function getFeaturedFooterNeuroConditions(): FeaturedPage[] {
-  return resolve(footerNeuroSlugs);
+export function getFeaturedFooterNeuroConditions(lang: string = "en"): FeaturedPage[] {
+  return resolve(footerNeuroSlugs, lang);
 }
 
-export function getFeaturedFooterEyeConditions(): FeaturedPage[] {
-  return resolve(footerEyeSlugs);
+export function getFeaturedFooterEyeConditions(lang: string = "en"): FeaturedPage[] {
+  return resolve(footerEyeSlugs, lang);
 }

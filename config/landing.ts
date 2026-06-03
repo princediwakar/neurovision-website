@@ -119,48 +119,56 @@ export const testimonials: TestimonialType[] = [
 
 export const patientTestimonials = [
   {
+    id: "ramesh",
     name: "Ramesh Kumar",
     location: "Ranchi, Jharkhand",
     review: "I struggled with chronic migraines for years. Dr. Yuvraj Lahre’s treatment plan finally gave me relief. I can’t thank him enough!",
     disease: "Chronic Migraines",
   },
   {
+    id: "sunita",
     name: "Sunita Devi",
     location: "Patna, Bihar",
     review: "After my retinal detachment, I thought I’d never see clearly again. Dr. Dibya Prabha’s surgery restored my vision. She’s a miracle worker!",
     disease: "Retinal Detachment",
   },
   {
+    id: "amit",
     name: "Amit Singh",
     location: "Durgapur, West Bengal",
     review: "A spinal injury left me unable to walk. Neurovision’s team not only treated me but also gave me hope. I’m back to my daily routine now.",
     disease: "Spinal Injury",
   },
   {
+    id: "priya",
     name: "Priya Sharma",
     location: "Raipur, Chhattisgarh",
     review: "Living with epilepsy was terrifying until I met Dr. Lahre. His expertise and care have made managing my condition so much easier.",
     disease: "Epilepsy",
   },
   {
+    id: "rajesh",
     name: "Rajesh Mehta",
     location: "Jamshedpur, Jharkhand",
     review: "Cataracts made my world blurry. Dr. Prabha’s surgery gave me clear vision again. The entire process was smooth and professional.",
     disease: "Cataract",
   },
   {
+    id: "anita",
     name: "Anita Das",
     location: "Kolkata, West Bengal",
     review: "Nerve pain was disrupting my life. Neurovision’s team diagnosed the issue and provided a treatment plan that worked wonders. I’m pain-free now!",
     disease: "Nerve Pain",
   },
   {
+    id: "vikram",
     name: "Vikram Patel",
     location: "Bokaro, Jharkhand",
     review: "I had a stroke that left me with mobility issues. Dr. Lahre’s rehabilitation plan helped me regain my strength and independence.",
     disease: "Post-Stroke Rehabilitation",
   },
   {
+    id: "meena",
     name: "Meena Yadav",
     location: "Gaya, Bihar",
     review: "Glaucoma was slowly taking my vision. Dr. Prabha’s timely intervention saved my eyesight. I’m forever grateful to her and the team.",

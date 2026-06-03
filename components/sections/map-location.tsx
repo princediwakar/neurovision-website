@@ -1,15 +1,20 @@
+"use client"
 import { HeaderSection } from "@/components/shared/header-section";
 import { Icons } from "@/components/shared/icons";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
-export default function MapAddress() {
+export default function MapAddress({ lang }: { lang?: string }) {
+  const t = useTranslations("sections.map");
+  const common = useTranslations("common");
+
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50/20 to-teal-50/10">
       <div className="container max-w-7xl mx-auto">
         <HeaderSection
-          label="Our Location"
-          title="Neurovision Ranchi"
-          subtitle="1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217"
+          label={t("label")}
+          title={t("title")}
+          subtitle={t("subtitle")}
         />
         <div className="mt-8 flex flex-col items-center gap-6">
           <div className="rounded-lg overflow-hidden shadow-lg w-full max-w-4xl">
@@ -31,7 +36,7 @@ export default function MapAddress() {
             className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-full transition-all hover:bg-primary/90"
           >
             <Icons.mapPin className="h-5 w-5" />
-            <span>Get Directions</span>
+            <span>{common("getDirections")}</span>
           </Link>
         </div>
       </div>

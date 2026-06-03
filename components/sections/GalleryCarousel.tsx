@@ -1,48 +1,47 @@
-"use client";
+"use client"
 import { Carousel, CarouselContent, CarouselItem, CarouselApi, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { useTranslations } from "next-intl";
 
-// Define the type for the image object
 interface ImageType {
   src: string;
   alt: string;
   width: number;
   height: number;
   createdAt: Date;
-
 }
 
-// Define the props for the GalleryPage component
 interface GalleryPageProps {
   images: ImageType[];
+  lang?: string;
 }
 
-export default function GalleryCarousel({ images }: GalleryPageProps) {
+export default function GalleryCarousel({ images, lang }: GalleryPageProps) {
   const [api, setApi] = useState<CarouselApi>();
-
-  // Sort images by createdAt descending (latest first)
+  const t = useTranslations("gallery");
+  const common = useTranslations("common");
   const sortedImages = [...images].sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
 
   useEffect(() => {
     if (!api) return;
-
     const interval = setInterval(() => {
       api.scrollNext();
-    }, 4500); // Change slide every 4.5 seconds
-
+    }, 4500);
     return () => clearInterval(interval);
   }, [api]);
 
+  const prefix = lang === "hi" ? "/hi" : "";
+
   return (
     <section className="py-12 sm:py-16 lg:py-20 ">
-      <div className="container max-w-5xl">
+      <div className="mx-auto w-full max-w-5xl">
         <div className="text-center mb-12">
-          <h2 className="text-5xl font-bold text-foreground">Gallery</h2>
+          <h2 className="text-5xl font-bold text-foreground">{t("title")}</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Explore the state-of-the-art facilities at Neurovision, designed to provide the best care for our patients.
+            {t("subtitle")}
           </p>
         </div>
         <Carousel
@@ -65,7 +64,6 @@ export default function GalleryCarousel({ images }: GalleryPageProps) {
                     className="rounded-xl shadow-lg object-cover w-full h-full"
                     priority
                   />
-
                 </div>
               </CarouselItem>
             ))}
@@ -74,13 +72,13 @@ export default function GalleryCarousel({ images }: GalleryPageProps) {
           <CarouselNext />
         </Carousel>
         <div className="flex justify-center mt-8">
-          <Link href="/gallery">
+          <Link href={`${prefix}/gallery`}>
             <Button variant="outline" className="text-lg px-8 py-6 rounded-4xl cursor-pointer">
-              View All Images
+              {common("loadMore")}
             </Button>
           </Link>
         </div>
       </div>
     </section>
   );
-} 
+}
