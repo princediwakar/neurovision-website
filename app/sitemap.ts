@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { getAllSlugs, allEnPages, allHiPages, enToHiSlug } from '@/lib/seo-pages/registry'
+import { allEnPages, allHiPages } from '@/lib/seo-pages/registry'
 import { CLINIC } from '@/lib/seo-pages/constants'
 
 export default function sitemap(): MetadataRoute.Sitemap {

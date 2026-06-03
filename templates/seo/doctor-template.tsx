@@ -14,6 +14,9 @@ function getEducationIcon(degree: string) {
 
 export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; lang: string }) {
   const t = useTranslations("templates.doctor");
+  const tc = useTranslations("common");
+  const ta = useTranslations("cta");
+  const tcl = useTranslations("clinic");
   return (
     <main>
       <section className="bg-card text-foreground py-16 px-4">
@@ -92,15 +95,15 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
       <section className="bg-primary text-primary-foreground py-12 px-4 text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold mb-4">{t("bookAppointmentWith", { doctor: page.doctorName })}</h2>
-          <p className="text-primary-foreground/90 mb-2">{t("visitClinic", { clinic: CLINIC.name })}</p>
+          <p className="text-primary-foreground/90 mb-2">{t("visitClinic", { clinic: tcl("name") })}</p>
           <a href={page.clinician === "dr-lahre" ? CLINIC.maps.lahre : CLINIC.maps.prabha}
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-primary-foreground/90 hover:text-primary-foreground hover:underline mb-6 font-medium">
-            Get directions on Google Maps &rarr;
+            {tc("getDirections")} &rarr;
           </a>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">Call +91 99557 07207</a>
-            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">WhatsApp Us</a>
+            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">{ta("callToBook", { phone: "+91 99557 07207" })}</a>
+            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">{ta("whatsappUs")}</a>
           </div>
         </div>
       </section>

@@ -1,6 +1,5 @@
 import { DiagnosticSeoPage } from "@/lib/seo-pages/types";
-import { DOCTORS } from "@/lib/seo-pages/constants";
-import { resolveSlug } from "@/lib/seo-pages/registry";
+import { getSeoPage, resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ProcedureSteps from "@/components/seo/procedure-steps";
@@ -8,7 +7,6 @@ import FaqSection from "@/components/seo/faq-section";
 
 export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeoPage; lang: string }) {
   const t = useTranslations("templates.diagnostic");
-  const doctorQual = page.parentDepartment === "neurology" ? DOCTORS.lahre.name : page.parentDepartment === "ophthalmology" ? DOCTORS.prabha.name : `Dr. Yuvraj Lahre & Dr. Dibya Prabha`;
   const testName = page.testName;
   return (
     <main>
@@ -61,14 +59,17 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
       {page.relatedConditions.length > 0 && (
         <section className="max-w-4xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-4">{t("relatedConditions")}</h2>
-          <p className="text-foreground mb-4">{page.testName} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each.</p>
+          <p className="text-foreground mb-4">{t("relatedConditionsIntro", { testName: page.testName })}</p>
           <div className="flex flex-wrap gap-2">
             {page.relatedConditions.map((slug) => {
               const resolved = resolveSlug(slug, lang);
+              const resolvedPage = getSeoPage(resolved, lang);
+              const displayName = resolvedPage?.title
+                ?? slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()).replace(" In Ranchi", " in Ranchi");
               const href = lang === "hi" ? `/hi/${resolved}` : `/${resolved}`;
               return (
                 <a key={slug} href={href} className="px-3 py-1.5 bg-primary/5 text-primary rounded-full text-sm hover:bg-primary/10 transition-colors border border-primary/20">
-                  {slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()).replace(" In Ranchi", " in Ranchi")}
+                  {displayName}
                 </a>
               );
             })}

@@ -1,13 +1,16 @@
 import { LocationSeoPage } from "@/lib/seo-pages/types";
-import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
+import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
 
 export default function LocationTemplate({ page, lang }: { page: LocationSeoPage; lang: string }) {
   const t = useTranslations("templates.location");
-  const doctorName = page.clinician === "dr-lahre" ? DOCTORS.lahre.name : DOCTORS.prabha.name;
-  const doctorTitle = page.clinician === "dr-lahre" ? "Neurologist" : "Ophthalmologist & Retina Specialist";
+  const td = useTranslations("doctors");
+  const tc = useTranslations("common");
+  const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : td("prabhaName");
+  const doctorTitle = page.clinician === "dr-lahre" ? td("lahreTitle") : td("prabhaTitle");
+  const department = page.clinician === "dr-lahre" ? t("neurological") : t("ophthalmologyRetinal");
   const city = page.targetCity;
   return (
     <main>
@@ -22,11 +25,14 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
       <section className="max-w-4xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("doctorServing", { doctorTitle, city })}</h2>
         <p className="text-foreground text-lg mb-4">
-          Neurovision Clinic in Ranchi, led by {doctorName} ({doctorTitle}), provides specialized
-          {" "}{page.clinician === "dr-lahre" ? "neurological" : "ophthalmology and retinal"} care to patients from{" "}
-          {city}, {page.targetState}, and the surrounding region. Located just{" "}
-          {page.distanceFromRanchi} from {city}, our clinic offers accessible, high-quality care
-          that may not be readily available in your city.
+          {t("clinicDescription", {
+            doctorName,
+            doctorTitle,
+            department,
+            city,
+            state: page.targetState,
+            distance: page.distanceFromRanchi,
+          })}
         </p>
       </section>
 
@@ -37,7 +43,7 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
           <a href={page.clinician === "dr-lahre" ? CLINIC.maps.lahre : CLINIC.maps.prabha}
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-primary hover:underline mt-3 font-medium">
-            Get directions on Google Maps &rarr;
+            {tc("getDirections")} &rarr;
           </a>
         </div>
       </section>

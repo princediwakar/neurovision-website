@@ -9,12 +9,12 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
   return (
     <section className="bg-card text-foreground py-10 px-4 border-t">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl font-bold mb-6 text-center">{CLINIC.name}</h2>
+        <h2 className="text-2xl font-bold mb-6 text-center">{t("name")}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="p-4">
             <Icons.mapPin className="size-6 mx-auto mb-2 text-primary" />
             <h3 className="font-semibold mb-1">{t("address")}</h3>
-            <p className="text-muted-foreground text-sm">{CLINIC.address.full}</p>
+            <p className="text-muted-foreground text-sm">{t("fullAddress")}</p>
             <a
               href={CLINIC.mapsUrl}
               target="_blank"

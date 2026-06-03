@@ -10,6 +10,7 @@
     "bookAppointment": "Book Appointment",
     "contactUs": "Contact Us",
     "callNow": "Call Now",
+    "callToBook": "Call {phone}",
     "whatsappUs": "WhatsApp Us"
   },
   "footer": {
@@ -26,7 +27,22 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "neurology": "Neurology",
-    "ophthalmology": "Ophthalmology"
+    "ophthalmology": "Ophthalmology",
+    "neurologist": "Neurologist",
+    "ophthalmologist": "Ophthalmologist",
+    "eyeSpecialist": "Eye Specialist",
+    "retinaSpecialist": "Retina Specialist",
+    "migraine": "Migraine",
+    "epilepsy": "Epilepsy",
+    "stroke": "Stroke",
+    "spineBackPain": "Spine & Back Pain",
+    "parkinsonsDisease": "Parkinson's Disease",
+    "neuropathy": "Neuropathy",
+    "cataract": "Cataract",
+    "glaucoma": "Glaucoma",
+    "diabeticRetinopathy": "Diabetic Retinopathy",
+    "retinalDetachment": "Retinal Detachment",
+    "macularDegeneration": "Macular Degeneration"
   },
   "common": {
     "readMore": "Read More",
@@ -69,11 +85,17 @@
     "educationAndTraining": "Education & Training",
     "achievements": "Achievements",
     "specializations": "Specializations",
+    "lahreName": "Dr. Yuvraj Lahre",
+    "prabhaName": "Dr. Dibya Prabha",
+    "lahreTitle": "Neurologist",
+    "prabhaTitle": "Ophthalmologist & Retina Specialist",
     "lahreBio": "Dr. Yuvraj Lahre is passionate about bringing advanced neurology care to Ranchi and surrounding areas. He believes in treating each patient with empathy and understanding, ensuring they receive the best possible care.",
     "prabhaBio": "Dr. Dibya Prabha is dedicated to providing cutting-edge eye care to the people of Ranchi and nearby regions. She is known for her compassionate approach and commitment to patient well-being."
   },
   "clinic": {
+    "name": "Neurovision Clinic",
     "address": "Address",
+    "fullAddress": "1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217",
     "phone": "Phone",
     "whatsapp": "WhatsApp",
     "hours": "Hours",
@@ -96,14 +118,16 @@
       "whyItIsDone": "Why is {test} Done?",
       "howItIsPerformed": "How {test} is Performed",
       "howToPrepare": "How to Prepare",
-      "relatedConditions": "Related Conditions"
+      "relatedConditions": "Related Conditions",
+      "relatedConditionsIntro": "{testName} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each."
     },
     "symptom": {
       "whenToWorry": "When to Worry",
       "possibleCauses": "Possible Causes",
       "whichSpecialistToSee": "Which Specialist Should You See?",
       "diagnosticApproach": "Diagnostic Approach",
-      "experiencing": "Experiencing {symptom}?"
+      "experiencing": "Experiencing {symptom}?",
+      "ctaDescription": "Don't ignore your symptoms. Get expert evaluation from {doctorName} at Neurovision Clinic, Ranchi."
     },
     "specialist": {
       "whatIsA": "What is a {specialist}?",
@@ -119,7 +143,10 @@
       "visitingFrom": "Visiting from {city}?",
       "visitingDesc": "Call us to plan your visit. We'll help coordinate your appointment and provide any travel guidance you need.",
       "callToBook": "Call {phone}",
-      "whatsappUs": "WhatsApp Us"
+      "whatsappUs": "WhatsApp Us",
+      "clinicDescription": "Neurovision Clinic in Ranchi, led by {doctorName} ({doctorTitle}), provides specialized {department} care to patients from {city}, {state}, and the surrounding region. Located just {distance} from {city}, our clinic offers accessible, high-quality care that may not be readily available in your city.",
+      "neurological": "neurological",
+      "ophthalmologyRetinal": "ophthalmology and retinal"
     },
     "info": {
       "consultAt": "Consult {doctor} at Neurovision Clinic, Ranchi."

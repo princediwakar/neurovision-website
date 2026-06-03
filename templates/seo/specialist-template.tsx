@@ -1,5 +1,4 @@
 import { SpecialistSeoPage } from "@/lib/seo-pages/types";
-import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
@@ -10,7 +9,9 @@ import FaqSection from "@/components/seo/faq-section";
 
 export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeoPage; lang: string }) {
   const t = useTranslations("templates.specialist");
-  const doctorData = page.clinician === "dr-lahre" ? DOCTORS.lahre : DOCTORS.prabha;
+  const td = useTranslations("doctors");
+  const tcl = useTranslations("clinic");
+  const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : td("prabhaName");
   return (
     <main>
       <section className="bg-card text-foreground py-16 px-4">
@@ -51,7 +52,7 @@ export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeo
       </section>
 
       <section className="max-w-4xl mx-auto px-4 py-12">
-        <h2 className="text-2xl font-bold mb-4">{t("whyChoose", { doctor: doctorData.name, clinic: CLINIC.name })}</h2>
+        <h2 className="text-2xl font-bold mb-4">{t("whyChoose", { doctor: doctorName, clinic: tcl("name") })}</h2>
         <div className="space-y-3">
           {page.whyChooseUs.map((reason, i) => (
             <div key={i} className="flex items-start gap-3 p-4 bg-primary/5 rounded-lg border border-primary/20">

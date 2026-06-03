@@ -1,5 +1,4 @@
 import { ConditionSeoPage } from "@/lib/seo-pages/types";
-import { DOCTORS } from "@/lib/seo-pages/constants";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
@@ -9,7 +8,6 @@ import FaqSection from "@/components/seo/faq-section";
 
 export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPage; lang: string }) {
   const t = useTranslations("templates.condition");
-  const doctorName = page.parentDepartment === "neurology" ? DOCTORS.lahre.name : DOCTORS.prabha.name;
   const conditionName = page.conditionName;
   return (
     <main>

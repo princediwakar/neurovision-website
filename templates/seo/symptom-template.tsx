@@ -1,5 +1,4 @@
 import { SymptomSeoPage } from "@/lib/seo-pages/types";
-import { DOCTORS } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import WarningSigns from "@/components/seo/warning-signs";
@@ -7,7 +6,9 @@ import FaqSection from "@/components/seo/faq-section";
 
 export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; lang: string }) {
   const t = useTranslations("templates.symptom");
-  const doctorName = page.clinician === "dr-lahre" ? DOCTORS.lahre.name : DOCTORS.prabha.name;
+  const td = useTranslations("doctors");
+  const tc = useTranslations("cta");
+  const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : td("prabhaName");
   const symptomName = page.symptomName;
   return (
     <main>
@@ -48,10 +49,10 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
       <section className="bg-primary text-primary-foreground py-12 px-4 text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold mb-4">{t("experiencing", { symptom: symptomName })}</h2>
-          <p className="text-primary-foreground/90 mb-6">Don&apos;t ignore your symptoms. Get expert evaluation from {doctorName} at Neurovision Clinic, Ranchi.</p>
+          <p className="text-primary-foreground/90 mb-6">{t("ctaDescription", { doctorName })}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">Call +91 99557 07207</a>
-            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">WhatsApp Us</a>
+            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">{tc("callToBook", { phone: "+91 99557 07207" })}</a>
+            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">{tc("whatsappUs")}</a>
           </div>
         </div>
       </section>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "../ThemeToggle";
 import { resolveSlug } from "@/lib/seo-pages/registry";
+import { useTranslations } from "next-intl";
 
 interface FooterLink {
   title: string;
@@ -20,54 +21,57 @@ function resolve(lang: string, slug: string) {
 
 export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTMLElement> & { lang: string }) {
   const prefix = lang === "hi" ? "/hi" : "";
+  const tf = useTranslations("footer");
+  const tc = useTranslations("clinic");
+  const tcommon = useTranslations("common");
 
   const footerLinks: FooterSection[] = [
     {
-      title: "Quick Links",
+      title: tf("quickLinks"),
       items: [
-        { title: "Home", href: "/" },
-        { title: "Doctors", href: "/doctors" },
-        { title: "Videos", href: "/videos" },
-        { title: "Gallery", href: "/gallery" },
+        { title: tf("home"), href: "/" },
+        { title: tf("doctors"), href: "/doctors" },
+        { title: tf("videos"), href: "/videos" },
+        { title: tf("gallery"), href: "/gallery" },
       ],
     },
     {
-      title: "Our Specialists",
+      title: tf("ourSpecialists"),
       items: [
-        { title: "Neurologist", href: `/${resolve(lang, "neurologist-in-ranchi")}` },
-        { title: "Ophthalmologist", href: `/${resolve(lang, "ophthalmologist-in-ranchi")}` },
-        { title: "Eye Specialist", href: `/${resolve(lang, "eye-doctor-in-ranchi")}` },
-        { title: "Retina Specialist", href: `/${resolve(lang, "retina-specialist-in-ranchi")}` },
+        { title: tf("neurologist"), href: `/${resolve(lang, "neurologist-in-ranchi")}` },
+        { title: tf("ophthalmologist"), href: `/${resolve(lang, "ophthalmologist-in-ranchi")}` },
+        { title: tf("eyeSpecialist"), href: `/${resolve(lang, "eye-doctor-in-ranchi")}` },
+        { title: tf("retinaSpecialist"), href: `/${resolve(lang, "retina-specialist-in-ranchi")}` },
       ],
     },
     {
-      title: "Neuro Conditions",
+      title: tf("neuroConditions"),
       items: [
-        { title: "Migraine", href: `/${resolve(lang, "migraine-treatment-in-ranchi")}` },
-        { title: "Epilepsy", href: `/${resolve(lang, "epilepsy-treatment-in-ranchi")}` },
-        { title: "Stroke", href: `/${resolve(lang, "stroke-rehabilitation-in-ranchi")}` },
-        { title: "Spine & Back Pain", href: `/${resolve(lang, "spine-treatment-in-ranchi")}` },
-        { title: "Parkinson's Disease", href: `/${resolve(lang, "parkinsons-disease-treatment-in-ranchi")}` },
-        { title: "Neuropathy", href: `/${resolve(lang, "neuropathy-treatment-in-ranchi")}` },
+        { title: tf("migraine"), href: `/${resolve(lang, "migraine-treatment-in-ranchi")}` },
+        { title: tf("epilepsy"), href: `/${resolve(lang, "epilepsy-treatment-in-ranchi")}` },
+        { title: tf("stroke"), href: `/${resolve(lang, "stroke-rehabilitation-in-ranchi")}` },
+        { title: tf("spineBackPain"), href: `/${resolve(lang, "spine-treatment-in-ranchi")}` },
+        { title: tf("parkinsonsDisease"), href: `/${resolve(lang, "parkinsons-disease-treatment-in-ranchi")}` },
+        { title: tf("neuropathy"), href: `/${resolve(lang, "neuropathy-treatment-in-ranchi")}` },
       ],
     },
     {
-      title: "Eye Conditions",
+      title: tf("eyeConditions"),
       items: [
-        { title: "Cataract", href: `/${resolve(lang, "cataract-surgery-in-ranchi")}` },
-        { title: "Glaucoma", href: `/${resolve(lang, "glaucoma-treatment-in-ranchi")}` },
-        { title: "Diabetic Retinopathy", href: `/${resolve(lang, "diabetic-retinopathy-treatment-in-ranchi")}` },
-        { title: "Retinal Detachment", href: `/${resolve(lang, "retinal-detachment-surgery-in-ranchi")}` },
-        { title: "Macular Degeneration", href: `/${resolve(lang, "macular-degeneration-treatment-in-ranchi")}` },
+        { title: tf("cataract"), href: `/${resolve(lang, "cataract-surgery-in-ranchi")}` },
+        { title: tf("glaucoma"), href: `/${resolve(lang, "glaucoma-treatment-in-ranchi")}` },
+        { title: tf("diabeticRetinopathy"), href: `/${resolve(lang, "diabetic-retinopathy-treatment-in-ranchi")}` },
+        { title: tf("retinalDetachment"), href: `/${resolve(lang, "retinal-detachment-surgery-in-ranchi")}` },
+        { title: tf("macularDegeneration"), href: `/${resolve(lang, "macular-degeneration-treatment-in-ranchi")}` },
       ],
     },
     {
-      title: "Company",
+      title: tf("company"),
       items: [
-        { title: "Neurology", href: "/neurology" },
-        { title: "Ophthalmology", href: "/ophthalmology" },
-        { title: "Privacy Policy", href: "/privacy" },
-        { title: "Terms of Service", href: "/terms" },
+        { title: tf("neurology"), href: "/neurology" },
+        { title: tf("ophthalmology"), href: "/ophthalmology" },
+        { title: tf("privacy"), href: "/privacy" },
+        { title: tf("terms"), href: "/terms" },
       ],
     },
   ];
@@ -101,7 +105,7 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
         ))}
         <div className="col-span-2 sm:col-span-3 lg:col-span-1">
           <h3 className="text-sm font-semibold text-foreground">
-            Neurovision Clinic
+            {tc("name")}
           </h3>
           <div className="mt-2 flex gap-2">
             <Link
@@ -110,7 +114,7 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
               rel="noopener noreferrer"
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
             >
-              1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217
+              {tc("fullAddress")}
             </Link>
           </div>
           <div className="mt-2 flex items-center gap-2">
@@ -127,7 +131,7 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
       <div className="py-6 border-t border-border">
         <div className="container max-w-5xl mx-auto px-4 flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
           <p className="text-sm text-center text-muted-foreground sm:text-left">
-            &copy; {new Date().getFullYear()} Neurovision Clinic, Ranchi.
+            &copy; {new Date().getFullYear()} {tcommon("copyright")}
           </p>
           <div className="flex items-center gap-4">
             <ThemeToggle />

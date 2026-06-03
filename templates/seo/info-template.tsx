@@ -1,5 +1,4 @@
 import { InfoSeoPage } from "@/lib/seo-pages/types";
-import { DOCTORS } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
@@ -26,7 +25,9 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: string }) {
   const t = useTranslations("templates.info");
-  const doctorName = page.clinician === "dr-lahre" ? DOCTORS.lahre.name : page.clinician === "dr-prabha" ? DOCTORS.prabha.name : `Dr. Yuvraj Lahre & Dr. Dibya Prabha`;
+  const td = useTranslations("doctors");
+  const ta = useTranslations("cta");
+  const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : page.clinician === "dr-prabha" ? td("prabhaName") : `Dr. Yuvraj Lahre & Dr. Dibya Prabha`;
   return (
     <main>
       <section className="bg-card text-foreground py-16 px-4">
@@ -54,8 +55,8 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
           <h2 className="text-2xl font-bold mb-4">{page.callToAction}</h2>
           <p className="text-primary-foreground/90 mb-6">{t("consultAt", { doctor: doctorName })}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">Call +91 99557 07207</a>
-            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">WhatsApp Us</a>
+            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">{ta("callToBook", { phone: "+91 99557 07207" })}</a>
+            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">{ta("whatsappUs")}</a>
           </div>
         </div>
       </section>
