@@ -54,7 +54,7 @@
     "clinician": "dr-lahre",
     "jsonLdType": "Physician",
     "doctorName": "Dr. Yuvraj Lahre",
-    "doctorImage": "/_static/illustrations/dr-yuvraj-lahre.jpg",
+    "doctorImage": "/_static/illustrations/yuvraj.jpeg",
     "qualifications": "MBBS, MD Medicine, DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
     "education": [
       {
@@ -165,7 +165,7 @@
     "clinician": "dr-prabha",
     "jsonLdType": "Physician",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dr-dibya-prabha.jpg",
+    "doctorImage": "/_static/illustrations/dibya.png",
     "qualifications": "MBBS, MS Ophthalmology (RIMS Ranchi), FICO, Fellow - Retina & Vitreous (LVP Eye Institute, Hyderabad)",
     "education": [
       {

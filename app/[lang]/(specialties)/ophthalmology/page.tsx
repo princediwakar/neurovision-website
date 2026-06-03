@@ -49,8 +49,6 @@ const OPHTHALMOLOGY_SERVICE_SLUGS: string[][] = [
 
 const FEATURED_OPHTHALMOLOGY_SLUGS = [
   "dr-dibya-prabha-ophthalmologist-ranchi",
-  "best-ophthalmologist-in-ranchi",
-  "retina-specialist-in-ranchi",
 ];
 
 function getDepartmentJsonLd() {
@@ -302,7 +300,7 @@ export default async function OphthalmologyPage({ params }: PageProps) {
           <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
             {t("meetOurSpecialists.subtitle")}
           </p>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 flex justify-center gap-6">
             {featuredSpecialists.map((specialist) => {
               const href = lang === "hi" ? `/hi/${specialist.slug}` : `/${specialist.slug}`;
               return (

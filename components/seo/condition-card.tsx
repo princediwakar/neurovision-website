@@ -15,7 +15,7 @@ export default function ConditionCard({ condition, lang, resolvedSlug }: Conditi
       <h3 className="font-semibold text-primary group-hover:text-primary transition-colors mb-2">
         {condition.name}
       </h3>
-      <p className="text-muted-foreground text-sm leading-relaxed">{condition.description}</p>
+      <p className="text-muted-foreground text-sm leading-relaxed line-clamp-2">{condition.description}</p>
     </a>
   );
 }

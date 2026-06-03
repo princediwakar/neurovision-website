@@ -41,9 +41,6 @@ const NEUROLOGY_SERVICE_SLUGS: string[][] = [
 
 const FEATURED_NEURO_SPECIALISTS = [
   "dr-yuvraj-lahre-neurologist-ranchi",
-  "best-neurologist-in-ranchi",
-  "brain-doctor-in-ranchi",
-  "nerve-specialist-in-ranchi",
 ];
 
 function getDepartmentJsonLd() {
@@ -266,7 +263,7 @@ export default async function NeurologyPage({ params }: PageProps) {
           <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
             {t("meetOurSpecialists.subtitle")}
           </p>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 flex justify-center gap-6">
             {featuredSpecialists.map((specialist) => {
               const href = lang === "hi" ? `/hi/${specialist.slug}` : `/${specialist.slug}`;
               return (
