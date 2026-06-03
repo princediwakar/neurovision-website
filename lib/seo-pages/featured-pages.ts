@@ -1,4 +1,4 @@
-import { getSeoPage, resolveSlug } from "./registry";
+import { enToHiSlug, getSeoPage, resolveSlug } from "./registry";
 
 interface FeaturedPage {
   slug: string;
@@ -11,7 +11,8 @@ interface FeaturedPage {
 function resolve(slugs: string[], lang: string = "en"): FeaturedPage[] {
   return slugs
     .map((slug) => {
-      const page = getSeoPage(slug, "en");
+      const lookupSlug = lang === "hi" ? enToHiSlug.get(slug) ?? slug : slug;
+      const page = getSeoPage(lookupSlug, lang);
       if (!page) return null;
       const resolvedSlug = resolveSlug(slug, lang);
       const department =

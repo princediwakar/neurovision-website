@@ -89,13 +89,16 @@ export function getRelatedPages(
   slugs: string[],
   lang: string = "en"
 ): { slug: string; title: string }[] {
-  const map = lang === "hi" ? seoPageMapByHi : seoPageMapByEn;
   return slugs
     .map((slug) => {
-      const page = map.get(slug) ?? seoPageMapByEn.get(slug);
+      if (lang === "hi") {
+        const hiSlug = enToHiSlug.get(slug) ?? slug;
+        const page = seoPageMapByHi.get(hiSlug);
+        if (page) return { slug: hiSlug, title: page.title };
+      }
+      const page = seoPageMapByEn.get(slug);
       if (!page) return null;
-      const resolvedSlug = lang === "hi" ? enToHiSlug.get(page.slug) ?? page.slug : page.slug;
-      return { slug: resolvedSlug, title: page.title };
+      return { slug: page.slug, title: page.title };
     })
     .filter((p): p is { slug: string; title: string } => p !== null);
 }
