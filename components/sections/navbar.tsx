@@ -31,9 +31,9 @@ export const Navbar = ({
   };
 
   const navLinks = [
+    { href: "/doctors", icon: null },
     { href: "/neurology", icon: null },
     { href: "/ophthalmology", icon: null },
-    { href: "/doctors", icon: null },
     { href: "/videos", icon: null },
   ];
 
