@@ -24,10 +24,10 @@ export default function HeroLanding() {
   }, [api]);
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 ">
+    <section className="relative py-12 sm:py-16 lg:py-20">
       <div
 				aria-hidden="true"
-				className="absolute inset-0 grid grid-cols-2 -space-x-52 opacity-40 dark:opacity-20"
+				className="pointer-events-none absolute inset-0 grid grid-cols-2 -space-x-52 opacity-40 dark:opacity-20"
 			>
 				<div className="blur-[106px] h-56 bg-gradient-to-br from-blue-500 to-green-400 dark:from-blue-800"></div>
 				<div className="blur-[106px] h-32 bg-gradient-to-r from-yellow-400 to-orange-500 dark:to-yellow-600"></div>
