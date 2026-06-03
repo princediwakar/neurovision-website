@@ -1,6 +1,5 @@
 import { SpecialistSeoPage } from "@/lib/seo-pages/types";
 import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
-import { resolveLocale } from "@/i18n/utils";
 
 export default function DoctorHighlightCard({ page, lang }: { page: SpecialistSeoPage; lang: string }) {
   const doctor = page.clinician === "dr-lahre" ? DOCTORS.lahre : DOCTORS.prabha;
@@ -22,7 +21,7 @@ export default function DoctorHighlightCard({ page, lang }: { page: SpecialistSe
             ))}
           </div>
           <p className="text-muted-foreground mt-4 text-sm leading-relaxed max-w-xl">
-            {resolveLocale(page.specialistIntro, lang)}
+            {page.specialistIntro}
           </p>
         </div>
       </div>

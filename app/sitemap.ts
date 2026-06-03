@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { getAllSlugs, allSeoPages } from '@/lib/seo-pages/registry'
+import { getAllSlugs, allEnPages, allHiPages, enToHiSlug } from '@/lib/seo-pages/registry'
 import { CLINIC } from '@/lib/seo-pages/constants'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -24,15 +24,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/hi/terms`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
   ]
 
-  const enSeoRoutes: MetadataRoute.Sitemap = allSeoPages.map((page) => ({
-    url: `${baseUrl}/${page.slug.en}`,
+  const enSeoRoutes: MetadataRoute.Sitemap = allEnPages.map((page) => ({
+    url: `${baseUrl}/${page.slug}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: page.category === 'specialist' ? 0.9 : page.category === 'doctor' ? 0.8 : 0.7,
   }))
 
-  const hiSeoRoutes: MetadataRoute.Sitemap = allSeoPages.map((page) => ({
-    url: `${baseUrl}/hi/${page.slug.hi}`,
+  const hiSeoRoutes: MetadataRoute.Sitemap = allHiPages.map((page) => ({
+    url: `${baseUrl}/hi/${page.slug}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: page.category === 'specialist' ? 0.9 : page.category === 'doctor' ? 0.8 : 0.7,

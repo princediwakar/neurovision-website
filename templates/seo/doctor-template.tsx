@@ -1,6 +1,5 @@
 import { DoctorSeoPage } from "@/lib/seo-pages/types";
 import { CLINIC } from "@/lib/seo-pages/constants";
-import { resolveLocale } from "@/i18n/utils";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import { Icons } from "@/components/shared/icons";
@@ -18,9 +17,9 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
     <main>
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
-          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{resolveLocale(page.hero.label, lang)}</span>
-          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{resolveLocale(page.hero.title, lang)}</h1>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{resolveLocale(page.hero.subtitle, lang)}</p>
+          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
+          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{page.hero.title}</h1>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
         </div>
       </section>
 
@@ -36,7 +35,7 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
           <div>
             <h2 className="text-2xl font-bold mb-2">{page.doctorName}</h2>
             <p className="text-primary font-medium mb-4">{page.qualifications}</p>
-            <p className="text-foreground leading-relaxed">{resolveLocale(page.bio, lang)}</p>
+            <p className="text-foreground leading-relaxed">{page.bio}</p>
           </div>
         </div>
       </section>
@@ -81,8 +80,8 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
           <div className="space-y-4">
             {page.achievements.map((achievement, i) => (
               <div key={i} className="bg-card border border-border rounded-lg p-5">
-                <h3 className="text-lg font-semibold text-primary mb-2">{resolveLocale(achievement.title, lang)}</h3>
-                <p className="text-muted-foreground">{resolveLocale(achievement.description, lang)}</p>
+                <h3 className="text-lg font-semibold text-primary mb-2">{achievement.title}</h3>
+                <p className="text-muted-foreground">{achievement.description}</p>
               </div>
             ))}
           </div>

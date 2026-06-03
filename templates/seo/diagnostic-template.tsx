@@ -1,36 +1,34 @@
 import { DiagnosticSeoPage } from "@/lib/seo-pages/types";
 import { DOCTORS } from "@/lib/seo-pages/constants";
 import { resolveSlug } from "@/lib/seo-pages/registry";
-import { resolveLocale } from "@/i18n/utils";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ProcedureSteps from "@/components/seo/procedure-steps";
-import WarningSigns from "@/components/seo/warning-signs";
 
 export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeoPage; lang: string }) {
   const t = useTranslations("templates.diagnostic");
   const doctorQual = page.parentDepartment === "neurology" ? DOCTORS.lahre.name : page.parentDepartment === "ophthalmology" ? DOCTORS.prabha.name : `Dr. Yuvraj Lahre & Dr. Dibya Prabha`;
-  const testName = resolveLocale(page.testName, lang);
+  const testName = page.testName;
   return (
     <main>
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
-          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{resolveLocale(page.hero.label, lang)}</span>
-          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{resolveLocale(page.hero.title, lang)}</h1>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{resolveLocale(page.hero.subtitle, lang)}</p>
+          <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
+          <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{page.hero.title}</h1>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
         </div>
       </section>
 
       <section className="max-w-4xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("whatIs", { test: testName })}</h2>
-        <p className="text-foreground leading-relaxed text-lg">{resolveLocale(page.whatIsIt, lang)}</p>
+        <p className="text-foreground leading-relaxed text-lg">{page.whatIsIt}</p>
       </section>
 
       <section className="bg-muted py-10">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("whyItIsDone", { test: testName })}</h2>
           <ul className="space-y-2">
-            {resolveLocale(page.whyItIsDone, lang).map((reason, i) => (
+            {page.whyItIsDone.map((reason, i) => (
               <li key={i} className="flex items-start gap-3">
                 <span className="text-primary font-bold mt-0.5 shrink-0">&bull;</span>
                 <span className="text-foreground">{reason}</span>
@@ -41,7 +39,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
       </section>
 
       <ProcedureSteps
-        steps={page.procedureSteps.map((s) => ({ ...s, title: resolveLocale(s.title, lang), description: resolveLocale(s.description, lang) }))}
+        steps={page.procedureSteps}
         title={t("howItIsPerformed", { test: testName })}
       />
 
@@ -49,7 +47,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("howToPrepare")}</h2>
           <ul className="space-y-2">
-            {resolveLocale(page.preparation, lang).map((p, i) => (
+            {page.preparation.map((p, i) => (
               <li key={i} className="flex items-start gap-3">
                 <span className="text-primary font-bold mt-0.5 shrink-0">&bull;</span>
                 <span className="text-foreground">{p}</span>
@@ -62,7 +60,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
       {page.relatedConditions.length > 0 && (
         <section className="max-w-4xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-4">{t("relatedConditions")}</h2>
-          <p className="text-foreground mb-4">{resolveLocale(page.testName, lang)} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each.</p>
+          <p className="text-foreground mb-4">{page.testName} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each.</p>
           <div className="flex flex-wrap gap-2">
             {page.relatedConditions.map((slug) => {
               const resolved = resolveSlug(slug, lang);

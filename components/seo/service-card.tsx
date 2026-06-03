@@ -1,4 +1,3 @@
-import { resolveLocale } from "@/i18n/utils";
 import { Icons } from "@/components/shared/icons";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -24,7 +23,7 @@ export default function ServiceCard({
   service,
   lang,
 }: {
-  service: { name: { en: string; hi: string }; description: { en: string; hi: string }; icon: string };
+  service: { name: string; description: string; icon: string };
   lang: string;
 }) {
   const Icon = iconMap[service.icon] || Icons.star;
@@ -33,9 +32,9 @@ export default function ServiceCard({
     <div className="p-5 bg-card border border-border rounded-lg hover:shadow-md transition-all">
       <div className="flex items-center gap-3 mb-3">
         <Icon className="size-6 text-primary" />
-        <h3 className="font-semibold text-foreground">{resolveLocale(service.name, lang)}</h3>
+        <h3 className="font-semibold text-foreground">{service.name}</h3>
       </div>
-      <p className="text-muted-foreground text-sm leading-relaxed">{resolveLocale(service.description, lang)}</p>
+      <p className="text-muted-foreground text-sm leading-relaxed">{service.description}</p>
     </div>
   );
 }

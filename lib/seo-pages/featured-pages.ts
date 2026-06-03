@@ -1,5 +1,4 @@
-import { getSeoPage } from "./registry";
-import { resolveLocale } from "@/i18n/utils";
+import { getSeoPage, resolveSlug } from "./registry";
 
 interface FeaturedPage {
   slug: string;
@@ -14,19 +13,16 @@ function resolve(slugs: string[], lang: string = "en"): FeaturedPage[] {
     .map((slug) => {
       const page = getSeoPage(slug, "en");
       if (!page) return null;
-      const resolvedSlug = lang === "hi" ? page.slug.hi : page.slug.en;
+      const resolvedSlug = resolveSlug(slug, lang);
       const department =
         page.category === "condition" && "parentDepartment" in page
           ? (page as { parentDepartment: string }).parentDepartment as "neurology" | "ophthalmology"
           : "neurology";
       return {
         slug: resolvedSlug,
-        title: resolveLocale(page.title, lang),
-        shortName: resolveLocale(
-          "conditionName" in page ? (page as { conditionName: { en: string; hi: string } }).conditionName : page.title,
-          lang
-        ),
-        label: resolveLocale(page.hero.label, lang),
+        title: page.title,
+        shortName: "conditionName" in page ? (page as { conditionName: string }).conditionName : page.title,
+        label: page.hero.label,
         department,
       };
     })

@@ -1,7 +1,7 @@
 import { Metadata } from "next";
-import { SeoPage, SpecialistSeoPage, DoctorSeoPage, LocalizedString } from "./types";
+import { SeoPage, SpecialistSeoPage, DoctorSeoPage } from "./types";
 import { CLINIC, DOCTORS } from "./constants";
-import { resolveLocale } from "@/i18n/utils";
+import { enToHiSlug, hiToEnSlug } from "./registry";
 
 interface JsonLdBase {
   "@context": "https://schema.org";
@@ -52,16 +52,16 @@ function getBreadcrumbLd(slug: string, title: string) {
   };
 }
 
-function getFaqLd(faqs: { question: LocalizedString; answer: LocalizedString }[], lang: string) {
+function getFaqLd(faqs: { question: string; answer: string }[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
-      name: resolveLocale(faq.question, lang),
+      name: faq.question,
       acceptedAnswer: {
         "@type": "Answer",
-        text: resolveLocale(faq.answer, lang),
+        text: faq.answer,
       },
     })),
   };
@@ -76,7 +76,7 @@ function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
     medicalSpecialty:
       page.category === "doctor"
         ? (page as DoctorSeoPage).specializations[0]
-        : (page as SpecialistSeoPage).specialistType.en,
+        : (page as SpecialistSeoPage).specialistType,
     affiliation: {
       "@type": "MedicalClinic",
       name: CLINIC.name,
@@ -141,12 +141,12 @@ function getClinicLd(): MedicalClinicLd {
 }
 
 export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
-  const slug = resolveLocale(page.slug, lang);
-  const title = resolveLocale(page.title, lang);
+  const slug = page.slug;
+  const title = page.title;
   const blocks: object[] = [getClinicLd(), getBreadcrumbLd(slug, title)];
 
   if (page.faqs.length > 0) {
-    blocks.push(getFaqLd(page.faqs, lang));
+    blocks.push(getFaqLd(page.faqs));
   }
 
   switch (page.jsonLdType) {
@@ -156,7 +156,7 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
     case "MedicalCondition": {
       const name =
         "conditionName" in page
-          ? resolveLocale((page as any).conditionName, lang)
+          ? (page as { conditionName: string }).conditionName
           : title;
       blocks.push(getMedicalConditionLd(name, lang));
       break;
@@ -164,7 +164,7 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
     case "MedicalProcedure": {
       const name =
         "testName" in page
-          ? resolveLocale((page as any).testName, lang)
+          ? (page as { testName: string }).testName
           : title;
       blocks.push(getMedicalProcedureLd(name, lang));
       break;
@@ -175,12 +175,15 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
 }
 
 export function generateMetadata(page: SeoPage, lang: string = "en"): Metadata {
-  const slug = resolveLocale(page.slug, lang);
-  const metaTitle = resolveLocale(page.metaTitle, lang);
-  const metaDescription = resolveLocale(page.metaDescription, lang);
-  const keywords = resolveLocale(page.keywords, lang);
-  const enSlug = page.slug.en;
-  const hiSlug = page.slug.hi;
+  const slug = page.slug;
+  const metaTitle = page.metaTitle;
+  const metaDescription = page.metaDescription;
+  const keywords = page.keywords;
+
+  const isHi = lang === "hi";
+  const enSlug = isHi ? (hiToEnSlug.get(slug) ?? slug) : slug;
+  const hiSlug = isHi ? slug : (enToHiSlug.get(slug) ?? slug);
+
   const enUrl = `${CLINIC.url}/${enSlug}`;
   const hiUrl = `${CLINIC.url}/hi/${hiSlug}`;
 
@@ -191,7 +194,7 @@ export function generateMetadata(page: SeoPage, lang: string = "en"): Metadata {
     description: metaDescription,
     keywords,
     alternates: {
-      canonical: lang === "hi" ? hiUrl : enUrl,
+      canonical: isHi ? hiUrl : enUrl,
       languages: {
         en: enUrl,
         hi: hiUrl,
@@ -201,10 +204,10 @@ export function generateMetadata(page: SeoPage, lang: string = "en"): Metadata {
     openGraph: {
       title: metaTitle,
       description: metaDescription,
-      url: lang === "hi" ? hiUrl : enUrl,
+      url: isHi ? hiUrl : enUrl,
       siteName: CLINIC.name,
       type: "website",
-      locale: lang === "hi" ? "hi_IN" : "en_IN",
+      locale: isHi ? "hi_IN" : "en_IN",
     },
     twitter: {
       card: "summary_large_image",

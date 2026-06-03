@@ -2,7 +2,6 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getSeoPage, getAllSlugs } from "@/lib/seo-pages/registry";
 import { generateMetadata as seoMetadata } from "@/lib/seo-pages/metadata-factory";
-import { resolveLocale } from "@/i18n/utils";
 
 import Breadcrumbs from "@/components/seo/breadcrumbs";
 import JsonLdScripts from "@/components/seo/json-ld";
@@ -63,13 +62,10 @@ export default async function SeoPage({ params }: PageProps) {
     notFound();
   }
 
-  const title = resolveLocale(page.title, lang);
-  const resolvedSlug = resolveLocale(page.slug, lang);
-
   return (
     <>
       <JsonLdScripts page={page} lang={lang} />
-      <Breadcrumbs slug={resolvedSlug} title={title} lang={lang} />
+      <Breadcrumbs slug={page.slug} title={page.title} lang={lang} />
       {renderTemplate(page, lang)}
       <ClinicInfoBar lang={lang} />
     </>

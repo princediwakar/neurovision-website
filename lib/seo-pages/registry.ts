@@ -1,37 +1,67 @@
-import { specialistPages } from "./data/specialists";
-import { conditionPages } from "./data/conditions";
-import { diagnosticPages } from "./data/diagnostics";
-import { symptomPages } from "./data/symptoms";
-import { locationPages } from "./data/locations";
-import { locationPages as districtLocationPages } from "./data/locations-districts";
-import { locationPages as ranchiLocationPages } from "./data/locations-ranchi";
-import { infoPages } from "./data/info";
-import { doctorPages } from "./data/doctors";
-import { SeoPage, SeoPageCategory } from "./types";
-import { resolveLocale } from "@/i18n/utils";
+import { specialistPages as enSpecialists } from "./data/en/specialists";
+import { conditionPages as enConditions } from "./data/en/conditions";
+import { diagnosticPages as enDiagnostics } from "./data/en/diagnostics";
+import { symptomPages as enSymptoms } from "./data/en/symptoms";
+import { locationPages as enLocations } from "./data/en/locations";
+import { districtLocationPages as enDistricts } from "./data/en/locations-districts";
+import { ranchiLocationPages as enRanchi } from "./data/en/locations-ranchi";
+import { infoPages as enInfo } from "./data/en/info";
+import { doctorPages as enDoctors } from "./data/en/doctors";
 
-export const allSeoPages: SeoPage[] = [
-  ...specialistPages,
-  ...conditionPages,
-  ...diagnosticPages,
-  ...symptomPages,
-  ...locationPages,
-  ...districtLocationPages,
-  ...ranchiLocationPages,
-  ...infoPages,
-  ...doctorPages,
+import { specialistPages as hiSpecialists } from "./data/hi/specialists";
+import { conditionPages as hiConditions } from "./data/hi/conditions";
+import { diagnosticPages as hiDiagnostics } from "./data/hi/diagnostics";
+import { symptomPages as hiSymptoms } from "./data/hi/symptoms";
+import { locationPages as hiLocations } from "./data/hi/locations";
+import { districtLocationPages as hiDistricts } from "./data/hi/locations-districts";
+import { ranchiLocationPages as hiRanchi } from "./data/hi/locations-ranchi";
+import { infoPages as hiInfo } from "./data/hi/info";
+import { doctorPages as hiDoctors } from "./data/hi/doctors";
+
+import { SeoPage, SeoPageCategory } from "./types";
+
+export const allEnPages: SeoPage[] = [
+  ...enSpecialists,
+  ...enConditions,
+  ...enDiagnostics,
+  ...enSymptoms,
+  ...enLocations,
+  ...enDistricts,
+  ...enRanchi,
+  ...enInfo,
+  ...enDoctors,
 ];
 
-// Dual maps: slug lookup by English slug AND by Hindi slug
+export const allHiPages: SeoPage[] = [
+  ...hiSpecialists,
+  ...hiConditions,
+  ...hiDiagnostics,
+  ...hiSymptoms,
+  ...hiLocations,
+  ...hiDistricts,
+  ...hiRanchi,
+  ...hiInfo,
+  ...hiDoctors,
+];
+
 const seoPageMapByEn = new Map<string, SeoPage>(
-  allSeoPages.map((page) => [page.slug.en, page])
+  allEnPages.map((p) => [p.slug, p])
 );
 
 const seoPageMapByHi = new Map<string, SeoPage>(
-  allSeoPages.map((page) => [page.slug.hi, page])
+  allHiPages.map((p) => [p.slug, p])
 );
 
-// Get a page by slug and language
+// Cross-reference maps: en slug ↔ hi slug (pages are in matching order)
+export const enToHiSlug = new Map<string, string>();
+export const hiToEnSlug = new Map<string, string>();
+for (let i = 0; i < allEnPages.length; i++) {
+  if (i < allHiPages.length) {
+    enToHiSlug.set(allEnPages[i].slug, allHiPages[i].slug);
+    hiToEnSlug.set(allHiPages[i].slug, allEnPages[i].slug);
+  }
+}
+
 export function getSeoPage(slug: string, lang: string = "en"): SeoPage | undefined {
   if (lang === "hi") return seoPageMapByHi.get(slug) ?? seoPageMapByEn.get(slug);
   return seoPageMapByEn.get(slug) ?? seoPageMapByHi.get(slug);
@@ -39,22 +69,22 @@ export function getSeoPage(slug: string, lang: string = "en"): SeoPage | undefin
 
 export function resolveSlug(englishSlug: string, lang: string): string {
   if (lang === "en") return englishSlug;
-  const page = seoPageMapByEn.get(englishSlug);
-  return page?.slug.hi ?? englishSlug;
+  return enToHiSlug.get(englishSlug) ?? englishSlug;
 }
 
-// Get all slugs for a given language (for generateStaticParams)
+export function getEnSlug(hiSlug: string): string {
+  return hiToEnSlug.get(hiSlug) ?? hiSlug;
+}
+
 export function getAllSlugs(lang?: string): string[] {
-  if (lang === "hi") return allSeoPages.map((p) => p.slug.hi);
-  return allSeoPages.map((p) => p.slug.en);
+  if (lang === "hi") return allHiPages.map((p) => p.slug);
+  return allEnPages.map((p) => p.slug);
 }
 
-// Get pages by category
 export function getPagesByCategory(category: SeoPageCategory): SeoPage[] {
-  return allSeoPages.filter((p) => p.category === category);
+  return allEnPages.filter((p) => p.category === category);
 }
 
-// Get related pages (resolves slugs to { slug, title } objects, language-aware)
 export function getRelatedPages(
   slugs: string[],
   lang: string = "en"
@@ -64,30 +94,26 @@ export function getRelatedPages(
     .map((slug) => {
       const page = map.get(slug) ?? seoPageMapByEn.get(slug);
       if (!page) return null;
-      const resolvedSlug = lang === "hi" ? page.slug.hi : page.slug.en;
-      const resolvedTitle = resolveLocale(page.title, lang);
-      return { slug: resolvedSlug, title: resolvedTitle };
+      const resolvedSlug = lang === "hi" ? enToHiSlug.get(page.slug) ?? page.slug : page.slug;
+      return { slug: resolvedSlug, title: page.title };
     })
     .filter((p): p is { slug: string; title: string } => p !== null);
 }
 
-// Get all unique keywords across all pages (for keyword research)
 export function getAllKeywords(): string[] {
-  return [...new Set(allSeoPages.flatMap((p) => p.keywords.en))];
+  return [...new Set(allEnPages.flatMap((p) => p.keywords))];
 }
 
-// Get page count by category
 export function getPageCounts(): Record<SeoPageCategory, number> {
+  const countByCategory = (arr: SeoPage[]) =>
+    arr.filter((p) => p.category === "specialist").length;
   return {
-    specialist: specialistPages.length,
-    condition: conditionPages.length,
-    diagnostic: diagnosticPages.length,
-    symptom: symptomPages.length,
-    location:
-      locationPages.length + districtLocationPages.length + ranchiLocationPages.length,
-    info: infoPages.length,
-    doctor: doctorPages.length,
+    specialist: enSpecialists.length,
+    condition: enConditions.length,
+    diagnostic: enDiagnostics.length,
+    symptom: enSymptoms.length,
+    location: enLocations.length + enDistricts.length + enRanchi.length,
+    info: enInfo.length,
+    doctor: enDoctors.length,
   };
 }
-
-export { resolveLocale };
