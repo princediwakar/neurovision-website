@@ -26,88 +26,118 @@
       {
         "heading": "What a Neurologist Treats",
         "content": [
-          { "type": "paragraphs", "items": [
-            "A neurologist is a medical doctor who specializes in diagnosing, treating, and managing disorders of the brain, spinal cord, peripheral nerves, and muscles.",
-            "The nervous system is an intricate network that controls everything from thought and memory to movement, sensation, and vital functions like breathing and heartbeat."
-          ]},
-          { "type": "bullets", "items": [
-            "Epilepsy and seizure disorders",
-            "Stroke and transient ischemic attacks (TIA)",
-            "Multiple sclerosis and demyelinating disorders",
-            "Parkinson's disease and other movement disorders",
-            "Alzheimer's disease and other dementias",
-            "Migraine and chronic headache disorders",
-            "Peripheral neuropathy and nerve damage",
-            "Neuromuscular disorders such as myasthenia gravis and ALS",
-            "Sleep disorders with neurological basis",
-            "Spinal cord conditions and disorders"
-          ]},
-          { "type": "paragraphs", "items": [
-            "Unlike neurosurgeons who perform surgical interventions, neurologists focus on medical management — prescribing medications, recommending lifestyle modifications and physical therapy, and providing long-term monitoring to slow disease progression and improve quality of life."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "A neurologist is a medical doctor who specializes in diagnosing, treating, and managing disorders of the brain, spinal cord, peripheral nerves, and muscles.",
+              "The nervous system is an intricate network that controls everything from thought and memory to movement, sensation, and vital functions like breathing and heartbeat."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Epilepsy and seizure disorders",
+              "Stroke and transient ischemic attacks (TIA)",
+              "Multiple sclerosis and demyelinating disorders",
+              "Parkinson's disease and other movement disorders",
+              "Alzheimer's disease and other dementias",
+              "Migraine and chronic headache disorders",
+              "Peripheral neuropathy and nerve damage",
+              "Neuromuscular disorders such as myasthenia gravis and ALS",
+              "Sleep disorders with neurological basis",
+              "Spinal cord conditions and disorders"
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Unlike neurosurgeons who perform surgical interventions, neurologists focus on medical management — prescribing medications, recommending lifestyle modifications and physical therapy, and providing long-term monitoring to slow disease progression and improve quality of life."
+            ]
+          }
         ],
         "icon": "Brain"
       },
       {
         "heading": "Warning Signs You Should Not Ignore",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Certain symptoms should prompt an immediate consultation with a neurologist. The following warning signs demand urgent attention and should never be dismissed."
-          ]},
-          { "type": "bullets", "items": [
-            "Severe or sudden-onset headaches that differ from your usual pattern — often described as the worst headache of your life — may signal a brain aneurysm or hemorrhage and require emergency evaluation.",
-            "Sudden numbness or weakness, especially on one side of the body, is a classic stroke symptom and demands emergency attention.",
-            "Unexplained seizures, convulsions, or brief staring spells could indicate epilepsy and should be evaluated promptly.",
-            "Persistent dizziness, vertigo, or loss of balance that interferes with walking may point to inner ear or brainstem pathology.",
-            "Sudden vision changes such as double vision, loss of vision in one eye, or visual field defects can indicate optic neuritis or occipital lobe issues.",
-            "Memory loss or confusion that disrupts daily life, particularly when rapidly progressive, warrants evaluation for neurodegenerative conditions.",
-            "Difficulty speaking or slurred speech, trouble swallowing, and unexplained loss of consciousness are additional red flags that should never be ignored."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Certain symptoms should prompt an immediate consultation with a neurologist. The following warning signs demand urgent attention and should never be dismissed."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Severe or sudden-onset headaches that differ from your usual pattern — often described as the worst headache of your life — may signal a brain aneurysm or hemorrhage and require emergency evaluation.",
+              "Sudden numbness or weakness, especially on one side of the body, is a classic stroke symptom and demands emergency attention.",
+              "Unexplained seizures, convulsions, or brief staring spells could indicate epilepsy and should be evaluated promptly.",
+              "Persistent dizziness, vertigo, or loss of balance that interferes with walking may point to inner ear or brainstem pathology.",
+              "Sudden vision changes such as double vision, loss of vision in one eye, or visual field defects can indicate optic neuritis or occipital lobe issues.",
+              "Memory loss or confusion that disrupts daily life, particularly when rapidly progressive, warrants evaluation for neurodegenerative conditions.",
+              "Difficulty speaking or slurred speech, trouble swallowing, and unexplained loss of consciousness are additional red flags that should never be ignored."
+            ]
+          }
         ],
         "icon": "AlertTriangle"
       },
       {
         "heading": "Common Symptoms That Warrant a Neurology Visit",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Beyond the acute warning signs, there are many persistent or recurring symptoms that justify a non-emergency neurology appointment."
-          ]},
-          { "type": "bullets", "items": [
-            "Chronic headaches occurring more than twice a week, or headaches that progressively worsen over weeks or months, especially if accompanied by nausea, vomiting, or visual aura.",
-            "Numbness, tingling, or burning sensations in the hands, feet, or face that persist for more than a few days — may indicate peripheral neuropathy, a pinched nerve, or early multiple sclerosis.",
-            "Muscle weakness, twitching, or cramping that does not resolve with rest, or progressive difficulty with fine motor tasks like buttoning a shirt or writing — may signal neuromuscular junction disorders.",
-            "Tremors, whether at rest or with movement, as well as unexplained clumsiness, frequent falls, or a shuffling gait, especially in older adults — should be investigated for Parkinson's disease or essential tremor.",
-            "Unexplained fatigue with cognitive slowing or brain fog that persists beyond six weeks could have a neurological basis and deserves evaluation."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Beyond the acute warning signs, there are many persistent or recurring symptoms that justify a non-emergency neurology appointment."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Chronic headaches occurring more than twice a week, or headaches that progressively worsen over weeks or months, especially if accompanied by nausea, vomiting, or visual aura.",
+              "Numbness, tingling, or burning sensations in the hands, feet, or face that persist for more than a few days — may indicate peripheral neuropathy, a pinched nerve, or early multiple sclerosis.",
+              "Muscle weakness, twitching, or cramping that does not resolve with rest, or progressive difficulty with fine motor tasks like buttoning a shirt or writing — may signal neuromuscular junction disorders.",
+              "Tremors, whether at rest or with movement, as well as unexplained clumsiness, frequent falls, or a shuffling gait, especially in older adults — should be investigated for Parkinson's disease or essential tremor.",
+              "Unexplained fatigue with cognitive slowing or brain fog that persists beyond six weeks could have a neurological basis and deserves evaluation."
+            ]
+          }
         ],
         "icon": "Stethoscope"
       },
       {
         "heading": "What to Expect During a Neurology Consultation",
         "content": [
-          { "type": "paragraphs", "items": [
-            "A comprehensive neurology consultation at Neurovision Clinic begins with a detailed history-taking session. Dr. Yuvraj Lahre will ask about the onset, duration, frequency, and triggers of your symptoms, as well as your medical history, family history of neurological conditions, medications, and lifestyle factors.",
-            "This is followed by a thorough physical and neurological examination that assesses mental status, cranial nerve function (including eye movements, facial sensation, and strength), motor system evaluation (muscle bulk, tone, power, and coordination), sensory system testing (touch, pain, temperature, and vibration), and reflex testing.",
-            "Based on initial findings, additional investigations may be recommended, such as nerve conduction studies (NCS), electromyography (EMG), electroencephalography (EEG), or neuroimaging with CT or MRI scans.",
-            "You will leave the consultation with a clear understanding of the likely diagnosis or differential diagnoses, a comprehensive management plan, and any prescribed medications or therapies."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "A comprehensive neurology consultation at Neurovision Clinic begins with a detailed history-taking session. Dr. Yuvraj Lahre will ask about the onset, duration, frequency, and triggers of your symptoms, as well as your medical history, family history of neurological conditions, medications, and lifestyle factors.",
+              "This is followed by a thorough physical and neurological examination that assesses mental status, cranial nerve function (including eye movements, facial sensation, and strength), motor system evaluation (muscle bulk, tone, power, and coordination), sensory system testing (touch, pain, temperature, and vibration), and reflex testing.",
+              "Based on initial findings, additional investigations may be recommended, such as nerve conduction studies (NCS), electromyography (EMG), electroencephalography (EEG), or neuroimaging with CT or MRI scans.",
+              "You will leave the consultation with a clear understanding of the likely diagnosis or differential diagnoses, a comprehensive management plan, and any prescribed medications or therapies."
+            ]
+          }
         ],
         "icon": "ClipboardList"
       },
       {
         "heading": "How to Prepare for Your Appointment",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Proper preparation maximizes the value of your neurology consultation and ensures that no important detail is overlooked."
-          ]},
-          { "type": "bullets", "items": [
-            "Maintain a symptom diary for at least two weeks beforehand, documenting the date, time, duration, and description of each episode, along with any potential triggers such as food, stress, lack of sleep, or physical activity.",
-            "Bring a complete list of all medications you currently take, including over-the-counter drugs, supplements, and herbal remedies, with dosages and frequency noted.",
-            "Collect all prior medical records, including previous MRI or CT scan reports and the actual CD or DVD of the images, blood test results, and notes from other physicians or hospital discharge summaries.",
-            "If you experience cognitive symptoms, bring a trusted family member or caregiver who can provide an outside perspective on changes they have observed.",
-            "Prepare a written list of questions in advance, prioritizing your most pressing concerns, as consultations can feel rushed when symptoms are complex.",
-            "Arrive 15 minutes early to complete any necessary paperwork without adding stress to your visit."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Proper preparation maximizes the value of your neurology consultation and ensures that no important detail is overlooked."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Maintain a symptom diary for at least two weeks beforehand, documenting the date, time, duration, and description of each episode, along with any potential triggers such as food, stress, lack of sleep, or physical activity.",
+              "Bring a complete list of all medications you currently take, including over-the-counter drugs, supplements, and herbal remedies, with dosages and frequency noted.",
+              "Collect all prior medical records, including previous MRI or CT scan reports and the actual CD or DVD of the images, blood test results, and notes from other physicians or hospital discharge summaries.",
+              "If you experience cognitive symptoms, bring a trusted family member or caregiver who can provide an outside perspective on changes they have observed.",
+              "Prepare a written list of questions in advance, prioritizing your most pressing concerns, as consultations can feel rushed when symptoms are complex.",
+              "Arrive 15 minutes early to complete any necessary paperwork without adding stress to your visit."
+            ]
+          }
         ],
         "icon": "FileText"
       }
@@ -139,7 +169,7 @@
     ],
     "clinician": "dr-lahre",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "If you are experiencing neurological symptoms that concern you, do not delay seeking expert evaluation. Book a consultation with Dr. Yuvraj Lahre, DM Neurology AIIMS Bhubaneswar and Gold Medalist neurologist, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit our clinic at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday from 9:00 AM to 8:00 PM. Early diagnosis leads to better outcomes."
+    "callToAction": "If you are experiencing neurological symptoms that concern you, do not delay seeking expert evaluation."
   },
   {
     "slug": "when-to-see-an-ophthalmologist",
@@ -168,78 +198,108 @@
       {
         "heading": "Ophthalmologist vs Optometrist: Who to See and When",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Understanding the distinction between eye care professionals helps you seek the right care at the right time.",
-            "An ophthalmologist is a medical doctor (MBBS + MD/MS) who has completed medical school, a residency in ophthalmology, and often additional fellowship training in subspecialties such as retina, cornea, or glaucoma. Ophthalmologists are licensed to perform comprehensive eye exams, diagnose and treat all eye diseases, prescribe medications, and perform eye surgery including cataract removal, retinal detachment repair, and laser procedures.",
-            "An optometrist holds a Doctor of Optometry (OD) degree and is trained to perform routine eye exams, prescribe corrective lenses, and diagnose common eye conditions such as refractive errors, dry eye, and glaucoma suspects. However, optometrists do not perform surgery.",
-            "For any condition involving the retina, cornea, lens, or conditions requiring medical or surgical treatment, an ophthalmologist is the appropriate specialist. If you have diabetes, a family history of eye disease, or sudden vision changes, you should see an ophthalmologist directly."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Understanding the distinction between eye care professionals helps you seek the right care at the right time.",
+              "An ophthalmologist is a medical doctor (MBBS + MD/MS) who has completed medical school, a residency in ophthalmology, and often additional fellowship training in subspecialties such as retina, cornea, or glaucoma. Ophthalmologists are licensed to perform comprehensive eye exams, diagnose and treat all eye diseases, prescribe medications, and perform eye surgery including cataract removal, retinal detachment repair, and laser procedures.",
+              "An optometrist holds a Doctor of Optometry (OD) degree and is trained to perform routine eye exams, prescribe corrective lenses, and diagnose common eye conditions such as refractive errors, dry eye, and glaucoma suspects. However, optometrists do not perform surgery.",
+              "For any condition involving the retina, cornea, lens, or conditions requiring medical or surgical treatment, an ophthalmologist is the appropriate specialist. If you have diabetes, a family history of eye disease, or sudden vision changes, you should see an ophthalmologist directly."
+            ]
+          }
         ],
         "icon": "Users"
       },
       {
         "heading": "Warning Signs of Serious Eye Problems",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Vision is one of the most valued senses, and certain symptoms demand urgent ophthalmologic attention. Do not delay if you experience any of the following."
-          ]},
-          { "type": "bullets", "items": [
-            "Sudden loss of vision in one or both eyes, even if partial or temporary — can indicate retinal artery or vein occlusion and requires emergency evaluation.",
-            "New floaters accompanied by flashes of light, especially if described as a curtain or shadow moving across your visual field — may signal a retinal tear or detachment, a sight-threatening emergency.",
-            "Sudden eye pain, redness, and blurred vision with nausea — can be acute angle-closure glaucoma, where intraocular pressure rises dangerously high.",
-            "Gradual or sudden distortion of straight lines, such as door frames appearing wavy — a hallmark of wet macular degeneration that should be assessed urgently.",
-            "Double vision of sudden onset, drooping eyelid, or bulging eyes — additional red flags requiring prompt specialist evaluation.",
-            "Persistent itching, discharge, or foreign body sensation lasting more than 48 hours — warrants professional evaluation to prevent corneal damage."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Vision is one of the most valued senses, and certain symptoms demand urgent ophthalmologic attention. Do not delay if you experience any of the following."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Sudden loss of vision in one or both eyes, even if partial or temporary — can indicate retinal artery or vein occlusion and requires emergency evaluation.",
+              "New floaters accompanied by flashes of light, especially if described as a curtain or shadow moving across your visual field — may signal a retinal tear or detachment, a sight-threatening emergency.",
+              "Sudden eye pain, redness, and blurred vision with nausea — can be acute angle-closure glaucoma, where intraocular pressure rises dangerously high.",
+              "Gradual or sudden distortion of straight lines, such as door frames appearing wavy — a hallmark of wet macular degeneration that should be assessed urgently.",
+              "Double vision of sudden onset, drooping eyelid, or bulging eyes — additional red flags requiring prompt specialist evaluation.",
+              "Persistent itching, discharge, or foreign body sensation lasting more than 48 hours — warrants professional evaluation to prevent corneal damage."
+            ]
+          }
         ],
         "icon": "Eye"
       },
       {
         "heading": "How Often Should You Get an Eye Exam by Age Group",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Eye exam frequency recommendations vary by age, risk factors, and existing eye conditions. Following age-appropriate screening schedules helps detect problems before symptoms appear."
-          ]},
-          { "type": "bullets", "items": [
-            "Children: First comprehensive exam between 6–12 months, then at age 3, before starting school (age 5–6), and every 1–2 years thereafter if no risk factors. Children with glasses or family history of amblyopia/strabismus should be examined annually.",
-            "Adults 20–39: At least one comprehensive exam in their 20s and two in their 30s if no risk factors. Those who wear contact lenses or have diabetes, hypertension, or a family history of glaucoma need annual exams.",
-            "Adults 40–64: Exams every 1–2 years, as presbyopia sets in and risks for glaucoma, cataract, and diabetic retinopathy increase.",
-            "Adults 65 and older: Annual comprehensive examinations are strongly recommended because the incidence of cataract, macular degeneration, and glaucoma rises sharply with age."
-          ]},
-          { "type": "paragraphs", "items": [
-            "At Neurovision Clinic, Dr. Dibya Prabha tailors a screening schedule to your individual risk profile."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Eye exam frequency recommendations vary by age, risk factors, and existing eye conditions. Following age-appropriate screening schedules helps detect problems before symptoms appear."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Children: First comprehensive exam between 6–12 months, then at age 3, before starting school (age 5–6), and every 1–2 years thereafter if no risk factors. Children with glasses or family history of amblyopia/strabismus should be examined annually.",
+              "Adults 20–39: At least one comprehensive exam in their 20s and two in their 30s if no risk factors. Those who wear contact lenses or have diabetes, hypertension, or a family history of glaucoma need annual exams.",
+              "Adults 40–64: Exams every 1–2 years, as presbyopia sets in and risks for glaucoma, cataract, and diabetic retinopathy increase.",
+              "Adults 65 and older: Annual comprehensive examinations are strongly recommended because the incidence of cataract, macular degeneration, and glaucoma rises sharply with age."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "At Neurovision Clinic, Dr. Dibya Prabha tailors a screening schedule to your individual risk profile."
+            ]
+          }
         ],
         "icon": "Calendar"
       },
       {
         "heading": "What Happens During a Comprehensive Eye Exam",
         "content": [
-          { "type": "paragraphs", "items": [
-            "A comprehensive eye examination at Neurovision Clinic is far more than reading letters off a chart. Dr. Dibya Prabha begins with a detailed history, asking about your visual concerns, medical conditions such as diabetes and hypertension, medications, family history of eye disease, and occupation or hobbies that affect visual demands.",
-            "Visual acuity is assessed using a Snellen chart for distance vision and a near card for reading. Refraction determines your precise prescription for glasses or contact lenses. Pupillary reactions are checked for neurological integrity.",
-            "Slit-lamp biomicroscopy provides a magnified view of the eyelids, conjunctiva, cornea, anterior chamber, iris, and lens, allowing detection of cataracts, infections, and inflammatory conditions. Intraocular pressure is measured by tonometry to screen for glaucoma.",
-            "The pupils are then dilated with eye drops, enabling a thorough fundoscopic examination of the retina, optic nerve, macula, and blood vessels. This dilation is painless but causes temporary light sensitivity and blurred near vision for 3–4 hours, so bring sunglasses and avoid driving immediately after."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "A comprehensive eye examination at Neurovision Clinic is far more than reading letters off a chart. Dr. Dibya Prabha begins with a detailed history, asking about your visual concerns, medical conditions such as diabetes and hypertension, medications, family history of eye disease, and occupation or hobbies that affect visual demands.",
+              "Visual acuity is assessed using a Snellen chart for distance vision and a near card for reading. Refraction determines your precise prescription for glasses or contact lenses. Pupillary reactions are checked for neurological integrity.",
+              "Slit-lamp biomicroscopy provides a magnified view of the eyelids, conjunctiva, cornea, anterior chamber, iris, and lens, allowing detection of cataracts, infections, and inflammatory conditions. Intraocular pressure is measured by tonometry to screen for glaucoma.",
+              "The pupils are then dilated with eye drops, enabling a thorough fundoscopic examination of the retina, optic nerve, macula, and blood vessels. This dilation is painless but causes temporary light sensitivity and blurred near vision for 3–4 hours, so bring sunglasses and avoid driving immediately after."
+            ]
+          }
         ],
         "icon": "Search"
       },
       {
         "heading": "Common Eye Conditions That Need Specialist Care",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Several common eye conditions require an ophthalmologist's expertise for optimal outcomes. Early detection and specialist management are key to preserving vision."
-          ]},
-          { "type": "bullets", "items": [
-            "Diabetic retinopathy — a leading cause of preventable blindness in working-age adults. High blood sugar damages retinal blood vessels, causing leakage, swelling, and abnormal new vessel growth. Annual dilated eye exams are essential for anyone with diabetes.",
-            "Age-related macular degeneration (AMD) — affects central vision and comes in dry and wet forms. Wet AMD progresses rapidly and requires anti-VEGF injections to preserve sight.",
-            "Glaucoma — a group of conditions where elevated intraocular pressure damages the optic nerve. Peripheral vision loss occurs silently over years, making regular screening the only way to detect it early.",
-            "Cataracts — clouding of the natural lens and the most common cause of reversible blindness worldwide. Surgical removal is needed when they impair daily activities.",
-            "Retinal detachment and tears — true emergencies where the retina peels away from its underlying tissue, necessitating prompt laser or surgical repair to prevent permanent vision loss."
-          ]},
-          { "type": "paragraphs", "items": [
-            "At Neurovision Clinic, Dr. Dibya Prabha brings fellowship training in retina to manage these complex conditions with the latest evidence-based treatments."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Several common eye conditions require an ophthalmologist's expertise for optimal outcomes. Early detection and specialist management are key to preserving vision."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Diabetic retinopathy — a leading cause of preventable blindness in working-age adults. High blood sugar damages retinal blood vessels, causing leakage, swelling, and abnormal new vessel growth. Annual dilated eye exams are essential for anyone with diabetes.",
+              "Age-related macular degeneration (AMD) — affects central vision and comes in dry and wet forms. Wet AMD progresses rapidly and requires anti-VEGF injections to preserve sight.",
+              "Glaucoma — a group of conditions where elevated intraocular pressure damages the optic nerve. Peripheral vision loss occurs silently over years, making regular screening the only way to detect it early.",
+              "Cataracts — clouding of the natural lens and the most common cause of reversible blindness worldwide. Surgical removal is needed when they impair daily activities.",
+              "Retinal detachment and tears — true emergencies where the retina peels away from its underlying tissue, necessitating prompt laser or surgical repair to prevent permanent vision loss."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "At Neurovision Clinic, Dr. Dibya Prabha brings fellowship training in retina to manage these complex conditions with the latest evidence-based treatments."
+            ]
+          }
         ],
         "icon": "AlertCircle"
       }
@@ -272,7 +332,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Your vision is irreplaceable, and timely specialist care makes all the difference. Book a comprehensive eye examination with Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, and Retina Fellow at LVP Eye Institute Hyderabad, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. Protect your sight with expert care."
+    "callToAction": "Your vision is irreplaceable, and timely specialist care makes all the difference."
   },
   {
     "slug": "signs-of-neurological-problems",
@@ -301,91 +361,134 @@
       {
         "heading": "Headaches That Signal Neurological Issues",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Not all headaches are created equal, and certain patterns demand neurological investigation. Recognizing the difference between a benign headache and one requiring urgent care can be lifesaving."
-          ]},
-          { "type": "bullets", "items": [
-            "Thunderclap headache — reaches maximum intensity within 60 seconds and can indicate subarachnoid hemorrhage, a life-threatening emergency.",
-            "Headaches that consistently wake you from sleep, are most severe in the early morning, or are accompanied by projectile vomiting — raise concern for raised intracranial pressure from a mass lesion.",
-            "New onset headaches in a person over 50 — warrant evaluation for giant cell arteritis, which can cause irreversible blindness if untreated.",
-            "Strictly unilateral headaches always on the same side, with autonomic symptoms such as eye redness, tearing, nasal congestion, or eyelid drooping — suggest cluster headaches or other trigeminal autonomic cephalalgias.",
-            "Headache with fever and neck stiffness — requires urgent evaluation for meningitis.",
-            "A significant change in the pattern, frequency, or severity of a previously stable headache disorder (e.g., migraine becoming daily when it was once monthly) — should prompt a neurology consultation."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Not all headaches are created equal, and certain patterns demand neurological investigation. Recognizing the difference between a benign headache and one requiring urgent care can be lifesaving."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Thunderclap headache — reaches maximum intensity within 60 seconds and can indicate subarachnoid hemorrhage, a life-threatening emergency.",
+              "Headaches that consistently wake you from sleep, are most severe in the early morning, or are accompanied by projectile vomiting — raise concern for raised intracranial pressure from a mass lesion.",
+              "New onset headaches in a person over 50 — warrant evaluation for giant cell arteritis, which can cause irreversible blindness if untreated.",
+              "Strictly unilateral headaches always on the same side, with autonomic symptoms such as eye redness, tearing, nasal congestion, or eyelid drooping — suggest cluster headaches or other trigeminal autonomic cephalalgias.",
+              "Headache with fever and neck stiffness — requires urgent evaluation for meningitis.",
+              "A significant change in the pattern, frequency, or severity of a previously stable headache disorder (e.g., migraine becoming daily when it was once monthly) — should prompt a neurology consultation."
+            ]
+          }
         ],
         "icon": "Zap"
       },
       {
         "heading": "Movement and Coordination Warning Signs",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Disorders of movement and coordination often provide early clues to neurological disease. Subtle changes in how you move can be the first indication of an underlying condition."
-          ]},
-          { "type": "bullets", "items": [
-            "Resting tremor — a pill-rolling motion of the thumb and forefinger that diminishes with voluntary movement, hallmark of Parkinson's disease.",
-            "Intention tremor — worsens as the hand approaches a target, suggesting cerebellar dysfunction.",
-            "Bradykinesia (slowness in initiating and executing movements) with rigidity and a shuffling gait with reduced arm swing — the classic triad of parkinsonism.",
-            "Sudden unprovoked jerking movements of the limbs — may represent myoclonus or seizure activity.",
-            "Ataxia — unsteady wide-based gait, difficulty with tandem walking, and dysmetria on finger-to-nose testing, pointing to cerebellar pathology from stroke, multiple sclerosis, or hereditary ataxias.",
-            "Chorea — involuntary dance-like movements flowing from one body part to another, seen in Huntington's disease and Sydenham chorea.",
-            "Progressive muscle stiffness and painful spasms, particularly in the back and lower limbs — characteristic of stiff person syndrome."
-          ]},
-          { "type": "highlight", "text": "Any new involuntary movement, persistent clumsiness, or frequent unexplained falls should be evaluated by a neurologist." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Disorders of movement and coordination often provide early clues to neurological disease. Subtle changes in how you move can be the first indication of an underlying condition."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Resting tremor — a pill-rolling motion of the thumb and forefinger that diminishes with voluntary movement, hallmark of Parkinson's disease.",
+              "Intention tremor — worsens as the hand approaches a target, suggesting cerebellar dysfunction.",
+              "Bradykinesia (slowness in initiating and executing movements) with rigidity and a shuffling gait with reduced arm swing — the classic triad of parkinsonism.",
+              "Sudden unprovoked jerking movements of the limbs — may represent myoclonus or seizure activity.",
+              "Ataxia — unsteady wide-based gait, difficulty with tandem walking, and dysmetria on finger-to-nose testing, pointing to cerebellar pathology from stroke, multiple sclerosis, or hereditary ataxias.",
+              "Chorea — involuntary dance-like movements flowing from one body part to another, seen in Huntington's disease and Sydenham chorea.",
+              "Progressive muscle stiffness and painful spasms, particularly in the back and lower limbs — characteristic of stiff person syndrome."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "Any new involuntary movement, persistent clumsiness, or frequent unexplained falls should be evaluated by a neurologist."
+          }
         ],
         "icon": "Activity"
       },
       {
         "heading": "Sensory Changes: Numbness, Tingling, and Vision",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Sensory disturbances are among the most common neurological complaints and can range from benign to ominous. The key distinguishing factors are the distribution, onset speed, and associated symptoms."
-          ]},
-          { "type": "bullets", "items": [
-            "Peripheral neuropathy — symmetrical stocking-glove pattern of numbness, burning, or tingling beginning in the toes and slowly ascending. Commonly associated with diabetes, vitamin B12 deficiency, alcohol use, or chemotherapy.",
-            "Sudden unilateral numbness involving the face, arm, and leg — a classic stroke presentation requiring immediate emergency care.",
-            "Single dermatome numbness, often radiating around the chest in a band-like pattern — suggests radiculopathy from a herniated disc.",
-            "Transient sensory symptoms in multiple limbs that evolve over days, particularly in a young adult — may be the first episode of multiple sclerosis.",
-            "Optic neuritis — pain with eye movement and loss of central vision, often with washed-out color perception. Another possible first manifestation of multiple sclerosis.",
-            "Lhermitte's sign — an electric shock sensation down the spine and limbs upon flexing the neck forward, occurring with cervical spinal cord lesions."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Sensory disturbances are among the most common neurological complaints and can range from benign to ominous. The key distinguishing factors are the distribution, onset speed, and associated symptoms."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Peripheral neuropathy — symmetrical stocking-glove pattern of numbness, burning, or tingling beginning in the toes and slowly ascending. Commonly associated with diabetes, vitamin B12 deficiency, alcohol use, or chemotherapy.",
+              "Sudden unilateral numbness involving the face, arm, and leg — a classic stroke presentation requiring immediate emergency care.",
+              "Single dermatome numbness, often radiating around the chest in a band-like pattern — suggests radiculopathy from a herniated disc.",
+              "Transient sensory symptoms in multiple limbs that evolve over days, particularly in a young adult — may be the first episode of multiple sclerosis.",
+              "Optic neuritis — pain with eye movement and loss of central vision, often with washed-out color perception. Another possible first manifestation of multiple sclerosis.",
+              "Lhermitte's sign — an electric shock sensation down the spine and limbs upon flexing the neck forward, occurring with cervical spinal cord lesions."
+            ]
+          }
         ],
         "icon": "Activity"
       },
       {
         "heading": "Cognitive and Memory Red Flags",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Cognitive changes exist on a spectrum from normal age-related slowing to pathological decline, and distinguishing the two is crucial for timely intervention.",
-            "Normal aging may bring occasional word-finding difficulty and slower processing speed, but pathological cognitive decline involves more disruptive changes."
-          ]},
-          { "type": "bullets", "items": [
-            "Forgetting recently learned information and repeatedly asking the same questions.",
-            "Increasingly relying on memory aids or family members for tasks one previously managed independently.",
-            "New difficulty with planning, problem-solving, or managing finances.",
-            "Getting lost in familiar neighborhoods and inability to recognize familiar faces.",
-            "Significant personality changes: new apathy, social withdrawal, disinhibition, or paranoia — red flags for Alzheimer's disease and frontotemporal dementia.",
-            "Fluctuating cognition with visual hallucinations, REM sleep behavior disorder, and parkinsonism — suggests Lewy body dementia.",
-            "Rapidly progressive cognitive decline over weeks to months, often with myoclonus and gait disturbance — a medical emergency requiring evaluation for Creutzfeldt-Jakob disease or autoimmune encephalitis."
-          ]},
-          { "type": "highlight", "text": "Any cognitive change that interferes with the ability to perform daily activities independently warrants a comprehensive neurological and neuropsychological assessment." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Cognitive changes exist on a spectrum from normal age-related slowing to pathological decline, and distinguishing the two is crucial for timely intervention.",
+              "Normal aging may bring occasional word-finding difficulty and slower processing speed, but pathological cognitive decline involves more disruptive changes."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Forgetting recently learned information and repeatedly asking the same questions.",
+              "Increasingly relying on memory aids or family members for tasks one previously managed independently.",
+              "New difficulty with planning, problem-solving, or managing finances.",
+              "Getting lost in familiar neighborhoods and inability to recognize familiar faces.",
+              "Significant personality changes: new apathy, social withdrawal, disinhibition, or paranoia — red flags for Alzheimer's disease and frontotemporal dementia.",
+              "Fluctuating cognition with visual hallucinations, REM sleep behavior disorder, and parkinsonism — suggests Lewy body dementia.",
+              "Rapidly progressive cognitive decline over weeks to months, often with myoclonus and gait disturbance — a medical emergency requiring evaluation for Creutzfeldt-Jakob disease or autoimmune encephalitis."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "Any cognitive change that interferes with the ability to perform daily activities independently warrants a comprehensive neurological and neuropsychological assessment."
+          }
         ],
         "icon": "Brain"
       },
       {
         "heading": "When to Seek Emergency Neurological Care",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Certain neurological symptoms require immediate emergency care because the window for effective treatment is measured in minutes to hours."
-          ]},
-          { "type": "highlight", "title": "Remember BE FAST for Stroke", "text": "Balance loss, Eyesight changes, Facial drooping, Arm weakness, Speech difficulty — Time to call for help. If any of these appear suddenly, go to the nearest emergency department immediately." },
-          { "type": "bullets", "items": [
-            "Status epilepticus — a seizure lasting more than five minutes or recurrent seizures without regaining consciousness between them. A life-threatening emergency.",
-            "Sudden severe headache with altered consciousness, neck stiffness, and photophobia — demands urgent evaluation for subarachnoid hemorrhage or meningitis.",
-            "Acute spinal cord compression from trauma, tumor, or infection — presenting with new bilateral limb weakness, sensory level on the trunk, and bladder or bowel dysfunction. A surgical emergency that can result in permanent paralysis if not decompressed within hours."
-          ]},
-          { "type": "paragraphs", "items": [
-            "At Neurovision Clinic, we guide patients on recognizing these emergencies and provide prompt outpatient follow-up care after emergency treatment has been initiated."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Certain neurological symptoms require immediate emergency care because the window for effective treatment is measured in minutes to hours."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Remember BE FAST for Stroke",
+            "text": "Balance loss, Eyesight changes, Facial drooping, Arm weakness, Speech difficulty — Time to call for help. If any of these appear suddenly, go to the nearest emergency department immediately."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Status epilepticus — a seizure lasting more than five minutes or recurrent seizures without regaining consciousness between them. A life-threatening emergency.",
+              "Sudden severe headache with altered consciousness, neck stiffness, and photophobia — demands urgent evaluation for subarachnoid hemorrhage or meningitis.",
+              "Acute spinal cord compression from trauma, tumor, or infection — presenting with new bilateral limb weakness, sensory level on the trunk, and bladder or bowel dysfunction. A surgical emergency that can result in permanent paralysis if not decompressed within hours."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "At Neurovision Clinic, we guide patients on recognizing these emergencies and provide prompt outpatient follow-up care after emergency treatment has been initiated."
+            ]
+          }
         ],
         "icon": "AlertTriangle"
       }
@@ -417,6 +520,6 @@
     ],
     "clinician": "dr-lahre",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Neurological symptoms can be frightening, but expert diagnosis and timely treatment make all the difference. Do not ignore what your nervous system is telling you. Book a consultation with Dr. Yuvraj Lahre, DM Neurology AIIMS Bhubaneswar and Gold Medalist, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217, Monday through Saturday, 9:00 AM to 8:00 PM. Your health cannot wait."
+    "callToAction": "Neurological symptoms can be frightening, but expert diagnosis and timely treatment make all the difference."
   }
 ]

@@ -26,89 +26,139 @@
       {
         "heading": "Understanding Cataract Surgery Costs: What You're Paying For",
         "content": [
-          { "type": "highlight", "title": "Key Fact", "text": "Cataract surgery is the most commonly performed surgery worldwide, with a success rate exceeding 98%. But the cost varies significantly — understanding what drives the price helps you make an informed decision." },
-          { "type": "paragraphs", "items": [
-            "The total cost of cataract surgery comprises several components: the surgeon's fee (reflecting their training, experience, and the complexity of your case), the intraocular lens or IOL (the artificial lens implanted to replace your cloudy natural lens, which is the single largest cost variable), the surgical facility fee (operating theatre, sterilization, instrumentation), anesthesia fees (topical anesthetic drops with monitored sedation), preoperative testing (optical biometry with IOL Master for precise lens power calculation, corneal topography when indicated, and medical clearance), the phacoemulsification system and consumables (the ultrasound probe, tubing, and disposable packs used during surgery), and postoperative care (follow-up visits and medications for the first 4 to 6 weeks).",
-            "At Neurovision Clinic, Dr. Dibya Prabha uses advanced phacoemulsification with micro-incision technique and optical biometry for every case — because precise IOL power calculation is the single most important determinant of refractive outcome.",
-            "The base cost of cataract surgery in Ranchi typically ranges from Rs. 15,000 to Rs. 80,000 per eye depending primarily on the IOL chosen. This is significantly less than in metropolitan cities (Rs. 25,000 to Rs. 1,50,000) for equivalent technology, largely due to lower facility and operational costs in Ranchi without any compromise in surgical skill."
-          ]}
+          {
+            "type": "highlight",
+            "title": "Key Fact",
+            "text": "Cataract surgery is the most commonly performed surgery worldwide, with a success rate exceeding 98%. But the cost varies significantly — understanding what drives the price helps you make an informed decision."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "The total cost of cataract surgery comprises several components: the surgeon's fee (reflecting their training, experience, and the complexity of your case), the intraocular lens or IOL (the artificial lens implanted to replace your cloudy natural lens, which is the single largest cost variable), the surgical facility fee (operating theatre, sterilization, instrumentation), anesthesia fees (topical anesthetic drops with monitored sedation), preoperative testing (optical biometry with IOL Master for precise lens power calculation, corneal topography when indicated, and medical clearance), the phacoemulsification system and consumables (the ultrasound probe, tubing, and disposable packs used during surgery), and postoperative care (follow-up visits and medications for the first 4 to 6 weeks).",
+              "At Neurovision Clinic, Dr. Dibya Prabha uses advanced phacoemulsification with micro-incision technique and optical biometry for every case — because precise IOL power calculation is the single most important determinant of refractive outcome.",
+              "The base cost of cataract surgery in Ranchi typically ranges from Rs. 15,000 to Rs. 80,000 per eye depending primarily on the IOL chosen. This is significantly less than in metropolitan cities (Rs. 25,000 to Rs. 1,50,000) for equivalent technology, largely due to lower facility and operational costs in Ranchi without any compromise in surgical skill."
+            ]
+          }
         ],
         "icon": "IndianRupee"
       },
       {
         "heading": "Cost Breakdown by IOL Type",
         "content": [
-          { "type": "paragraphs", "items": [
-            "The choice of intraocular lens is the single biggest factor determining cataract surgery cost. Here is how each IOL type breaks down:"
-          ]},
-          { "type": "bullets", "items": [
-            "Monofocal IOLs (Rs. 15,000 to Rs. 25,000 per eye package): Provide clear vision at one distance — usually distance. You will need glasses for near work (reading) and often for intermediate tasks. These are aspheric, improving contrast sensitivity compared to older spherical designs, and are an excellent, cost-effective choice for patients comfortable wearing reading glasses. Covered by government health schemes and most basic insurance plans.",
-            "Toric IOLs (Rs. 30,000 to Rs. 45,000 per eye package): Correct pre-existing corneal astigmatism in addition to the cataract. For patients with significant astigmatism (typically above 1.00 diopter), a toric IOL dramatically improves uncorrected distance vision compared to a standard monofocal IOL. The cost premium is for the sophisticated optical design — the IOL must be precisely aligned to the axis of astigmatism during surgery.",
-            "Multifocal and Extended Depth of Focus (EDOF) IOLs (Rs. 50,000 to Rs. 80,000 per eye package): Aim to reduce or eliminate the need for glasses at distance, intermediate, and near. Multifocal IOLs split light into multiple focal points using diffractive rings; EDOF IOLs elongate the focal point. Both provide spectacle independence for most activities, though some patients experience halos around lights at night and slightly reduced contrast sensitivity. These premium IOLs are not covered by insurance for the IOL cost difference — patients pay the incremental cost above the base monofocal IOL package."
-          ]},
-          { "type": "paragraphs", "items": [
-            "At Neurovision Clinic, Dr. Dibya Prabha discusses your lifestyle, visual needs, pre-existing refractive error, and corneal characteristics to recommend the IOL that best balances vision quality, spectacle independence, and cost for your individual situation."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "The choice of intraocular lens is the single biggest factor determining cataract surgery cost. Here is how each IOL type breaks down:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Monofocal IOLs (Rs. 15,000 to Rs. 25,000 per eye package): Provide clear vision at one distance — usually distance. You will need glasses for near work (reading) and often for intermediate tasks. These are aspheric, improving contrast sensitivity compared to older spherical designs, and are an excellent, cost-effective choice for patients comfortable wearing reading glasses. Covered by government health schemes and most basic insurance plans.",
+              "Toric IOLs (Rs. 30,000 to Rs. 45,000 per eye package): Correct pre-existing corneal astigmatism in addition to the cataract. For patients with significant astigmatism (typically above 1.00 diopter), a toric IOL dramatically improves uncorrected distance vision compared to a standard monofocal IOL. The cost premium is for the sophisticated optical design — the IOL must be precisely aligned to the axis of astigmatism during surgery.",
+              "Multifocal and Extended Depth of Focus (EDOF) IOLs (Rs. 50,000 to Rs. 80,000 per eye package): Aim to reduce or eliminate the need for glasses at distance, intermediate, and near. Multifocal IOLs split light into multiple focal points using diffractive rings; EDOF IOLs elongate the focal point. Both provide spectacle independence for most activities, though some patients experience halos around lights at night and slightly reduced contrast sensitivity. These premium IOLs are not covered by insurance for the IOL cost difference — patients pay the incremental cost above the base monofocal IOL package."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "At Neurovision Clinic, Dr. Dibya Prabha discusses your lifestyle, visual needs, pre-existing refractive error, and corneal characteristics to recommend the IOL that best balances vision quality, spectacle independence, and cost for your individual situation."
+            ]
+          }
         ],
         "icon": "Eye"
       },
       {
         "heading": "What Is Included in the Surgery Package",
         "content": [
-          { "type": "paragraphs", "items": [
-            "When comparing cataract surgery costs, it is critical to understand what is and is not included. A comprehensive cataract surgery package at Neurovision Clinic includes:"
-          ]},
-          { "type": "bullets", "items": [
-            "Preoperative assessment: visual acuity, refraction, slit lamp examination, intraocular pressure measurement, dilated fundus examination, and optical biometry (IOL Master) for IOL power calculation.",
-            "The surgical procedure: phacoemulsification with micro-incision (2.2 to 2.8 mm, self-sealing, usually no sutures required) under topical anesthesia with monitored sedation.",
-            "The intraocular lens of your chosen type and power.",
-            "All surgical consumables, disposables, and medications used during the procedure.",
-            "Postoperative medications for the first 4 to 6 weeks (antibiotic, steroid, and NSAID eye drops).",
-            "Follow-up examinations at day 1, week 1, week 4, and week 6 postoperatively."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Packages typically do not include: preoperative medical clearance (ECG, blood work, physician evaluation) if required for patients with significant comorbidities; treatment of pre-existing ocular conditions discovered during the preoperative workup (e.g., dry eye optimization, glaucoma management); premium diagnostic testing beyond standard biometry when indicated (corneal topography, specular microscopy, macular OCT); and cost of glasses after surgery if still needed for residual refractive error or presbyopia."
-          ]},
-          { "type": "highlight", "text": "Always ask for a written breakdown of what is included in your quote. At Neurovision Clinic, we provide transparent, all-inclusive package pricing — no hidden costs, no surprises." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "When comparing cataract surgery costs, it is critical to understand what is and is not included. A comprehensive cataract surgery package at Neurovision Clinic includes:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Preoperative assessment: visual acuity, refraction, slit lamp examination, intraocular pressure measurement, dilated fundus examination, and optical biometry (IOL Master) for IOL power calculation.",
+              "The surgical procedure: phacoemulsification with micro-incision (2.2 to 2.8 mm, self-sealing, usually no sutures required) under topical anesthesia with monitored sedation.",
+              "The intraocular lens of your chosen type and power.",
+              "All surgical consumables, disposables, and medications used during the procedure.",
+              "Postoperative medications for the first 4 to 6 weeks (antibiotic, steroid, and NSAID eye drops).",
+              "Follow-up examinations at day 1, week 1, week 4, and week 6 postoperatively."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Packages typically do not include: preoperative medical clearance (ECG, blood work, physician evaluation) if required for patients with significant comorbidities; treatment of pre-existing ocular conditions discovered during the preoperative workup (e.g., dry eye optimization, glaucoma management); premium diagnostic testing beyond standard biometry when indicated (corneal topography, specular microscopy, macular OCT); and cost of glasses after surgery if still needed for residual refractive error or presbyopia."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "Always ask for a written breakdown of what is included in your quote. At Neurovision Clinic, we provide transparent, all-inclusive package pricing — no hidden costs, no surprises."
+          }
         ],
         "icon": "ClipboardList"
       },
       {
         "heading": "Insurance, Government Schemes, and Payment Options",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Cataract surgery is covered by most health insurance policies in India because it is a medically necessary procedure — not cosmetic. The extent of coverage depends on your policy."
-          ]},
-          { "type": "bullets", "items": [
-            "Standard individual and family health insurance policies typically cover cataract surgery up to a specified limit per eye (commonly Rs. 20,000 to Rs. 40,000), which usually covers a monofocal IOL package. If you choose a toric or multifocal IOL, the base surgical cost is covered and you pay the IOL upgrade cost out of pocket.",
-            "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (PM-JAY) covers cataract surgery for eligible beneficiaries at empanelled hospitals, with packages typically covering monofocal IOL surgery.",
-            "The Jharkhand State Illness Assistance Scheme provides coverage for eligible residents of Jharkhand.",
-            "CGHS and ECHS cover cataract surgery for central government employees and ex-servicemen respectively."
-          ]},
-          { "type": "paragraphs", "items": [
-            "For patients paying out of pocket, Neurovision Clinic offers transparent, all-inclusive package pricing with no hidden costs, the ability to pay in installments, and guidance on maximizing your insurance claim — our front desk assists with the documentation required for cashless or reimbursement claims.",
-            "We recommend verifying your coverage and the exact cataract surgery limit with your insurer before scheduling the procedure."
-          ]},
-          { "type": "highlight", "text": "Dr. Dibya Prabha and the Neurovision Clinic team believe that financial constraints should not prevent anyone from accessing sight-restoring cataract surgery — we work with each patient to find an option that fits their budget without compromising on the quality of care." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Cataract surgery is covered by most health insurance policies in India because it is a medically necessary procedure — not cosmetic. The extent of coverage depends on your policy."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Standard individual and family health insurance policies typically cover cataract surgery up to a specified limit per eye (commonly Rs. 20,000 to Rs. 40,000), which usually covers a monofocal IOL package. If you choose a toric or multifocal IOL, the base surgical cost is covered and you pay the IOL upgrade cost out of pocket.",
+              "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (PM-JAY) covers cataract surgery for eligible beneficiaries at empanelled hospitals, with packages typically covering monofocal IOL surgery.",
+              "The Jharkhand State Illness Assistance Scheme provides coverage for eligible residents of Jharkhand.",
+              "CGHS and ECHS cover cataract surgery for central government employees and ex-servicemen respectively."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "For patients paying out of pocket, Neurovision Clinic offers transparent, all-inclusive package pricing with no hidden costs, the ability to pay in installments, and guidance on maximizing your insurance claim — our front desk assists with the documentation required for cashless or reimbursement claims.",
+              "We recommend verifying your coverage and the exact cataract surgery limit with your insurer before scheduling the procedure."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "Dr. Dibya Prabha and the Neurovision Clinic team believe that financial constraints should not prevent anyone from accessing sight-restoring cataract surgery — we work with each patient to find an option that fits their budget without compromising on the quality of care."
+          }
         ],
         "icon": "Shield"
       },
       {
         "heading": "Why Choose Neurovision Clinic for Cataract Surgery",
         "content": [
-          { "type": "paragraphs", "items": [
-            "The cost of cataract surgery should not be evaluated in isolation — the value you receive (surgical expertise, technology, precision, and postoperative care) is what determines your visual outcome for the rest of your life."
-          ]},
-          { "type": "bullets", "items": [
-            "Fellowship training in retina from LVP Eye Institute Hyderabad, meaning Dr. Dibya Prabha has a retina specialist's understanding of the posterior segment — critical for managing patients with diabetic retinopathy, macular degeneration, or other retinal conditions who also need cataract surgery.",
-            "MS in Ophthalmology from RIMS Ranchi, with years of surgical experience.",
-            "Phacoemulsification with micro-incision technique — smaller incision, faster healing, less surgically induced astigmatism, and lower risk of infection compared to older large-incision techniques.",
-            "Optical biometry with IOL Master for every case — this is non-negotiable because the single most important determinant of refractive outcome after surgery is IOL power accuracy.",
-            "Premium IOL options including toric and multifocal lenses for spectacle independence.",
-            "Comprehensive preoperative evaluation looking not just at the cataract but at the entire eye — cornea, retina, optic nerve — because the best cataract surgery in the world will not deliver good vision if there is undiagnosed macular pathology.",
-            "Integrated ophthalmology and neurology care — if your vision issues extend beyond the eye, Dr. Yuvraj Lahre (DM Neurology, AIIMS) is available in the same clinic."
-          ]},
-          { "type": "highlight", "title": "The Bottom Line", "text": "The question is not just what cataract surgery costs — it is what your vision is worth. At Neurovision Clinic, we provide exceptional value: advanced surgical care at Ranchi prices, without compromise." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "The cost of cataract surgery should not be evaluated in isolation — the value you receive (surgical expertise, technology, precision, and postoperative care) is what determines your visual outcome for the rest of your life."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Fellowship training in retina from LVP Eye Institute Hyderabad, meaning Dr. Dibya Prabha has a retina specialist's understanding of the posterior segment — critical for managing patients with diabetic retinopathy, macular degeneration, or other retinal conditions who also need cataract surgery.",
+              "MS in Ophthalmology from RIMS Ranchi, with years of surgical experience.",
+              "Phacoemulsification with micro-incision technique — smaller incision, faster healing, less surgically induced astigmatism, and lower risk of infection compared to older large-incision techniques.",
+              "Optical biometry with IOL Master for every case — this is non-negotiable because the single most important determinant of refractive outcome after surgery is IOL power accuracy.",
+              "Premium IOL options including toric and multifocal lenses for spectacle independence.",
+              "Comprehensive preoperative evaluation looking not just at the cataract but at the entire eye — cornea, retina, optic nerve — because the best cataract surgery in the world will not deliver good vision if there is undiagnosed macular pathology.",
+              "Integrated ophthalmology and neurology care — if your vision issues extend beyond the eye, Dr. Yuvraj Lahre (DM Neurology, AIIMS) is available in the same clinic."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "The Bottom Line",
+            "text": "The question is not just what cataract surgery costs — it is what your vision is worth. At Neurovision Clinic, we provide exceptional value: advanced surgical care at Ranchi prices, without compromise."
+          }
         ],
         "icon": "Stethoscope"
       }
@@ -142,7 +192,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Cataract surgery is sight-restoring surgery — and the quality of your surgeon, the precision of your IOL calculation, and the care you receive afterward determine the vision you will live with for decades. For transparent pricing, advanced phacoemulsification with premium IOL options, and care from Dr. Dibya Prabha — MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad — book your cataract evaluation at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. Your vision deserves the best — at a price that makes sense."
+    "callToAction": "Cataract surgery is sight-restoring surgery — and the quality of your surgeon, the precision of your IOL calculation, and the care you receive afterward determine the vision you will live with for decades."
   },
   {
     "slug": "lasik-surgery-cost-ranchi",
@@ -171,90 +221,148 @@
       {
         "heading": "LASIK Cost Overview: What Determines the Price",
         "content": [
-          { "type": "highlight", "title": "Key Fact", "text": "LASIK (Laser-Assisted In Situ Keratomileusis) is the most popular refractive surgery worldwide, with over 40 million procedures performed. In Ranchi, costs typically range from Rs. 25,000 to Rs. 80,000 for both eyes depending on the technology — approximately 30 to 50 percent less than equivalent technology in metro cities like Delhi, Mumbai, or Bangalore." },
-          { "type": "paragraphs", "items": [
-            "The core components that determine LASIK cost are:"
-          ]},
-          { "type": "bullets", "items": [
-            "Laser technology — standard microkeratome LASIK uses a mechanical blade to create the corneal flap, while femtosecond laser (bladeless) LASIK uses a laser for flap creation, and topography-guided (Contoura Vision) LASIK adds an additional layer of customization based on corneal topography.",
-            "The excimer laser platform — newer, faster lasers with advanced eye-tracking and customized ablation profiles deliver better outcomes and cost more.",
-            "Preoperative diagnostics — comprehensive evaluation with corneal topography, pachymetry (corneal thickness), pupillometry, and wavefront aberrometry is essential for determining candidacy and planning treatment.",
-            "The surgeon's expertise — a surgeon who manages post-LASIK complications and corneal pathology (not just performs the procedure) provides a higher level of care.",
-            "Postoperative care — follow-up visits and medications included in the package."
-          ]},
-          { "type": "highlight", "title": "Important", "text": "Do not choose LASIK based on price alone. The cornea is irreplaceable, and the cheapest option today can become the most expensive if a complication requires complex corneal surgery later." }
+          {
+            "type": "highlight",
+            "title": "Key Fact",
+            "text": "LASIK (Laser-Assisted In Situ Keratomileusis) is the most popular refractive surgery worldwide, with over 40 million procedures performed. In Ranchi, costs typically range from Rs. 25,000 to Rs. 80,000 for both eyes depending on the technology — approximately 30 to 50 percent less than equivalent technology in metro cities like Delhi, Mumbai, or Bangalore."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "The core components that determine LASIK cost are:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Laser technology — standard microkeratome LASIK uses a mechanical blade to create the corneal flap, while femtosecond laser (bladeless) LASIK uses a laser for flap creation, and topography-guided (Contoura Vision) LASIK adds an additional layer of customization based on corneal topography.",
+              "The excimer laser platform — newer, faster lasers with advanced eye-tracking and customized ablation profiles deliver better outcomes and cost more.",
+              "Preoperative diagnostics — comprehensive evaluation with corneal topography, pachymetry (corneal thickness), pupillometry, and wavefront aberrometry is essential for determining candidacy and planning treatment.",
+              "The surgeon's expertise — a surgeon who manages post-LASIK complications and corneal pathology (not just performs the procedure) provides a higher level of care.",
+              "Postoperative care — follow-up visits and medications included in the package."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Important",
+            "text": "Do not choose LASIK based on price alone. The cornea is irreplaceable, and the cheapest option today can become the most expensive if a complication requires complex corneal surgery later."
+          }
         ],
         "icon": "IndianRupee"
       },
       {
         "heading": "Cost by LASIK Technology Type",
         "content": [
-          { "type": "paragraphs", "items": [
-            "There are several tiers of LASIK technology, each with different cost profiles and capabilities."
-          ]},
-          { "type": "bullets", "items": [
-            "Standard microkeratome LASIK (Rs. 25,000 to Rs. 35,000 for both eyes): Uses a mechanical microkeratome blade to create the corneal flap, followed by excimer laser ablation. Delivers good results for routine cases but has slightly higher flap-related complication rates and more variable flap thickness compared to femtosecond laser.",
-            "Femtosecond (bladeless) LASIK (Rs. 40,000 to Rs. 55,000 for both eyes): Uses the femtosecond laser to create the corneal flap — more precise, more predictable flap thickness, lower risk of flap complications, and faster visual recovery. This is now the standard of care in most advanced centers.",
-            "Contoura Vision (topography-guided LASIK) (Rs. 55,000 to Rs. 80,000 for both eyes): Adds an additional layer of customization — the excimer laser ablation is programmed based on the precise topography of your cornea, correcting not just your refractive error but also subtle corneal irregularities that standard treatments miss. Can deliver better quality of vision, reduced night vision symptoms, and a higher chance of achieving 20/20 or better uncorrected vision.",
-            "SMILE — Small Incision Lenticule Extraction (Rs. 70,000 to Rs. 1,00,000 for both eyes): A flapless, minimally invasive procedure where a lenticule of corneal tissue is removed through a small incision — potentially faster recovery, less dry eye, and better biomechanical stability.",
-            "PRK / TransPRK (Rs. 30,000 to Rs. 50,000 for both eyes): Removes the surface epithelium instead of creating a flap — a better option for patients with thin corneas, irregular corneal topography, or those at risk of flap-related complications (contact sports, military personnel)."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha at Neurovision Clinic evaluates each patient's corneal thickness, topography, refractive error, age, occupation, and lifestyle to recommend the safest, most appropriate procedure — not the most expensive one."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "There are several tiers of LASIK technology, each with different cost profiles and capabilities."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Standard microkeratome LASIK (Rs. 25,000 to Rs. 35,000 for both eyes): Uses a mechanical microkeratome blade to create the corneal flap, followed by excimer laser ablation. Delivers good results for routine cases but has slightly higher flap-related complication rates and more variable flap thickness compared to femtosecond laser.",
+              "Femtosecond (bladeless) LASIK (Rs. 40,000 to Rs. 55,000 for both eyes): Uses the femtosecond laser to create the corneal flap — more precise, more predictable flap thickness, lower risk of flap complications, and faster visual recovery. This is now the standard of care in most advanced centers.",
+              "Contoura Vision (topography-guided LASIK) (Rs. 55,000 to Rs. 80,000 for both eyes): Adds an additional layer of customization — the excimer laser ablation is programmed based on the precise topography of your cornea, correcting not just your refractive error but also subtle corneal irregularities that standard treatments miss. Can deliver better quality of vision, reduced night vision symptoms, and a higher chance of achieving 20/20 or better uncorrected vision.",
+              "SMILE — Small Incision Lenticule Extraction (Rs. 70,000 to Rs. 1,00,000 for both eyes): A flapless, minimally invasive procedure where a lenticule of corneal tissue is removed through a small incision — potentially faster recovery, less dry eye, and better biomechanical stability.",
+              "PRK / TransPRK (Rs. 30,000 to Rs. 50,000 for both eyes): Removes the surface epithelium instead of creating a flap — a better option for patients with thin corneas, irregular corneal topography, or those at risk of flap-related complications (contact sports, military personnel)."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha at Neurovision Clinic evaluates each patient's corneal thickness, topography, refractive error, age, occupation, and lifestyle to recommend the safest, most appropriate procedure — not the most expensive one."
+            ]
+          }
         ],
         "icon": "Scan"
       },
       {
         "heading": "What Is Included — and Not Included — in a LASIK Package",
         "content": [
-          { "type": "paragraphs", "items": [
-            "A comprehensive LASIK package at Neurovision Clinic includes:"
-          ]},
-          { "type": "bullets", "items": [
-            "Comprehensive preoperative evaluation — visual acuity, refraction (cycloplegic and manifest), slit lamp examination, intraocular pressure, dilated fundus examination, corneal topography (Pentacam or equivalent — essential for detecting keratoconus), pachymetry, pupillometry, and tear film assessment.",
-            "The LASIK procedure itself using advanced excimer laser with eye-tracking.",
-            "All surgical disposables, medications, and consumables used during the procedure.",
-            "Postoperative medications for the recovery period (antibiotic, steroid, and lubricating drops).",
-            "Follow-up examinations at day 1, week 1, month 1, month 3, and month 6."
-          ]},
-          { "type": "paragraphs", "items": [
-            "What is typically not included: preoperative medical clearance if required; treatment of pre-existing ocular surface disease (significant dry eye must be optimized before LASIK — this may require additional treatment and cost); enhancement procedures (touch-up) if needed after the primary procedure; and postoperative glasses if needed for residual refractive error."
-          ]},
-          { "type": "highlight", "title": "Important", "text": "A good LASIK evaluation does not commit you to surgery — its first purpose is to determine whether you are a good candidate. Approximately 15 to 20 percent of people who want LASIK are not ideal candidates due to thin corneas, keratoconus, severe dry eye, or other factors. At Neurovision Clinic, we tell patients when LASIK is not right for them — your safety comes first." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "A comprehensive LASIK package at Neurovision Clinic includes:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Comprehensive preoperative evaluation — visual acuity, refraction (cycloplegic and manifest), slit lamp examination, intraocular pressure, dilated fundus examination, corneal topography (Pentacam or equivalent — essential for detecting keratoconus), pachymetry, pupillometry, and tear film assessment.",
+              "The LASIK procedure itself using advanced excimer laser with eye-tracking.",
+              "All surgical disposables, medications, and consumables used during the procedure.",
+              "Postoperative medications for the recovery period (antibiotic, steroid, and lubricating drops).",
+              "Follow-up examinations at day 1, week 1, month 1, month 3, and month 6."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "What is typically not included: preoperative medical clearance if required; treatment of pre-existing ocular surface disease (significant dry eye must be optimized before LASIK — this may require additional treatment and cost); enhancement procedures (touch-up) if needed after the primary procedure; and postoperative glasses if needed for residual refractive error."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Important",
+            "text": "A good LASIK evaluation does not commit you to surgery — its first purpose is to determine whether you are a good candidate. Approximately 15 to 20 percent of people who want LASIK are not ideal candidates due to thin corneas, keratoconus, severe dry eye, or other factors. At Neurovision Clinic, we tell patients when LASIK is not right for them — your safety comes first."
+          }
         ],
         "icon": "ClipboardList"
       },
       {
         "heading": "Insurance, Financing, and Tax Benefits",
         "content": [
-          { "type": "paragraphs", "items": [
-            "LASIK is classified as a cosmetic/elective procedure by insurance companies in India and is generally not covered by standard health insurance policies. However, there are financial considerations that can make it more accessible:"
-          ]},
-          { "type": "bullets", "items": [
-            "Some premium health insurance policies that include outpatient (OPD) coverage may partially cover refractive surgery — check your specific policy.",
-            "Employer health benefits sometimes include LASIK coverage as part of a flexible benefits plan or medical reimbursement.",
-            "Financing: many LASIK centers, including Neurovision Clinic, offer EMI (equated monthly installment) options through partner financial institutions, spreading the cost over 3 to 12 months. Some patients use medical loans from banks or NBFCs.",
-            "Tax benefits: LASIK surgery costs qualify for deduction under Section 80DDB of the Income Tax Act if prescribed by a specialist for specific medical conditions. HRA and flexible benefit plans from employers may also cover LASIK."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Consider this perspective: a good pair of glasses costs Rs. 5,000 to Rs. 15,000 every 2 to 3 years. Contact lenses cost Rs. 500 to Rs. 2,000 per month plus solution costs — Rs. 6,000 to Rs. 24,000 per year. Over 10 to 15 years, the cumulative cost of glasses and contacts often equals or exceeds the one-time cost of LASIK — and LASIK provides the immeasurable benefit of freedom from dependence on corrective lenses."
-          ]},
-          { "type": "highlight", "text": "When evaluated over a lifetime, LASIK is often cost-effective, not just quality-of-life-enhancing." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "LASIK is classified as a cosmetic/elective procedure by insurance companies in India and is generally not covered by standard health insurance policies. However, there are financial considerations that can make it more accessible:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Some premium health insurance policies that include outpatient (OPD) coverage may partially cover refractive surgery — check your specific policy.",
+              "Employer health benefits sometimes include LASIK coverage as part of a flexible benefits plan or medical reimbursement.",
+              "Financing: many LASIK centers, including Neurovision Clinic, offer EMI (equated monthly installment) options through partner financial institutions, spreading the cost over 3 to 12 months. Some patients use medical loans from banks or NBFCs.",
+              "Tax benefits: LASIK surgery costs qualify for deduction under Section 80DDB of the Income Tax Act if prescribed by a specialist for specific medical conditions. HRA and flexible benefit plans from employers may also cover LASIK."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Consider this perspective: a good pair of glasses costs Rs. 5,000 to Rs. 15,000 every 2 to 3 years. Contact lenses cost Rs. 500 to Rs. 2,000 per month plus solution costs — Rs. 6,000 to Rs. 24,000 per year. Over 10 to 15 years, the cumulative cost of glasses and contacts often equals or exceeds the one-time cost of LASIK — and LASIK provides the immeasurable benefit of freedom from dependence on corrective lenses."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "When evaluated over a lifetime, LASIK is often cost-effective, not just quality-of-life-enhancing."
+          }
         ],
         "icon": "Shield"
       },
       {
         "heading": "Why the Right Surgeon and Evaluation Matter More Than Price",
         "content": [
-          { "type": "paragraphs", "items": [
-            "LASIK is one of the safest and most successful elective procedures in medicine — but only when performed on the right patient by the right surgeon using the right technology. The most critical element of LASIK is not the laser — it is the preoperative evaluation."
-          ]},
-          { "type": "highlight", "title": "Critical Safety Point", "text": "The primary cause of LASIK disasters — corneal ectasia (progressive thinning and bulging of the cornea, functionally creating keratoconus in a previously normal cornea) — results from operating on patients with undiagnosed pre-existing corneal weakness (forme fruste keratoconus or pellucid marginal degeneration). This is detectable with high-quality corneal tomography and a skilled interpreter — and it is 100 percent preventable by saying no to the wrong candidate." },
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha's retina fellowship training at LVP Eye Institute Hyderabad gives her an additional dimension of expertise: she evaluates the retina thoroughly before LASIK, identifying peripheral retinal pathology (lattice degeneration, retinal tears, holes) that, while not a contraindication to LASIK, should be documented and, if high-risk, treated before or concurrent with refractive surgery. She can also manage retinal complications should they ever occur after LASIK — though retinal detachment after LASIK is uncommon and related to the patient's underlying risk (high myopia), not the procedure.",
-            "At Neurovision Clinic, the LASIK evaluation is comprehensive, honest, and safety-first. You may or may not be a candidate — but you will get a truthful answer grounded in evidence, not salesmanship. That is the value of choosing a medically trained ophthalmologist over a high-volume refractive surgery chain."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "LASIK is one of the safest and most successful elective procedures in medicine — but only when performed on the right patient by the right surgeon using the right technology. The most critical element of LASIK is not the laser — it is the preoperative evaluation."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Critical Safety Point",
+            "text": "The primary cause of LASIK disasters — corneal ectasia (progressive thinning and bulging of the cornea, functionally creating keratoconus in a previously normal cornea) — results from operating on patients with undiagnosed pre-existing corneal weakness (forme fruste keratoconus or pellucid marginal degeneration). This is detectable with high-quality corneal tomography and a skilled interpreter — and it is 100 percent preventable by saying no to the wrong candidate."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha's retina fellowship training at LVP Eye Institute Hyderabad gives her an additional dimension of expertise: she evaluates the retina thoroughly before LASIK, identifying peripheral retinal pathology (lattice degeneration, retinal tears, holes) that, while not a contraindication to LASIK, should be documented and, if high-risk, treated before or concurrent with refractive surgery. She can also manage retinal complications should they ever occur after LASIK — though retinal detachment after LASIK is uncommon and related to the patient's underlying risk (high myopia), not the procedure.",
+              "At Neurovision Clinic, the LASIK evaluation is comprehensive, honest, and safety-first. You may or may not be a candidate — but you will get a truthful answer grounded in evidence, not salesmanship. That is the value of choosing a medically trained ophthalmologist over a high-volume refractive surgery chain."
+            ]
+          }
         ],
         "icon": "Stethoscope"
       }
@@ -288,7 +396,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Freedom from glasses is life-changing — but only when the procedure is done safely, on the right candidate, by the right surgeon. For an honest, comprehensive LASIK evaluation with advanced corneal imaging and unbiased candidacy assessment, book a consultation with Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. Your cornea is precious — trust it to someone who treats it that way."
+    "callToAction": "Freedom from glasses is life-changing — but only when the procedure is done safely, on the right candidate, by the right surgeon."
   },
   {
     "slug": "retina-surgery-cost-ranchi",
@@ -317,94 +425,153 @@
       {
         "heading": "Why Retina Surgery Costs What It Does",
         "content": [
-          { "type": "highlight", "title": "Key Fact", "text": "Retina surgery is fundamentally different from cataract or refractive surgery — it is not elective. When you need vitrectomy for retinal detachment, a macular hole, or vitreous hemorrhage, there is no alternative but surgery, and delay can mean permanent vision loss." },
-          { "type": "paragraphs", "items": [
-            "Retina surgery is technically demanding microsurgery performed under an operating microscope with instruments smaller than a millimeter. The cost reflects several factors:"
-          ]},
-          { "type": "bullets", "items": [
-            "The retina surgeon's training: After 5.5 years of MBBS and 3 years of MS Ophthalmology, a retina surgeon completes an additional 1 to 2 years of vitreoretinal fellowship at a high-volume tertiary center. There are fewer than 3,000 trained vitreoretinal surgeons in India, most concentrated in metropolitan cities. Having a retina-fellowship-trained surgeon (Dr. Dibya Prabha, LVP Eye Institute Hyderabad) in Ranchi is itself the most significant cost advantage — it eliminates the expense, time, and logistical stress of traveling to Delhi, Mumbai, or Hyderabad for care.",
-            "Surgical equipment and consumables: Vitrectomy requires a sophisticated vitrectomy machine (Alcon Constellation, Bausch and Lomb Stellaris, or equivalent), high-speed vitreous cutters (thousands of cuts per minute), endolaser probes, endoillumination, and specialized gases (SF6, C3F8) or silicone oil for tamponade — all of which are expensive single-use consumables or require costly capital equipment. Intraoperative OCT, wide-angle viewing systems, and chandelier illumination add further cost but improve surgical precision and outcomes.",
-            "Complexity: A straightforward vitrectomy for floaters might take 30 to 45 minutes; a complex retinal detachment with proliferative vitreoretinopathy, an infected eye with endophthalmitis, or trauma with an intraocular foreign body can take 2 to 3 hours and require multiple procedures.",
-            "Postoperative care: Retina surgery patients require frequent follow-up, often with OCT imaging, and some require positioning (face-down) for days to weeks after surgery."
-          ]},
-          { "type": "paragraphs", "items": [
-            "At Neurovision Clinic, Dr. Dibya Prabha provides comprehensive medical and laser retina care in Ranchi, and for surgeries requiring an operating theatre, coordinates care at partner surgical centers with full vitrectomy capability — ensuring you get the right procedure at the right facility without unnecessary travel."
-          ]}
+          {
+            "type": "highlight",
+            "title": "Key Fact",
+            "text": "Retina surgery is fundamentally different from cataract or refractive surgery — it is not elective. When you need vitrectomy for retinal detachment, a macular hole, or vitreous hemorrhage, there is no alternative but surgery, and delay can mean permanent vision loss."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Retina surgery is technically demanding microsurgery performed under an operating microscope with instruments smaller than a millimeter. The cost reflects several factors:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "The retina surgeon's training: After 5.5 years of MBBS and 3 years of MS Ophthalmology, a retina surgeon completes an additional 1 to 2 years of vitreoretinal fellowship at a high-volume tertiary center. There are fewer than 3,000 trained vitreoretinal surgeons in India, most concentrated in metropolitan cities. Having a retina-fellowship-trained surgeon (Dr. Dibya Prabha, LVP Eye Institute Hyderabad) in Ranchi is itself the most significant cost advantage — it eliminates the expense, time, and logistical stress of traveling to Delhi, Mumbai, or Hyderabad for care.",
+              "Surgical equipment and consumables: Vitrectomy requires a sophisticated vitrectomy machine (Alcon Constellation, Bausch and Lomb Stellaris, or equivalent), high-speed vitreous cutters (thousands of cuts per minute), endolaser probes, endoillumination, and specialized gases (SF6, C3F8) or silicone oil for tamponade — all of which are expensive single-use consumables or require costly capital equipment. Intraoperative OCT, wide-angle viewing systems, and chandelier illumination add further cost but improve surgical precision and outcomes.",
+              "Complexity: A straightforward vitrectomy for floaters might take 30 to 45 minutes; a complex retinal detachment with proliferative vitreoretinopathy, an infected eye with endophthalmitis, or trauma with an intraocular foreign body can take 2 to 3 hours and require multiple procedures.",
+              "Postoperative care: Retina surgery patients require frequent follow-up, often with OCT imaging, and some require positioning (face-down) for days to weeks after surgery."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "At Neurovision Clinic, Dr. Dibya Prabha provides comprehensive medical and laser retina care in Ranchi, and for surgeries requiring an operating theatre, coordinates care at partner surgical centers with full vitrectomy capability — ensuring you get the right procedure at the right facility without unnecessary travel."
+            ]
+          }
         ],
         "icon": "IndianRupee"
       },
       {
         "heading": "Cost Breakdown by Retina Procedure",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Retina procedures span a wide cost range from office-based treatments to complex inpatient surgery."
-          ]},
-          { "type": "bullets", "items": [
-            "Intravitreal injections (anti-VEGF): Rs. 8,000 to Rs. 25,000 per injection depending on the drug — bevacizumab (Avastin, off-label, Rs. 3,000 to Rs. 5,000 per dose compounded), ranibizumab (Accentrix/Lucentis biosimilar, Rs. 15,000 to Rs. 25,000), and aflibercept (Eylea, Rs. 25,000 to Rs. 40,000). These are recurring treatments — wet AMD and diabetic macular edema patients typically need injections every 4 to 12 weeks initially. Dexamethasone intravitreal implant (Ozurdex) costs Rs. 35,000 to Rs. 50,000 per implant and lasts 3 to 6 months.",
-            "Retinal laser procedures: Focal/grid laser for diabetic macular edema (Rs. 3,000 to Rs. 6,000 per session), pan-retinal photocoagulation for proliferative diabetic retinopathy (Rs. 5,000 to Rs. 10,000 per session, typically requiring 2 to 4 sessions), barrier laser for retinal tears (Rs. 3,000 to Rs. 6,000 — this is the in-office treatment that prevents retinal detachment), and YAG laser capsulotomy or laser suture lysis (Rs. 2,000 to Rs. 5,000).",
-            "Pars plana vitrectomy (PPV): Rs. 50,000 to Rs. 1,50,000 per eye — for retinal detachment repair, Rs. 60,000 to Rs. 1,20,000; for macular hole surgery, Rs. 70,000 to Rs. 1,20,000; for epiretinal membrane peeling, Rs. 60,000 to Rs. 1,00,000; for vitreous hemorrhage (diabetic or non-diabetic), Rs. 50,000 to Rs. 1,00,000; and for endophthalmitis (intraocular infection), Rs. 60,000 to Rs. 1,30,000.",
-            "Scleral buckling: Rs. 40,000 to Rs. 80,000 — an alternative to vitrectomy for selected retinal detachments, especially in young phakic patients.",
-            "Pneumatic retinopexy: Rs. 20,000 to Rs. 35,000 — for small, superior retinal detachments."
-          ]},
-          { "type": "paragraphs", "items": [
-            "These are indicative ranges — the exact cost depends on case complexity, whether silicone oil is used (adds cost but provides long-term tamponade, requiring a second surgery for oil removal), the surgical facility, and whether the case is primary or a reoperation (reoperations are technically more difficult). Dr. Dibya Prabha provides a detailed estimate after your initial evaluation at Neurovision Clinic."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Retina procedures span a wide cost range from office-based treatments to complex inpatient surgery."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Intravitreal injections (anti-VEGF): Rs. 8,000 to Rs. 25,000 per injection depending on the drug — bevacizumab (Avastin, off-label, Rs. 3,000 to Rs. 5,000 per dose compounded), ranibizumab (Accentrix/Lucentis biosimilar, Rs. 15,000 to Rs. 25,000), and aflibercept (Eylea, Rs. 25,000 to Rs. 40,000). These are recurring treatments — wet AMD and diabetic macular edema patients typically need injections every 4 to 12 weeks initially. Dexamethasone intravitreal implant (Ozurdex) costs Rs. 35,000 to Rs. 50,000 per implant and lasts 3 to 6 months.",
+              "Retinal laser procedures: Focal/grid laser for diabetic macular edema (Rs. 3,000 to Rs. 6,000 per session), pan-retinal photocoagulation for proliferative diabetic retinopathy (Rs. 5,000 to Rs. 10,000 per session, typically requiring 2 to 4 sessions), barrier laser for retinal tears (Rs. 3,000 to Rs. 6,000 — this is the in-office treatment that prevents retinal detachment), and YAG laser capsulotomy or laser suture lysis (Rs. 2,000 to Rs. 5,000).",
+              "Pars plana vitrectomy (PPV): Rs. 50,000 to Rs. 1,50,000 per eye — for retinal detachment repair, Rs. 60,000 to Rs. 1,20,000; for macular hole surgery, Rs. 70,000 to Rs. 1,20,000; for epiretinal membrane peeling, Rs. 60,000 to Rs. 1,00,000; for vitreous hemorrhage (diabetic or non-diabetic), Rs. 50,000 to Rs. 1,00,000; and for endophthalmitis (intraocular infection), Rs. 60,000 to Rs. 1,30,000.",
+              "Scleral buckling: Rs. 40,000 to Rs. 80,000 — an alternative to vitrectomy for selected retinal detachments, especially in young phakic patients.",
+              "Pneumatic retinopexy: Rs. 20,000 to Rs. 35,000 — for small, superior retinal detachments."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "These are indicative ranges — the exact cost depends on case complexity, whether silicone oil is used (adds cost but provides long-term tamponade, requiring a second surgery for oil removal), the surgical facility, and whether the case is primary or a reoperation (reoperations are technically more difficult). Dr. Dibya Prabha provides a detailed estimate after your initial evaluation at Neurovision Clinic."
+            ]
+          }
         ],
         "icon": "Eye"
       },
       {
         "heading": "What Is Included in Retina Surgery Costs",
         "content": [
-          { "type": "paragraphs", "items": [
-            "A retina surgery package typically includes:"
-          ]},
-          { "type": "bullets", "items": [
-            "Preoperative evaluation and diagnostics: visual acuity, slit lamp examination, intraocular pressure measurement, dilated indirect ophthalmoscopy with scleral depression, OCT (macular and optic nerve), and OCT angiography or fluorescein angiography when indicated.",
-            "The surgical procedure: surgeon's fee, anesthetist's fee, operating theatre charges, vitrectomy machine and consumables, intraocular gases (SF6, C3F8) or silicone oil (1,000 or 5,000 centistokes), endolaser, and endoillumination.",
-            "The surgical facility fee: operating theatre, recovery room, nursing care, and sterilization.",
-            "Postoperative medications: antibiotic, steroid, cycloplegic, and intraocular pressure-lowering drops as needed.",
-            "Postoperative follow-up visits with OCT imaging for the first 3 to 6 months."
-          ]},
-          { "type": "paragraphs", "items": [
-            "For complex cases, the package may also include intraoperative OCT guidance, wide-angle viewing systems, perfluorocarbon liquid (heavy liquid for flattening the retina intraoperatively), and retinal tamponade agents.",
-            "What may not be included: preoperative medical clearance (ECG, blood work, physician evaluation for patients with diabetes, hypertension, or cardiac disease requiring clearance); inpatient stay if the patient is admitted for more than a day-case stay; and the cost of a second surgery for silicone oil removal (typically required 3 to 6 months after the primary surgery)."
-          ]},
-          { "type": "highlight", "text": "At Neurovision Clinic, Dr. Dibya Prabha discusses the complete treatment plan and cost estimate transparently before surgery — including the likely need for reoperation if silicone oil is used. No surprises." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "A retina surgery package typically includes:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Preoperative evaluation and diagnostics: visual acuity, slit lamp examination, intraocular pressure measurement, dilated indirect ophthalmoscopy with scleral depression, OCT (macular and optic nerve), and OCT angiography or fluorescein angiography when indicated.",
+              "The surgical procedure: surgeon's fee, anesthetist's fee, operating theatre charges, vitrectomy machine and consumables, intraocular gases (SF6, C3F8) or silicone oil (1,000 or 5,000 centistokes), endolaser, and endoillumination.",
+              "The surgical facility fee: operating theatre, recovery room, nursing care, and sterilization.",
+              "Postoperative medications: antibiotic, steroid, cycloplegic, and intraocular pressure-lowering drops as needed.",
+              "Postoperative follow-up visits with OCT imaging for the first 3 to 6 months."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "For complex cases, the package may also include intraoperative OCT guidance, wide-angle viewing systems, perfluorocarbon liquid (heavy liquid for flattening the retina intraoperatively), and retinal tamponade agents.",
+              "What may not be included: preoperative medical clearance (ECG, blood work, physician evaluation for patients with diabetes, hypertension, or cardiac disease requiring clearance); inpatient stay if the patient is admitted for more than a day-case stay; and the cost of a second surgery for silicone oil removal (typically required 3 to 6 months after the primary surgery)."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "At Neurovision Clinic, Dr. Dibya Prabha discusses the complete treatment plan and cost estimate transparently before surgery — including the likely need for reoperation if silicone oil is used. No surprises."
+          }
         ],
         "icon": "ClipboardList"
       },
       {
         "heading": "Insurance Coverage for Retina Surgery",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Retina surgery is medically necessary and is covered by health insurance — but with important distinctions."
-          ]},
-          { "type": "bullets", "items": [
-            "Standard health insurance policies cover vitrectomy, retinal detachment repair, and other medically necessary retina surgeries when the procedure is medically indicated (not elective), performed at an empanelled hospital or surgical center, and pre-authorization is obtained before surgery.",
-            "Coverage limits: Most policies have a per-surgery or per-hospitalization limit. Retina surgery typically falls under the inpatient hospitalization benefit (even if a day-care procedure), and the room rent capping (typically 1 to 2 percent of sum insured) applies to the overall hospitalization.",
-            "Day-care procedures: Many retina surgeries, including vitrectomy for selected cases, are classified as day-care (admitted and discharged within 24 hours) and are covered by modern policies that include day-care treatment.",
-            "Intravitreal injections are a grey area — some insurers classify them as outpatient procedures (not covered under standard hospitalization policies), while others cover them if they require admission (even briefly). Check your policy's specific stance.",
-            "Premium IOLs used during combined phaco-vitrectomy (cataract surgery combined with vitrectomy) are typically not covered beyond the base monofocal IOL cost.",
-            "CGHS, ECHS, and Ayushman Bharat have defined package rates for retina surgery at empanelled facilities."
-          ]},
-          { "type": "highlight", "text": "At Neurovision Clinic, our front desk assists patients with insurance pre-authorization and documentation — we understand that a retinal detachment is stressful enough without fighting with insurance paperwork." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Retina surgery is medically necessary and is covered by health insurance — but with important distinctions."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Standard health insurance policies cover vitrectomy, retinal detachment repair, and other medically necessary retina surgeries when the procedure is medically indicated (not elective), performed at an empanelled hospital or surgical center, and pre-authorization is obtained before surgery.",
+              "Coverage limits: Most policies have a per-surgery or per-hospitalization limit. Retina surgery typically falls under the inpatient hospitalization benefit (even if a day-care procedure), and the room rent capping (typically 1 to 2 percent of sum insured) applies to the overall hospitalization.",
+              "Day-care procedures: Many retina surgeries, including vitrectomy for selected cases, are classified as day-care (admitted and discharged within 24 hours) and are covered by modern policies that include day-care treatment.",
+              "Intravitreal injections are a grey area — some insurers classify them as outpatient procedures (not covered under standard hospitalization policies), while others cover them if they require admission (even briefly). Check your policy's specific stance.",
+              "Premium IOLs used during combined phaco-vitrectomy (cataract surgery combined with vitrectomy) are typically not covered beyond the base monofocal IOL cost.",
+              "CGHS, ECHS, and Ayushman Bharat have defined package rates for retina surgery at empanelled facilities."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "At Neurovision Clinic, our front desk assists patients with insurance pre-authorization and documentation — we understand that a retinal detachment is stressful enough without fighting with insurance paperwork."
+          }
         ],
         "icon": "Shield"
       },
       {
         "heading": "Retina Care at Neurovision Clinic: Cost-Effective, Expert Care Without Travel",
         "content": [
-          { "type": "paragraphs", "items": [
-            "The most significant cost advantage Neurovision Clinic offers for retina care is geographic. Before Dr. Dibya Prabha established her practice in Ranchi with retina fellowship training from LVP Eye Institute Hyderabad, patients from Ranchi and surrounding Jharkhand requiring advanced retina care had to travel to Delhi, Mumbai, Hyderabad, or Kolkata."
-          ]},
-          { "type": "paragraphs", "items": [
-            "The true cost of retina care includes not just the surgical fee but: travel costs (round-trip transportation for the patient and at least one attendant), accommodation costs in a metro city, lost wages for the patient and attendant (typically 1 to 2 weeks minimum), the cost and stress of navigating an unfamiliar city and healthcare system, and the cost of follow-up visits — retina surgery requires multiple postoperative visits, and each trip to a metro city multiplies the financial and logistical burden."
-          ]},
-          { "type": "highlight", "title": "Critical Point", "text": "Retina emergencies — retinal detachment, acute vitreous hemorrhage, endophthalmitis — cannot wait. A 48-hour delay for travel logistics can be the difference between macular-on (good prognosis) and macular-off (guarded prognosis) retinal detachment repair. Having a retina specialist available for same-day evaluation and treatment in Ranchi eliminates these hidden costs entirely." },
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha provides comprehensive medical retina care including OCT, OCTA, fluorescein angiography, and laser; in-office procedures — intravitreal injections under strict aseptic protocol, barrier laser for retinal tears (same-day treatment prevents retinal detachment), and pan-retinal photocoagulation for diabetic retinopathy; coordination of vitrectomy surgery at partner surgical centers; and integrated neuro-ophthalmology care with Dr. Yuvraj Lahre for patients whose retinal condition has a neurological component."
-          ]},
-          { "type": "highlight", "text": "The value proposition is clear: fellowship-trained retina expertise, advanced diagnostics, and timely surgical care — in Ranchi, without the hidden costs of medical travel." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "The most significant cost advantage Neurovision Clinic offers for retina care is geographic. Before Dr. Dibya Prabha established her practice in Ranchi with retina fellowship training from LVP Eye Institute Hyderabad, patients from Ranchi and surrounding Jharkhand requiring advanced retina care had to travel to Delhi, Mumbai, Hyderabad, or Kolkata."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "The true cost of retina care includes not just the surgical fee but: travel costs (round-trip transportation for the patient and at least one attendant), accommodation costs in a metro city, lost wages for the patient and attendant (typically 1 to 2 weeks minimum), the cost and stress of navigating an unfamiliar city and healthcare system, and the cost of follow-up visits — retina surgery requires multiple postoperative visits, and each trip to a metro city multiplies the financial and logistical burden."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Critical Point",
+            "text": "Retina emergencies — retinal detachment, acute vitreous hemorrhage, endophthalmitis — cannot wait. A 48-hour delay for travel logistics can be the difference between macular-on (good prognosis) and macular-off (guarded prognosis) retinal detachment repair. Having a retina specialist available for same-day evaluation and treatment in Ranchi eliminates these hidden costs entirely."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha provides comprehensive medical retina care including OCT, OCTA, fluorescein angiography, and laser; in-office procedures — intravitreal injections under strict aseptic protocol, barrier laser for retinal tears (same-day treatment prevents retinal detachment), and pan-retinal photocoagulation for diabetic retinopathy; coordination of vitrectomy surgery at partner surgical centers; and integrated neuro-ophthalmology care with Dr. Yuvraj Lahre for patients whose retinal condition has a neurological component."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "The value proposition is clear: fellowship-trained retina expertise, advanced diagnostics, and timely surgical care — in Ranchi, without the hidden costs of medical travel."
+          }
         ],
         "icon": "Stethoscope"
       }
@@ -438,7 +605,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Your retina is irreplaceable — and when it is threatened by detachment, hemorrhage, or sight-stealing macular disease, you need a retina specialist you can trust, close to home. For expert retina evaluation, transparent cost estimates, and coordinated surgical care from Dr. Dibya Prabha — MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad — book an appointment at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. Advanced retina care in Ranchi — because your vision cannot wait for you to travel to a metro city."
+    "callToAction": "Your retina is irreplaceable — and when it is threatened by detachment, hemorrhage, or sight-stealing macular disease, you need a retina specialist you can trust, close to home."
   },
   {
     "slug": "glaucoma-treatment-cost-ranchi",
@@ -467,89 +634,144 @@
       {
         "heading": "The Lifetime Cost of Glaucoma Care: Why Early Treatment Saves Money",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Glaucoma is fundamentally different from cataract — it is a chronic, progressive optic neuropathy requiring lifelong treatment and monitoring. There is no cure, only control."
-          ]},
-          { "type": "highlight", "title": "Key Fact", "text": "The cost of preventing glaucoma blindness (medications and monitoring) is a fraction of the cost of living with glaucoma blindness (loss of income, dependence on caregivers, need for low-vision aids, and reduced quality of life)." },
-          { "type": "bullets", "items": [
-            "Early-stage glaucoma is managed with inexpensive eye drops — a patient diagnosed and treated early may spend Rs. 300 to Rs. 1,000 per month on medications for decades, maintaining functional vision throughout.",
-            "Advanced glaucoma at diagnosis often requires expensive surgery (trabeculectomy or drainage implant costing Rs. 30,000 to Rs. 60,000), multiple medications even after surgery, and has already caused irreversible vision loss that cannot be restored at any price.",
-            "The cost of glaucoma screening — intraocular pressure measurement and optic nerve examination during a routine comprehensive eye examination (Rs. 500 to Rs. 1,000) — is trivial compared to the economic and human cost of undetected glaucoma."
-          ]},
-          { "type": "paragraphs", "items": [
-            "The global data is stark: approximately 50 percent of people with glaucoma in developed countries and over 90 percent in developing countries do not know they have it. In India, glaucoma is the third leading cause of blindness, affecting an estimated 12 million people, with the vast majority undiagnosed.",
-            "The most cost-effective public health intervention for glaucoma is opportunistic screening — checking IOP and the optic nerve in every adult over 40 who visits an eye doctor for any reason. At Neurovision Clinic, Dr. Dibya Prabha incorporates glaucoma screening into every comprehensive eye examination, and if glaucoma is diagnosed, provides a clear treatment plan with transparent costs for each step."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Glaucoma is fundamentally different from cataract — it is a chronic, progressive optic neuropathy requiring lifelong treatment and monitoring. There is no cure, only control."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Key Fact",
+            "text": "The cost of preventing glaucoma blindness (medications and monitoring) is a fraction of the cost of living with glaucoma blindness (loss of income, dependence on caregivers, need for low-vision aids, and reduced quality of life)."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Early-stage glaucoma is managed with inexpensive eye drops — a patient diagnosed and treated early may spend Rs. 300 to Rs. 1,000 per month on medications for decades, maintaining functional vision throughout.",
+              "Advanced glaucoma at diagnosis often requires expensive surgery (trabeculectomy or drainage implant costing Rs. 30,000 to Rs. 60,000), multiple medications even after surgery, and has already caused irreversible vision loss that cannot be restored at any price.",
+              "The cost of glaucoma screening — intraocular pressure measurement and optic nerve examination during a routine comprehensive eye examination (Rs. 500 to Rs. 1,000) — is trivial compared to the economic and human cost of undetected glaucoma."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "The global data is stark: approximately 50 percent of people with glaucoma in developed countries and over 90 percent in developing countries do not know they have it. In India, glaucoma is the third leading cause of blindness, affecting an estimated 12 million people, with the vast majority undiagnosed.",
+              "The most cost-effective public health intervention for glaucoma is opportunistic screening — checking IOP and the optic nerve in every adult over 40 who visits an eye doctor for any reason. At Neurovision Clinic, Dr. Dibya Prabha incorporates glaucoma screening into every comprehensive eye examination, and if glaucoma is diagnosed, provides a clear treatment plan with transparent costs for each step."
+            ]
+          }
         ],
         "icon": "IndianRupee"
       },
       {
         "heading": "Cost of Glaucoma Medications (Eye Drops)",
         "content": [
-          { "type": "paragraphs", "items": [
-            "For most glaucoma patients, the first line of treatment is intraocular pressure (IOP)-lowering eye drops — and for many, this is all the treatment they need to control the disease for years or decades."
-          ]},
-          { "type": "bullets", "items": [
-            "Prostaglandin analogs (latanoprost, travoprost, bimatoprost, tafluprost): The most effective and commonly prescribed first-line medications. They reduce IOP by 25 to 35 percent and are dosed once daily. Branded versions cost Rs. 400 to Rs. 800 per bottle per month; generic latanoprost costs Rs. 150 to Rs. 300 per bottle.",
-            "Beta-blockers (timolol 0.5%): Reduce aqueous humor production. Inexpensive (Rs. 50 to Rs. 150 per bottle), dosed twice daily, but have systemic side effects — contraindicated in asthma, COPD, heart block, and bradycardia.",
-            "Alpha-2 agonists (brimonidine): Cost Rs. 250 to Rs. 500 per bottle. Effective but have a higher allergy rate (follicular conjunctivitis in 10 to 15 percent of long-term users).",
-            "Carbonic anhydrase inhibitors (dorzolamide, brinzolamide): Topical forms cost Rs. 300 to Rs. 600 per bottle. Oral acetazolamide (Diamox) costs Rs. 30 to Rs. 60 per tablet but has significant systemic side effects and is used for short-term IOP spikes, not long-term management.",
-            "Fixed-combination drops (latanoprost-timolol, brimonidine-timolol, dorzolamide-timolol, brinzolamide-brimonidine): Cost Rs. 400 to Rs. 900 per bottle. They improve adherence (one bottle instead of two) but cost more than generic individual components."
-          ]},
-          { "type": "highlight", "title": "Cost-Saving Tip", "text": "Generic medications are equally effective and far less expensive. Dr. Dibya Prabha prescribes generics when available unless there is a specific medical reason for a branded formulation. And the most expensive glaucoma medication is the one the patient does not take — non-adherence is the leading cause of glaucoma progression despite treatment. At Neurovision Clinic, we emphasize the critical importance of daily drop instillation and provide practical strategies for remembering doses." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "For most glaucoma patients, the first line of treatment is intraocular pressure (IOP)-lowering eye drops — and for many, this is all the treatment they need to control the disease for years or decades."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Prostaglandin analogs (latanoprost, travoprost, bimatoprost, tafluprost): The most effective and commonly prescribed first-line medications. They reduce IOP by 25 to 35 percent and are dosed once daily. Branded versions cost Rs. 400 to Rs. 800 per bottle per month; generic latanoprost costs Rs. 150 to Rs. 300 per bottle.",
+              "Beta-blockers (timolol 0.5%): Reduce aqueous humor production. Inexpensive (Rs. 50 to Rs. 150 per bottle), dosed twice daily, but have systemic side effects — contraindicated in asthma, COPD, heart block, and bradycardia.",
+              "Alpha-2 agonists (brimonidine): Cost Rs. 250 to Rs. 500 per bottle. Effective but have a higher allergy rate (follicular conjunctivitis in 10 to 15 percent of long-term users).",
+              "Carbonic anhydrase inhibitors (dorzolamide, brinzolamide): Topical forms cost Rs. 300 to Rs. 600 per bottle. Oral acetazolamide (Diamox) costs Rs. 30 to Rs. 60 per tablet but has significant systemic side effects and is used for short-term IOP spikes, not long-term management.",
+              "Fixed-combination drops (latanoprost-timolol, brimonidine-timolol, dorzolamide-timolol, brinzolamide-brimonidine): Cost Rs. 400 to Rs. 900 per bottle. They improve adherence (one bottle instead of two) but cost more than generic individual components."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Cost-Saving Tip",
+            "text": "Generic medications are equally effective and far less expensive. Dr. Dibya Prabha prescribes generics when available unless there is a specific medical reason for a branded formulation. And the most expensive glaucoma medication is the one the patient does not take — non-adherence is the leading cause of glaucoma progression despite treatment. At Neurovision Clinic, we emphasize the critical importance of daily drop instillation and provide practical strategies for remembering doses."
+          }
         ],
         "icon": "Pill"
       },
       {
         "heading": "Cost of Glaucoma Laser Procedures",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Laser treatment is often more cost-effective than escalating medical therapy when eye drops are not adequately controlling IOP or when adherence is an issue."
-          ]},
-          { "type": "bullets", "items": [
-            "Selective Laser Trabeculoplasty (SLT): Rs. 8,000 to Rs. 15,000 per eye at Neurovision Clinic, Ranchi. Uses a frequency-doubled Nd:YAG laser to target the pigmented trabecular meshwork cells, improving aqueous outflow. It is repeatable (unlike its predecessor, argon laser trabeculoplasty), can reduce or eliminate the need for medications for 1 to 5 years, and is increasingly used as a first-line treatment option even before medications. Covered by most health insurance policies.",
-            "Laser Peripheral Iridotomy (LPI): Rs. 5,000 to Rs. 10,000 per eye. Creates a small opening in the peripheral iris to relieve pupillary block in angle-closure glaucoma — it is the definitive prophylactic treatment for primary angle-closure suspects and the emergency treatment for acute angle-closure glaucoma. Quick (a few minutes), performed in the office, and prevents a lifetime of angle-closure attacks. Covered by insurance when medically indicated.",
-            "Cyclophotocoagulation (diode laser CPC or micropulse CPC): Rs. 10,000 to Rs. 20,000 per eye. Targets the ciliary body to reduce aqueous production. Typically reserved for refractory glaucoma where medications and other surgeries have failed, or for eyes with poor visual potential where pain relief is the primary goal."
-          ]},
-          { "type": "highlight", "title": "Cost-Effectiveness", "text": "For many patients, a one-time SLT (Rs. 8,000 to Rs. 15,000) eliminates the need for 2 to 3 medications that would cost Rs. 500 to Rs. 1,500 per month — paying for itself within 6 to 18 months. Dr. Dibya Prabha discusses the cost-effectiveness of laser vs. medical therapy during your glaucoma evaluation at Neurovision Clinic." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Laser treatment is often more cost-effective than escalating medical therapy when eye drops are not adequately controlling IOP or when adherence is an issue."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Selective Laser Trabeculoplasty (SLT): Rs. 8,000 to Rs. 15,000 per eye at Neurovision Clinic, Ranchi. Uses a frequency-doubled Nd:YAG laser to target the pigmented trabecular meshwork cells, improving aqueous outflow. It is repeatable (unlike its predecessor, argon laser trabeculoplasty), can reduce or eliminate the need for medications for 1 to 5 years, and is increasingly used as a first-line treatment option even before medications. Covered by most health insurance policies.",
+              "Laser Peripheral Iridotomy (LPI): Rs. 5,000 to Rs. 10,000 per eye. Creates a small opening in the peripheral iris to relieve pupillary block in angle-closure glaucoma — it is the definitive prophylactic treatment for primary angle-closure suspects and the emergency treatment for acute angle-closure glaucoma. Quick (a few minutes), performed in the office, and prevents a lifetime of angle-closure attacks. Covered by insurance when medically indicated.",
+              "Cyclophotocoagulation (diode laser CPC or micropulse CPC): Rs. 10,000 to Rs. 20,000 per eye. Targets the ciliary body to reduce aqueous production. Typically reserved for refractory glaucoma where medications and other surgeries have failed, or for eyes with poor visual potential where pain relief is the primary goal."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Cost-Effectiveness",
+            "text": "For many patients, a one-time SLT (Rs. 8,000 to Rs. 15,000) eliminates the need for 2 to 3 medications that would cost Rs. 500 to Rs. 1,500 per month — paying for itself within 6 to 18 months. Dr. Dibya Prabha discusses the cost-effectiveness of laser vs. medical therapy during your glaucoma evaluation at Neurovision Clinic."
+          }
         ],
         "icon": "Zap"
       },
       {
         "heading": "Cost of Glaucoma Surgery (Trabeculectomy, Drainage Implants, MIGS)",
         "content": [
-          { "type": "paragraphs", "items": [
-            "When medications and laser cannot adequately control IOP, or when glaucoma is advanced at diagnosis and requires aggressive IOP reduction from the start, surgery is indicated."
-          ]},
-          { "type": "bullets", "items": [
-            "Trabeculectomy: Rs. 25,000 to Rs. 50,000 per eye at partner surgical centers in Ranchi. The gold standard glaucoma surgery for over 50 years. A partial-thickness scleral flap is created, and aqueous humor drains from the anterior chamber to a subconjunctival reservoir (bleb), bypassing the dysfunctional trabecular meshwork. Can reduce IOP to the low teens — sufficient to halt progression in most patients. Antimetabolites (mitomycin-C or 5-fluorouracil) are used intraoperatively to reduce scarring and improve long-term success.",
-            "Glaucoma drainage implants (Ahmed valve, Baerveldt, Aurolab aqueous drainage implant — AADI): Rs. 30,000 to Rs. 60,000 per eye. A silicone tube is inserted into the anterior chamber, and aqueous drains to a plate sutured to the sclera in the equatorial region. Preferred for eyes with a high risk of trabeculectomy failure — neovascular glaucoma, uveitic glaucoma, eyes with previous failed trabeculectomy, and eyes with significant conjunctival scarring. The AADI, an Indian-manufactured non-valved implant developed by Aravind Eye Hospital, costs a fraction of imported implants and has comparable efficacy.",
-            "Minimally invasive glaucoma surgeries (MIGS): Rs. 35,000 to Rs. 80,000 per eye. Newer, less invasive procedures (trabecular micro-bypass stents, GATT, Kahook Dual Blade goniotomy, OMNI surgical system) with faster recovery and better safety profiles than trabeculectomy, but they achieve more modest IOP reduction and are best suited for mild-to-moderate glaucoma. Typically combined with cataract surgery."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha at Neurovision Clinic evaluates the type and severity of your glaucoma, your IOP target, previous treatments, and overall ocular health to recommend the appropriate surgical option, and coordinates surgery at partner surgical centers with experienced glaucoma surgeons when surgical intervention is needed."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "When medications and laser cannot adequately control IOP, or when glaucoma is advanced at diagnosis and requires aggressive IOP reduction from the start, surgery is indicated."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Trabeculectomy: Rs. 25,000 to Rs. 50,000 per eye at partner surgical centers in Ranchi. The gold standard glaucoma surgery for over 50 years. A partial-thickness scleral flap is created, and aqueous humor drains from the anterior chamber to a subconjunctival reservoir (bleb), bypassing the dysfunctional trabecular meshwork. Can reduce IOP to the low teens — sufficient to halt progression in most patients. Antimetabolites (mitomycin-C or 5-fluorouracil) are used intraoperatively to reduce scarring and improve long-term success.",
+              "Glaucoma drainage implants (Ahmed valve, Baerveldt, Aurolab aqueous drainage implant — AADI): Rs. 30,000 to Rs. 60,000 per eye. A silicone tube is inserted into the anterior chamber, and aqueous drains to a plate sutured to the sclera in the equatorial region. Preferred for eyes with a high risk of trabeculectomy failure — neovascular glaucoma, uveitic glaucoma, eyes with previous failed trabeculectomy, and eyes with significant conjunctival scarring. The AADI, an Indian-manufactured non-valved implant developed by Aravind Eye Hospital, costs a fraction of imported implants and has comparable efficacy.",
+              "Minimally invasive glaucoma surgeries (MIGS): Rs. 35,000 to Rs. 80,000 per eye. Newer, less invasive procedures (trabecular micro-bypass stents, GATT, Kahook Dual Blade goniotomy, OMNI surgical system) with faster recovery and better safety profiles than trabeculectomy, but they achieve more modest IOP reduction and are best suited for mild-to-moderate glaucoma. Typically combined with cataract surgery."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha at Neurovision Clinic evaluates the type and severity of your glaucoma, your IOP target, previous treatments, and overall ocular health to recommend the appropriate surgical option, and coordinates surgery at partner surgical centers with experienced glaucoma surgeons when surgical intervention is needed."
+            ]
+          }
         ],
         "icon": "Activity"
       },
       {
         "heading": "Insurance, Ayushman Bharat, and Financial Planning for Glaucoma",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Glaucoma treatment — both medical and surgical — is covered by health insurance because it is a medically necessary, sight-preserving treatment, not cosmetic or elective."
-          ]},
-          { "type": "bullets", "items": [
-            "Medications: Glaucoma eye drops are typically not covered under standard hospitalization policies (they fall under OPD expenses). However, some premium policies with OPD coverage or employer health benefits may cover chronic medications. This is a significant gap because glaucoma medications are a lifelong recurring cost.",
-            "Laser procedures (SLT, LPI): Covered as day-care procedures under modern health insurance policies and by CGHS and ECHS.",
-            "Trabeculectomy and glaucoma drainage implant surgery: Covered under inpatient hospitalization benefits — pre-authorization is required.",
-            "Ayushman Bharat (PM-JAY): Covers glaucoma surgery including trabeculectomy at empanelled hospitals for eligible beneficiaries.",
-            "Jharkhand State Illness Assistance Scheme: Provides additional coverage for state residents.",
-            "CGHS and ECHS: Cover the full spectrum of glaucoma care for central government employees, pensioners, and ex-servicemen respectively."
-          ]},
-          { "type": "paragraphs", "items": [
-            "For patients paying out of pocket, Neurovision Clinic helps you plan: Dr. Dibya Prabha prioritizes generics over branded medications whenever equivalent, reducing monthly medication costs by 50 to 70 percent; laser (SLT) is presented as a cost-effective alternative to long-term polypharmacy when appropriate; and surgery is timed based on clinical need, not financial convenience — but we help patients understand the costs upfront and connect them with financial assistance programs when eligible."
-          ]},
-          { "type": "highlight", "title": "Important", "text": "Do not skip medications or follow-up visits to save money. The cost of treating advanced glaucoma blindness — in financial, functional, and human terms — is orders of magnitude greater than the cost of preventing it. At Neurovision Clinic, we believe glaucoma care should be lifelong, consistent, and affordable — and we work with each patient to make that a reality." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Glaucoma treatment — both medical and surgical — is covered by health insurance because it is a medically necessary, sight-preserving treatment, not cosmetic or elective."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Medications: Glaucoma eye drops are typically not covered under standard hospitalization policies (they fall under OPD expenses). However, some premium policies with OPD coverage or employer health benefits may cover chronic medications. This is a significant gap because glaucoma medications are a lifelong recurring cost.",
+              "Laser procedures (SLT, LPI): Covered as day-care procedures under modern health insurance policies and by CGHS and ECHS.",
+              "Trabeculectomy and glaucoma drainage implant surgery: Covered under inpatient hospitalization benefits — pre-authorization is required.",
+              "Ayushman Bharat (PM-JAY): Covers glaucoma surgery including trabeculectomy at empanelled hospitals for eligible beneficiaries.",
+              "Jharkhand State Illness Assistance Scheme: Provides additional coverage for state residents.",
+              "CGHS and ECHS: Cover the full spectrum of glaucoma care for central government employees, pensioners, and ex-servicemen respectively."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "For patients paying out of pocket, Neurovision Clinic helps you plan: Dr. Dibya Prabha prioritizes generics over branded medications whenever equivalent, reducing monthly medication costs by 50 to 70 percent; laser (SLT) is presented as a cost-effective alternative to long-term polypharmacy when appropriate; and surgery is timed based on clinical need, not financial convenience — but we help patients understand the costs upfront and connect them with financial assistance programs when eligible."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Important",
+            "text": "Do not skip medications or follow-up visits to save money. The cost of treating advanced glaucoma blindness — in financial, functional, and human terms — is orders of magnitude greater than the cost of preventing it. At Neurovision Clinic, we believe glaucoma care should be lifelong, consistent, and affordable — and we work with each patient to make that a reality."
+          }
         ],
         "icon": "Shield"
       }
@@ -583,7 +805,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Glaucoma is the silent thief of sight — but it does not have to steal yours. For comprehensive glaucoma screening, personalized treatment planning with transparent costs, and expert ongoing care from Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad, book an appointment at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. The cost of knowing is nothing compared to the cost of not knowing."
+    "callToAction": "Glaucoma is the silent thief of sight — but it does not have to steal yours."
   },
   {
     "slug": "eye-checkup-cost-ranchi",
@@ -612,93 +834,153 @@
       {
         "heading": "Why an Eye Checkup Is Worth More Than It Costs",
         "content": [
-          { "type": "paragraphs", "items": [
-            "A comprehensive eye examination is arguably the most cost-effective screening test in medicine. In 30 to 45 minutes, it provides a non-invasive, direct view of blood vessels and neural tissue — something no other routine examination offers."
-          ]},
-          { "type": "paragraphs", "items": [
-            "The conditions it can detect go far beyond refractive error: cataracts, glaucoma, macular degeneration, and diabetic retinopathy — all asymptomatic in their earliest, most treatable stages; hypertension (arteriolar narrowing, AV nicking, flame hemorrhages, cotton-wool spots); diabetes mellitus (the characteristic dot-blot hemorrhages and microaneurysms of diabetic retinopathy — often the first objective sign of diabetes in undiagnosed patients); elevated intracranial pressure (papilledema — bilateral optic disc swelling that can signal a brain tumor or idiopathic intracranial hypertension); autoimmune diseases (uveitis, scleritis, episcleritis, retinal vasculitis); elevated cholesterol (corneal arcus in younger patients, Hollenhorst plaques); and certain cancers (choroidal metastasis from breast, lung, or leukemia; and retinoblastoma in children)."
-          ]},
-          { "type": "highlight", "title": "The Economics", "text": "The cost of a comprehensive eye examination at Neurovision Clinic, Ranchi — approximately Rs. 500 to Rs. 1,500 depending on the type of examination — is a fraction of the cost of treating advanced, undetected eye disease. A glaucoma diagnosis made early (eye drops, Rs. 150 to Rs. 800 per month) vs. a glaucoma diagnosis made after significant vision loss (multiple medications, laser, trabeculectomy surgery costing Rs. 25,000 to Rs. 50,000, and irreversible vision loss). A retinal tear detected on dilated examination and treated with in-office laser (Rs. 3,000 to Rs. 6,000) vs. a retinal detachment requiring vitrectomy (Rs. 60,000 to Rs. 1,20,000)." },
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha's approach to every eye examination at Neurovision Clinic reflects this philosophy: the examination is thorough because the eye reveals far more than just the eye."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "A comprehensive eye examination is arguably the most cost-effective screening test in medicine. In 30 to 45 minutes, it provides a non-invasive, direct view of blood vessels and neural tissue — something no other routine examination offers."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "The conditions it can detect go far beyond refractive error: cataracts, glaucoma, macular degeneration, and diabetic retinopathy — all asymptomatic in their earliest, most treatable stages; hypertension (arteriolar narrowing, AV nicking, flame hemorrhages, cotton-wool spots); diabetes mellitus (the characteristic dot-blot hemorrhages and microaneurysms of diabetic retinopathy — often the first objective sign of diabetes in undiagnosed patients); elevated intracranial pressure (papilledema — bilateral optic disc swelling that can signal a brain tumor or idiopathic intracranial hypertension); autoimmune diseases (uveitis, scleritis, episcleritis, retinal vasculitis); elevated cholesterol (corneal arcus in younger patients, Hollenhorst plaques); and certain cancers (choroidal metastasis from breast, lung, or leukemia; and retinoblastoma in children)."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "The Economics",
+            "text": "The cost of a comprehensive eye examination at Neurovision Clinic, Ranchi — approximately Rs. 500 to Rs. 1,500 depending on the type of examination — is a fraction of the cost of treating advanced, undetected eye disease. A glaucoma diagnosis made early (eye drops, Rs. 150 to Rs. 800 per month) vs. a glaucoma diagnosis made after significant vision loss (multiple medications, laser, trabeculectomy surgery costing Rs. 25,000 to Rs. 50,000, and irreversible vision loss). A retinal tear detected on dilated examination and treated with in-office laser (Rs. 3,000 to Rs. 6,000) vs. a retinal detachment requiring vitrectomy (Rs. 60,000 to Rs. 1,20,000)."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha's approach to every eye examination at Neurovision Clinic reflects this philosophy: the examination is thorough because the eye reveals far more than just the eye."
+            ]
+          }
         ],
         "icon": "IndianRupee"
       },
       {
         "heading": "Types of Eye Checkups and Their Costs at Neurovision Clinic",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Different clinical needs call for different levels of examination. Here are the types available at Neurovision Clinic:"
-          ]},
-          { "type": "bullets", "items": [
-            "Routine comprehensive eye examination for adults (Rs. 500 to Rs. 800): Includes visual acuity testing with current glasses and pinhole, refraction (automated and subjective — determining your exact glasses prescription), slit lamp examination of the anterior segment (eyelids, conjunctiva, cornea, anterior chamber, iris, and lens), intraocular pressure measurement (Goldmann applanation tonometry — the gold standard for glaucoma screening), and dilated fundus examination with a 78D or 90D lens (direct view of the macula, optic nerve, and retinal vasculature). This is the core examination every adult should have every 1 to 2 years.",
-            "Comprehensive retina evaluation (Rs. 1,000 to Rs. 1,500): Includes everything in the routine examination plus dilated indirect ophthalmoscopy with scleral depression — the gold standard for examining the peripheral retina where retinal tears and detachments begin (essential for patients with flashes, floaters, high myopia, or a family history of retinal detachment); optical coherence tomography (OCT) of the macula; and OCT angiography (OCTA) or fundus photography when indicated.",
-            "Diabetic eye examination (Rs. 800 to Rs. 1,200): Includes dilated fundus examination (diabetic retinopathy can involve the peripheral retina, which is not adequately visualized without dilation), OCT of the macula to screen for diabetic macular edema (the most common cause of vision loss in diabetic retinopathy), and IOP measurement (diabetes increases the risk of glaucoma).",
-            "Glaucoma evaluation (Rs. 800 to Rs. 1,200): Includes Goldmann applanation tonometry, gonioscopy (direct visualization of the drainage angle), pachymetry (central corneal thickness — thinner corneas underestimate IOP and are an independent risk factor for glaucoma), dilated optic nerve head evaluation, and OCT of the retinal nerve fiber layer and ganglion cell complex (the most sensitive early detector of glaucomatous damage, often abnormal before visual field defects appear).",
-            "Pediatric eye examination (Rs. 500 to Rs. 800): Includes age-appropriate visual acuity testing, cycloplegic refraction (eye drops to paralyze accommodation and get the true refractive error — essential in children because their strong accommodative drive can mask significant hyperopia), cover test for strabismus, and dilated fundus examination.",
-            "Full eye checkup with advanced diagnostics (Rs. 1,500 to Rs. 2,500): Combines the routine examination with OCT macula and optic nerve, fundus photography, and corneal topography when indicated — a comprehensive baseline documented with imaging for future comparison."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha recommends the appropriate level of evaluation based on your age, symptoms, risk factors, and medical history — not the most expensive option — and explains exactly what each test adds and why it is indicated."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Different clinical needs call for different levels of examination. Here are the types available at Neurovision Clinic:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Routine comprehensive eye examination for adults (Rs. 500 to Rs. 800): Includes visual acuity testing with current glasses and pinhole, refraction (automated and subjective — determining your exact glasses prescription), slit lamp examination of the anterior segment (eyelids, conjunctiva, cornea, anterior chamber, iris, and lens), intraocular pressure measurement (Goldmann applanation tonometry — the gold standard for glaucoma screening), and dilated fundus examination with a 78D or 90D lens (direct view of the macula, optic nerve, and retinal vasculature). This is the core examination every adult should have every 1 to 2 years.",
+              "Comprehensive retina evaluation (Rs. 1,000 to Rs. 1,500): Includes everything in the routine examination plus dilated indirect ophthalmoscopy with scleral depression — the gold standard for examining the peripheral retina where retinal tears and detachments begin (essential for patients with flashes, floaters, high myopia, or a family history of retinal detachment); optical coherence tomography (OCT) of the macula; and OCT angiography (OCTA) or fundus photography when indicated.",
+              "Diabetic eye examination (Rs. 800 to Rs. 1,200): Includes dilated fundus examination (diabetic retinopathy can involve the peripheral retina, which is not adequately visualized without dilation), OCT of the macula to screen for diabetic macular edema (the most common cause of vision loss in diabetic retinopathy), and IOP measurement (diabetes increases the risk of glaucoma).",
+              "Glaucoma evaluation (Rs. 800 to Rs. 1,200): Includes Goldmann applanation tonometry, gonioscopy (direct visualization of the drainage angle), pachymetry (central corneal thickness — thinner corneas underestimate IOP and are an independent risk factor for glaucoma), dilated optic nerve head evaluation, and OCT of the retinal nerve fiber layer and ganglion cell complex (the most sensitive early detector of glaucomatous damage, often abnormal before visual field defects appear).",
+              "Pediatric eye examination (Rs. 500 to Rs. 800): Includes age-appropriate visual acuity testing, cycloplegic refraction (eye drops to paralyze accommodation and get the true refractive error — essential in children because their strong accommodative drive can mask significant hyperopia), cover test for strabismus, and dilated fundus examination.",
+              "Full eye checkup with advanced diagnostics (Rs. 1,500 to Rs. 2,500): Combines the routine examination with OCT macula and optic nerve, fundus photography, and corneal topography when indicated — a comprehensive baseline documented with imaging for future comparison."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha recommends the appropriate level of evaluation based on your age, symptoms, risk factors, and medical history — not the most expensive option — and explains exactly what each test adds and why it is indicated."
+            ]
+          }
         ],
         "icon": "Search"
       },
       {
         "heading": "What Is Not Included in a Routine Eye Checkup",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Understanding what is and is not included in a basic eye examination helps you budget and ensures you are not surprised by additional costs. A routine eye examination does not typically include:"
-          ]},
-          { "type": "bullets", "items": [
-            "Optical coherence tomography (OCT) — this is an advanced imaging test, not a routine part of every examination. It is indicated for specific clinical reasons (suspected macular disease, glaucoma evaluation, diabetic retinopathy screening) or as a baseline for patients over 50 or with risk factors.",
-            "Corneal topography — indicated for LASIK evaluation, keratoconus screening, and complex contact lens fitting, not routine examination.",
-            "Visual field testing (perimetry) — indicated for glaucoma diagnosis and monitoring, neuro-ophthalmic conditions, and unexplained vision loss, not routine screening unless specific risk factors are present.",
-            "Gonioscopy — indicated when glaucoma is suspected or in patients with high hyperopia or a family history of angle-closure, not in every examination.",
-            "Pachymetry — indicated for glaucoma evaluation and LASIK screening."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Routine examinations also do not include the cost of glasses or contact lenses prescribed, or treatment of any eye conditions diagnosed — those are billed separately."
-          ]},
-          { "type": "highlight", "text": "At Neurovision Clinic, Dr. Dibya Prabha explains what is included in your examination, what additional tests are recommended and why, and the cost of each before proceeding. You are always in control of what tests are performed." }
+          {
+            "type": "paragraphs",
+            "items": [
+              "Understanding what is and is not included in a basic eye examination helps you budget and ensures you are not surprised by additional costs. A routine eye examination does not typically include:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Optical coherence tomography (OCT) — this is an advanced imaging test, not a routine part of every examination. It is indicated for specific clinical reasons (suspected macular disease, glaucoma evaluation, diabetic retinopathy screening) or as a baseline for patients over 50 or with risk factors.",
+              "Corneal topography — indicated for LASIK evaluation, keratoconus screening, and complex contact lens fitting, not routine examination.",
+              "Visual field testing (perimetry) — indicated for glaucoma diagnosis and monitoring, neuro-ophthalmic conditions, and unexplained vision loss, not routine screening unless specific risk factors are present.",
+              "Gonioscopy — indicated when glaucoma is suspected or in patients with high hyperopia or a family history of angle-closure, not in every examination.",
+              "Pachymetry — indicated for glaucoma evaluation and LASIK screening."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Routine examinations also do not include the cost of glasses or contact lenses prescribed, or treatment of any eye conditions diagnosed — those are billed separately."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "At Neurovision Clinic, Dr. Dibya Prabha explains what is included in your examination, what additional tests are recommended and why, and the cost of each before proceeding. You are always in control of what tests are performed."
+          }
         ],
         "icon": "ClipboardList"
       },
       {
         "heading": "Eye Checkups for Special Populations: Children, Diabetics, and Seniors",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Different populations need different types and frequencies of eye examinations, and the costs reflect the specific tests required."
-          ]},
-          { "type": "paragraphs", "items": [
-            "Children: Pediatric eye examinations are critically important because the visual system develops rapidly in the first 7 to 8 years of life. Undetected refractive error, strabismus, or amblyopia can cause permanent vision impairment that cannot be corrected later. The recommended schedule: first comprehensive eye exam between 6 and 12 months, at age 3, before starting school (age 5 to 6), and every 1 to 2 years thereafter. A child's eye examination (Rs. 500 to Rs. 800) includes cycloplegic refraction — essential because children accommodate strongly, and without cycloplegia, significant hyperopia (farsightedness) can be missed and anisometropia (difference in refractive error between the two eyes, a common cause of amblyopia) underdiagnosed."
-          ]},
-          { "type": "highlight", "title": "Diabetic Patients", "text": "Every diabetic patient needs a comprehensive dilated eye examination annually — no exceptions. Type 1 diabetics should start screening 5 years after diagnosis. Type 2 diabetics should start screening at the time of diagnosis (because the disease may have been present for years before diagnosis). Pregnant diabetics need an examination in the first trimester and at every trimester thereafter (pregnancy can accelerate diabetic retinopathy). The diabetic eye examination (Rs. 800 to Rs. 1,200) includes dilated fundus examination and OCT of the macula. This is the standard of care, and skipping it is dangerous." },
-          { "type": "paragraphs", "items": [
-            "Seniors (age 65 and above): Annual comprehensive eye examinations are recommended because the incidence of cataract, glaucoma, macular degeneration, and other age-related eye diseases increases significantly. The examination should include IOP measurement, dilated fundus examination, and OCT of the macula and optic nerve when indicated. The cost of a senior eye examination at Neurovision Clinic (Rs. 800 to Rs. 1,500) is a small price for preserving independence — vision loss is one of the strongest predictors of falls, loss of driving ability, depression, and loss of independence in the elderly. Dr. Dibya Prabha provides compassionate, thorough eye care for patients of all ages at Neurovision Clinic, Ranchi."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Different populations need different types and frequencies of eye examinations, and the costs reflect the specific tests required."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Children: Pediatric eye examinations are critically important because the visual system develops rapidly in the first 7 to 8 years of life. Undetected refractive error, strabismus, or amblyopia can cause permanent vision impairment that cannot be corrected later. The recommended schedule: first comprehensive eye exam between 6 and 12 months, at age 3, before starting school (age 5 to 6), and every 1 to 2 years thereafter. A child's eye examination (Rs. 500 to Rs. 800) includes cycloplegic refraction — essential because children accommodate strongly, and without cycloplegia, significant hyperopia (farsightedness) can be missed and anisometropia (difference in refractive error between the two eyes, a common cause of amblyopia) underdiagnosed."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Diabetic Patients",
+            "text": "Every diabetic patient needs a comprehensive dilated eye examination annually — no exceptions. Type 1 diabetics should start screening 5 years after diagnosis. Type 2 diabetics should start screening at the time of diagnosis (because the disease may have been present for years before diagnosis). Pregnant diabetics need an examination in the first trimester and at every trimester thereafter (pregnancy can accelerate diabetic retinopathy). The diabetic eye examination (Rs. 800 to Rs. 1,200) includes dilated fundus examination and OCT of the macula. This is the standard of care, and skipping it is dangerous."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Seniors (age 65 and above): Annual comprehensive eye examinations are recommended because the incidence of cataract, glaucoma, macular degeneration, and other age-related eye diseases increases significantly. The examination should include IOP measurement, dilated fundus examination, and OCT of the macula and optic nerve when indicated. The cost of a senior eye examination at Neurovision Clinic (Rs. 800 to Rs. 1,500) is a small price for preserving independence — vision loss is one of the strongest predictors of falls, loss of driving ability, depression, and loss of independence in the elderly. Dr. Dibya Prabha provides compassionate, thorough eye care for patients of all ages at Neurovision Clinic, Ranchi."
+            ]
+          }
         ],
         "icon": "Users"
       },
       {
         "heading": "Insurance, Reimbursement, and Why Regular Checkups Save Money",
         "content": [
-          { "type": "paragraphs", "items": [
-            "Routine eye examinations are generally classified as outpatient (OPD) expenses and are not covered under standard hospitalization health insurance policies. However, there are several routes to coverage:"
-          ]},
-          { "type": "bullets", "items": [
-            "Premium health insurance policies that include OPD coverage may reimburse eye examination costs up to specified annual limits.",
-            "Employer-provided health benefits or flexible benefit plans often include annual health checkups that cover eye examinations.",
-            "CGHS and ECHS cover comprehensive eye examinations including refraction for central government employees, pensioners, and ex-servicemen at empanelled facilities.",
-            "Annual preventive health checkup packages offered by many insurers cover basic eye screening as part of a broader health checkup.",
-            "Medical reimbursement claims from employers may cover eye examinations.",
-            "For diabetic patients, the dilated eye examination may be covered by insurance when coded as part of diabetes complication screening rather than a routine refractive examination — check with your insurer."
-          ]},
-          { "type": "highlight", "title": "The Economic Case", "text": "Even when paying out of pocket, the economic case for regular eye examinations is overwhelming. The cost of a routine eye examination (Rs. 500 to Rs. 800) every 1 to 2 years totals Rs. 5,000 to Rs. 16,000 over 20 years. The cost of treating undetected glaucoma that has progressed to moderate or advanced stage: Rs. 20,000 to Rs. 50,000 for trabeculectomy plus lifelong medications (Rs. 150 to Rs. 1,500 per month indefinitely) plus irreversible vision loss. The cost of treating a retinal detachment that could have been prevented with a barrier laser for a tear detected on routine examination: Rs. 60,000 to Rs. 1,20,000 for vitrectomy vs. Rs. 3,000 to Rs. 6,000 for the laser — a 10- to 20-fold difference." },
-          { "type": "paragraphs", "items": [
-            "Regular eye checkups are not an expense; they are one of the highest-return investments you can make in your health. At Neurovision Clinic, Dr. Dibya Prabha provides transparent, affordable pricing for all types of eye examinations — and the most important examination is the one you actually get."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Routine eye examinations are generally classified as outpatient (OPD) expenses and are not covered under standard hospitalization health insurance policies. However, there are several routes to coverage:"
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Premium health insurance policies that include OPD coverage may reimburse eye examination costs up to specified annual limits.",
+              "Employer-provided health benefits or flexible benefit plans often include annual health checkups that cover eye examinations.",
+              "CGHS and ECHS cover comprehensive eye examinations including refraction for central government employees, pensioners, and ex-servicemen at empanelled facilities.",
+              "Annual preventive health checkup packages offered by many insurers cover basic eye screening as part of a broader health checkup.",
+              "Medical reimbursement claims from employers may cover eye examinations.",
+              "For diabetic patients, the dilated eye examination may be covered by insurance when coded as part of diabetes complication screening rather than a routine refractive examination — check with your insurer."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "The Economic Case",
+            "text": "Even when paying out of pocket, the economic case for regular eye examinations is overwhelming. The cost of a routine eye examination (Rs. 500 to Rs. 800) every 1 to 2 years totals Rs. 5,000 to Rs. 16,000 over 20 years. The cost of treating undetected glaucoma that has progressed to moderate or advanced stage: Rs. 20,000 to Rs. 50,000 for trabeculectomy plus lifelong medications (Rs. 150 to Rs. 1,500 per month indefinitely) plus irreversible vision loss. The cost of treating a retinal detachment that could have been prevented with a barrier laser for a tear detected on routine examination: Rs. 60,000 to Rs. 1,20,000 for vitrectomy vs. Rs. 3,000 to Rs. 6,000 for the laser — a 10- to 20-fold difference."
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Regular eye checkups are not an expense; they are one of the highest-return investments you can make in your health. At Neurovision Clinic, Dr. Dibya Prabha provides transparent, affordable pricing for all types of eye examinations — and the most important examination is the one you actually get."
+            ]
+          }
         ],
         "icon": "Shield"
       }
@@ -732,6 +1014,6 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Your eyes reveal far more than just your vision — they are windows to your overall health. For a comprehensive, compassionate eye examination with transparent pricing, performed by Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad, book an appointment at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. The most important eye examination is the one you actually schedule — make it today."
+    "callToAction": "Your eyes reveal far more than just your vision — they are windows to your overall health."
   }
 ]

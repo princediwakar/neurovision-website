@@ -226,7 +226,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Your eyes are irreplaceable — and the warning signs of serious eye problems are often subtle. If you have noticed any change in your vision, eye discomfort, or simply have not had a comprehensive eye examination in over two years, book an appointment with Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217, Monday through Saturday, 9:00 AM to 8:00 PM. Early detection saves sight."
+    "callToAction": "Your eyes are irreplaceable — and the warning signs of serious eye problems are often subtle."
   },
   {
     "slug": "types-of-eye-conditions",
@@ -442,7 +442,7 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Knowledge is the first step to protecting your vision. If you are concerned about any eye symptoms or have a family history of eye disease, schedule a comprehensive evaluation with Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. Expert care for your eyes, close to home."
+    "callToAction": "Knowledge is the first step to protecting your vision."
   },
   {
     "slug": "when-to-see-a-retina-specialist",
@@ -665,6 +665,6 @@
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
-    "callToAction": "Your retina is irreplaceable, and expert care can preserve the vision you value. If you have retinal symptoms, diabetic retinopathy, macular degeneration, or any condition affecting the back of your eye, consult Dr. Dibya Prabha, MS Ophthalmology RIMS, FICO, Retina Fellow LVP Eye Institute Hyderabad, at Neurovision Clinic, Ranchi. Call +91 99557 07207 or visit us at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. We are open Monday through Saturday, 9:00 AM to 8:00 PM. Advanced retina care, close to home."
+    "callToAction": "Your retina is irreplaceable, and expert care can preserve the vision you value."
   }
 ]
