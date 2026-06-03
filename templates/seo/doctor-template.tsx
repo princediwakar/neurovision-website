@@ -2,6 +2,7 @@ import { DoctorSeoPage } from "@/lib/seo-pages/types";
 import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
+import FaqSection from "@/components/seo/faq-section";
 import { Icons } from "@/components/shared/icons";
 
 function getEducationIcon(degree: string) {
@@ -105,6 +106,8 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
       </section>
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
+
+      <FaqSection faqs={page.faqs} />
     </main>
   );
 }

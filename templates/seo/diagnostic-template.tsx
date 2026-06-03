@@ -4,6 +4,7 @@ import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ProcedureSteps from "@/components/seo/procedure-steps";
+import FaqSection from "@/components/seo/faq-section";
 
 export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeoPage; lang: string }) {
   const t = useTranslations("templates.diagnostic");
@@ -74,6 +75,8 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
           </div>
         </section>
       )}
+
+      <FaqSection faqs={page.faqs} />
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
     </main>

@@ -2,6 +2,7 @@ import { LocationSeoPage } from "@/lib/seo-pages/types";
 import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
+import FaqSection from "@/components/seo/faq-section";
 
 export default function LocationTemplate({ page, lang }: { page: LocationSeoPage; lang: string }) {
   const t = useTranslations("templates.location");
@@ -84,6 +85,8 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
       </section>
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
+
+      <FaqSection faqs={page.faqs} />
     </main>
   );
 }

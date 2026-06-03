@@ -2,6 +2,7 @@ import { InfoSeoPage } from "@/lib/seo-pages/types";
 import { DOCTORS } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
+import FaqSection from "@/components/seo/faq-section";
 import { Icons } from "@/components/shared/icons";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -60,6 +61,8 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
       </section>
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
+
+      <FaqSection faqs={page.faqs} />
     </main>
   );
 }

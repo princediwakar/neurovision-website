@@ -6,6 +6,7 @@ import RelatedPages from "@/components/seo/related-pages";
 import DoctorHighlightCard from "@/components/seo/doctor-highlight-card";
 import ConditionCard from "@/components/seo/condition-card";
 import ServiceCard from "@/components/seo/service-card";
+import FaqSection from "@/components/seo/faq-section";
 
 export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeoPage; lang: string }) {
   const t = useTranslations("templates.specialist");
@@ -62,6 +63,8 @@ export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeo
       </section>
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
+
+      <FaqSection faqs={page.faqs} />
     </main>
   );
 }

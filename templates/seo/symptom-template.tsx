@@ -3,6 +3,7 @@ import { DOCTORS } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import WarningSigns from "@/components/seo/warning-signs";
+import FaqSection from "@/components/seo/faq-section";
 
 export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; lang: string }) {
   const t = useTranslations("templates.symptom");
@@ -54,6 +55,8 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
           </div>
         </div>
       </section>
+
+      <FaqSection faqs={page.faqs} />
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
     </main>

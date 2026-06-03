@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ConditionCard from "@/components/seo/condition-card";
 import WarningSigns from "@/components/seo/warning-signs";
+import FaqSection from "@/components/seo/faq-section";
 
 export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPage; lang: string }) {
   const t = useTranslations("templates.condition");
@@ -76,6 +77,8 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
       </section>
 
       <WarningSigns items={page.whenToSeeDoctor} title={t("whenToSeeDoctor")} />
+
+      <FaqSection faqs={page.faqs} />
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
     </main>
