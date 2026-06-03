@@ -55,7 +55,7 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
           </nav>
         )}
         {page.sections.map((section, i) => (
-          <section key={i} id={`section-${i}`} className={i % 2 === 0 ? "scroll-mt-20" : "bg-muted -mx-4 px-4 py-8 rounded-lg scroll-mt-20"}>
+          <section key={i} id={`section-${i}`} className={i % 2 === 0 ? "scroll-mt-20" : "bg-muted -mx-4 px-6 sm:px-8 py-10 rounded-lg scroll-mt-20"}>
             <h2 className="text-2xl font-bold mb-4 flex items-center gap-3">
               {section.icon && iconMap[section.icon] && (() => { const Icon = iconMap[section.icon]; return <Icon className="size-6 text-primary" />; })()}
               {section.heading}
