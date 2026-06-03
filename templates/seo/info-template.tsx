@@ -40,8 +40,22 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
       </section>
 
       <div className="max-w-4xl mx-auto px-4 py-10 space-y-10">
+        {page.sections.length >= 4 && (
+          <nav aria-label={lang === "hi" ? "इस पेज पर" : "On this page"} className="bg-muted/50 border border-border rounded-lg p-5">
+            <p className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">
+              {lang === "hi" ? "इस पेज पर" : "On this page"}
+            </p>
+            <ol className="space-y-1.5 list-decimal list-inside">
+              {page.sections.map((section, i) => (
+                <li key={i}>
+                  <a href={`#section-${i}`} className="text-sm text-primary hover:underline">{section.heading}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
         {page.sections.map((section, i) => (
-          <section key={i} className={i % 2 === 0 ? "" : "bg-muted -mx-4 px-4 py-8 rounded-lg"}>
+          <section key={i} id={`section-${i}`} className={i % 2 === 0 ? "scroll-mt-20" : "bg-muted -mx-4 px-4 py-8 rounded-lg scroll-mt-20"}>
             <h2 className="text-2xl font-bold mb-4 flex items-center gap-3">
               {section.icon && iconMap[section.icon] && (() => { const Icon = iconMap[section.icon]; return <Icon className="size-6 text-primary" />; })()}
               {section.heading}

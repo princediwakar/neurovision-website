@@ -120,7 +120,9 @@ export interface LocationSeoPage extends SeoPageBase {
 export type InfoContentBlock =
   | { type: "paragraphs"; items: string[] }
   | { type: "bullets"; items: string[] }
-  | { type: "highlight"; title?: string; text: string };
+  | { type: "highlight"; title?: string; text: string }
+  | { type: "cards"; items: { icon?: string; title: string; description: string }[] }
+  | { type: "steps"; items: { title: string; description: string }[] };
 
 export interface InfoSeoPage extends SeoPageBase {
   category: "info";

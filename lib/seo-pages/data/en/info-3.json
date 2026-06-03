@@ -203,14 +203,38 @@
             ]
           },
           {
-            "type": "bullets",
+            "type": "cards",
             "items": [
-              "B — Balance: Sudden loss of balance or coordination, difficulty walking, dizziness, or a sense of the room spinning.",
-              "E — Eyesight: Sudden vision changes including blurred vision, double vision, or loss of vision in one or both eyes, which may result from involvement of the occipital lobe, brainstem, or optic pathways.",
-              "F — Face: Ask the person to smile and observe whether one side of the face droops or feels numb; facial asymmetry is a hallmark of stroke affecting the motor cortex or facial nerve pathways.",
-              "A — Arm: Ask the person to raise both arms and check whether one arm drifts downward or cannot be raised at all, indicating unilateral motor weakness.",
-              "S — Speech: Ask the person to repeat a simple sentence and listen for slurred speech, inability to find words, or incomprehensible speech, reflecting involvement of language centers in the dominant hemisphere.",
-              "T — Time: If any of these signs are present, even if they resolve quickly, call emergency services immediately; note the time when symptoms first appeared because it determines eligibility for time-sensitive treatments."
+              {
+                "title": "B — Balance",
+                "description": "Sudden loss of balance or coordination, difficulty walking, dizziness, or a sense of the room spinning.",
+                "icon": "Activity"
+              },
+              {
+                "title": "E — Eyesight",
+                "description": "Sudden vision changes including blurred vision, double vision, or loss of vision in one or both eyes, which may result from involvement of the occipital lobe, brainstem, or optic pathways.",
+                "icon": "Eye"
+              },
+              {
+                "title": "F — Face",
+                "description": "Ask the person to smile and observe whether one side of the face droops or feels numb; facial asymmetry is a hallmark of stroke affecting the motor cortex or facial nerve pathways.",
+                "icon": "Target"
+              },
+              {
+                "title": "A — Arm",
+                "description": "Ask the person to raise both arms and check whether one arm drifts downward or cannot be raised at all, indicating unilateral motor weakness.",
+                "icon": "Activity"
+              },
+              {
+                "title": "S — Speech",
+                "description": "Ask the person to repeat a simple sentence and listen for slurred speech, inability to find words, or incomprehensible speech, reflecting involvement of language centers in the dominant hemisphere.",
+                "icon": "Zap"
+              },
+              {
+                "title": "T — Time",
+                "description": "If any of these signs are present, even if they resolve quickly, call emergency services immediately; note the time when symptoms first appeared because it determines eligibility for time-sensitive treatments.",
+                "icon": "Clock"
+              }
             ]
           },
           {
@@ -281,14 +305,32 @@
             ]
           },
           {
-            "type": "bullets",
+            "type": "steps",
             "items": [
-              "Note the exact time when symptoms began or when the person was last seen normal — this is critical information the emergency team will need.",
-              "Lay the person flat with the head and shoulders slightly elevated on a pillow if possible. If unconscious, place them in the recovery position on their side to maintain an open airway and allow secretions to drain.",
-              "Do not give the person anything to eat or drink, as stroke can impair swallowing and increase the risk of aspiration.",
-              "Do not administer aspirin or any other medication unless specifically instructed by emergency medical personnel — if the stroke is hemorrhagic rather than ischemic, aspirin can worsen bleeding.",
-              "Loosen any tight clothing around the neck and chest to facilitate breathing.",
-              "Stay calm, speak reassuringly, and provide comfort while continuously monitoring consciousness and breathing. If the person stops breathing and you are trained in CPR, begin chest compressions."
+              {
+                "title": "Note the exact time",
+                "description": "Record when symptoms began or when the person was last seen normal — this is critical information the emergency team will need."
+              },
+              {
+                "title": "Position the person safely",
+                "description": "Lay the person flat with the head and shoulders slightly elevated on a pillow if possible. If unconscious, place them in the recovery position on their side to maintain an open airway and allow secretions to drain."
+              },
+              {
+                "title": "Do not give food or drink",
+                "description": "Do not give the person anything to eat or drink, as stroke can impair swallowing and increase the risk of aspiration."
+              },
+              {
+                "title": "Do not administer medication",
+                "description": "Do not administer aspirin or any other medication unless specifically instructed by emergency medical personnel — if the stroke is hemorrhagic rather than ischemic, aspirin can worsen bleeding."
+              },
+              {
+                "title": "Loosen tight clothing",
+                "description": "Loosen any tight clothing around the neck and chest to facilitate breathing."
+              },
+              {
+                "title": "Stay calm and monitor",
+                "description": "Speak reassuringly and provide comfort while continuously monitoring consciousness and breathing. If the person stops breathing and you are trained in CPR, begin chest compressions."
+              }
             ]
           },
           {
