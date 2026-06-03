@@ -5,7 +5,9 @@ import { Icons } from "@/components/shared/icons";
 import CTA from "@/components/sections/cta";
 
 export const metadata: Metadata = {
-  title: "Neurology Department - Neurovision Clinic",
+  title: {
+    absolute: "Neurology Department - Neurovision Clinic",
+  },
   description: "Explore our advanced neurology services at Neurovision Clinic, offering expert care for brain, spine, and nerve conditions in Ranchi, Jharkhand.",
 };
 

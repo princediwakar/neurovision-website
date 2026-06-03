@@ -5,7 +5,9 @@ import { Icons } from "@/components/shared/icons";
 import CTA from "@/components/sections/cta";
 
 export const metadata: Metadata = {
-  title: "Ophthalmology Depatment - Neurovision Clinic",
+  title: {
+    absolute: "Ophthalmology Department - Neurovision Clinic",
+  },
   description: "Explore our advanced ophthalmology services at Neurovision Clinic, offering expert care for eye conditions in Ranchi, Jharkhand.",
 };
 

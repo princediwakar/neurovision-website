@@ -167,7 +167,9 @@ export function generateJsonLd(page: SeoPage): object[] {
 // Generate Next.js Metadata from a page
 export function generateMetadata(page: SeoPage): Metadata {
   return {
-    title: page.metaTitle,
+    title: {
+      absolute: page.metaTitle,
+    },
     description: page.metaDescription,
     keywords: page.keywords,
     alternates: {

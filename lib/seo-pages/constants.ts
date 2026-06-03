@@ -1,8 +1,8 @@
 export const CLINIC = {
   name: "Neurovision Clinic",
   alternateName: "Neurovision Hospital",
-  url: "https://neurovisionhospital.com",
-  logo: "https://neurovisionhospital.com/logo.svg",
+  url: "https://www.neurovisionhospital.com",
+  logo: "https://www.neurovisionhospital.com/logo.svg",
   email: "hello@neurovisionhospital.com",
   phone: "+91 99557 07207",
   phoneDisplay: "+91 99557 07207",

@@ -1,7 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service - Neurovision Clinic",
+  title: {
+    absolute: "Terms of Service - Neurovision Clinic",
+  },
   description: "Learn the rules and guidelines for using Neurovision Clinic's services.",
 };
 

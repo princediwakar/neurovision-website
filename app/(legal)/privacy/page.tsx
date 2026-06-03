@@ -1,7 +1,9 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy - Neurovision Clinic",
+  title: {
+    absolute: "Privacy Policy - Neurovision Clinic",
+  },
   description: "Learn how Neurovision Clinic collects, uses, and protects your data.",
 };
 
