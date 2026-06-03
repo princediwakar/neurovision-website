@@ -18,30 +18,28 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
     {
       title: "Our Specialists",
       items: [
-        { title: "Neurologist in Ranchi", href: "/neurologist-in-ranchi" },
-        { title: "Best Neurologist", href: "/best-neurologist-in-ranchi" },
-        { title: "Brain Doctor", href: "/brain-doctor-in-ranchi" },
+        { title: "Neurologist", href: "/neurologist-in-ranchi" },
         { title: "Ophthalmologist", href: "/ophthalmologist-in-ranchi" },
-        { title: "Eye Doctor in Ranchi", href: "/eye-doctor-in-ranchi" },
+        { title: "Eye Specialist", href: "/eye-doctor-in-ranchi" },
         { title: "Retina Specialist", href: "/retina-specialist-in-ranchi" },
       ],
     },
     {
       title: "Neuro Conditions",
       items: [
-        { title: "Migraine Treatment", href: "/migraine-treatment-in-ranchi" },
-        { title: "Epilepsy Treatment", href: "/epilepsy-treatment-in-ranchi" },
-        { title: "Stroke Rehabilitation", href: "/stroke-rehabilitation-in-ranchi" },
-        { title: "Spine Treatment", href: "/spine-treatment-in-ranchi" },
+        { title: "Migraine", href: "/migraine-treatment-in-ranchi" },
+        { title: "Epilepsy", href: "/epilepsy-treatment-in-ranchi" },
+        { title: "Stroke", href: "/stroke-rehabilitation-in-ranchi" },
+        { title: "Spine & Back Pain", href: "/spine-treatment-in-ranchi" },
         { title: "Parkinson's Disease", href: "/parkinsons-disease-treatment-in-ranchi" },
-        { title: "Neuropathy Treatment", href: "/neuropathy-treatment-in-ranchi" },
+        { title: "Neuropathy", href: "/neuropathy-treatment-in-ranchi" },
       ],
     },
     {
       title: "Eye Conditions",
       items: [
-        { title: "Cataract Surgery", href: "/cataract-surgery-in-ranchi" },
-        { title: "Glaucoma Treatment", href: "/glaucoma-treatment-in-ranchi" },
+        { title: "Cataract", href: "/cataract-surgery-in-ranchi" },
+        { title: "Glaucoma", href: "/glaucoma-treatment-in-ranchi" },
         { title: "Diabetic Retinopathy", href: "/diabetic-retinopathy-treatment-in-ranchi" },
         { title: "Retinal Detachment", href: "/retinal-detachment-surgery-in-ranchi" },
         { title: "Macular Degeneration", href: "/macular-degeneration-treatment-in-ranchi" },
@@ -107,14 +105,7 @@ export default function SiteFooter({ className }: React.HTMLAttributes<HTMLEleme
               +91 99557 07207
             </a>
           </div>
-          <div className="mt-2 flex items-center gap-2">
-            <a
-              href="mailto:hello@neurovisionhospital.com"
-              className="text-sm text-muted-foreground hover:text-primary transition-colors"
-            >
-              hello@neurovisionhospital.com
-            </a>
-          </div>
+
         </div>
       </div>
 
