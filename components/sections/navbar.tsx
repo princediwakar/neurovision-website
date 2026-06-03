@@ -9,6 +9,8 @@ import { Icons } from "../shared/icons";
 import Image from "next/image";
 import LanguageSwitcher from "../shared/language-switcher";
 
+type NavKey = "doctors" | "neurology" | "ophthalmology" | "videos";
+
 export const Navbar = ({
   lang,
   enHref,
@@ -30,12 +32,7 @@ export const Navbar = ({
     return pathname === href;
   };
 
-  const navLinks = [
-    { href: "/doctors", icon: null },
-    { href: "/neurology", icon: null },
-    { href: "/ophthalmology", icon: null },
-    { href: "/videos", icon: null },
-  ];
+  const navLinks: NavKey[] = ["doctors", "neurology", "ophthalmology", "videos"];
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-lg">
@@ -66,15 +63,14 @@ export const Navbar = ({
           {isOpen && (
             <div className="fixed inset-0 h-screen w-screen bg-secondary backdrop-blur-lg lg:hidden z-10">
               <div className="flex flex-col items-center justify-center h-full space-y-6">
-                {navLinks.map(({ href, icon: Icon }) => (
+                {navLinks.map((href) => (
                   <Link
                     key={href}
-                    href={`${prefix}${href}`}
-                    className={`flex items-center gap-2 text-xl font-medium hover:text-primary transition-colors ${isActive(href) ? "text-primary" : ""}`}
+                    href={`${prefix}/${href}`}
+                    className={`text-xl font-medium hover:text-primary transition-colors ${isActive(`/${href}`) ? "text-primary" : ""}`}
                     onClick={() => setIsOpen(false)}
                   >
-                    {Icon && <Icon className="h-4 w-4" />}
-                    {t(href.slice(1) as "neurology" | "ophthalmology" | "doctors" | "videos")}
+                    {t(href)}
                   </Link>
                 ))}
 
@@ -94,14 +90,13 @@ export const Navbar = ({
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-6">
             <nav className="flex items-center gap-8" role="navigation" aria-label="Main navigation">
-              {navLinks.map(({ href, icon: Icon }) => (
+              {navLinks.map((href) => (
                 <Link
                   key={href}
-                  href={`${prefix}${href}`}
-                  className={`flex items-center gap-1 text-sm font-medium hover:text-primary transition-colors ${isActive(href) ? "text-primary" : ""}`}
+                  href={`${prefix}/${href}`}
+                  className={`text-sm font-medium hover:text-primary transition-colors ${isActive(`/${href}`) ? "text-primary" : ""}`}
                 >
-                  {Icon && <Icon className="h-4 w-4" />}
-                  {t(href.slice(1) as "neurology" | "ophthalmology" | "doctors" | "videos")}
+                  {t(href)}
                 </Link>
               ))}
             </nav>
