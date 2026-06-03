@@ -1,4 +1,3 @@
-import data from "./conditions-3.json";
 import type { ConditionSeoPage } from "../types";
-
-export const conditionPages3: ConditionSeoPage[] = data as ConditionSeoPage[];
+const data = require("./conditions-3.json") as ConditionSeoPage[];
+export const conditionPages3 = data;

@@ -1,4 +1,3 @@
-import data from "./info-1.json";
 import type { InfoSeoPage } from "../types";
-
-export const infoPages1: InfoSeoPage[] = data as InfoSeoPage[];
+const data = require("./info-1.json") as InfoSeoPage[];
+export const infoPages1 = data;

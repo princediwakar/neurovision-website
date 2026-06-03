@@ -1,4 +1,3 @@
-import data from "./locations-districts.json";
 import type { LocationSeoPage } from "../types";
-
-export const locationPages: LocationSeoPage[] = data as LocationSeoPage[];
+const data = require("./locations-districts.json") as LocationSeoPage[];
+export const locationPages = data;

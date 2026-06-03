@@ -1,4 +1,3 @@
-import data from "./symptoms-2.json";
 import type { SymptomSeoPage } from "../types";
-
-export const symptomPages2: SymptomSeoPage[] = data as SymptomSeoPage[];
+const data = require("./symptoms-2.json") as SymptomSeoPage[];
+export const symptomPages2 = data;
