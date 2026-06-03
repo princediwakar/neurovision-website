@@ -4,6 +4,11 @@ import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { PageHeader } from "@/components/shared/page-header";
 import { Icons } from "@/components/shared/icons";
 import CTA from "@/components/sections/cta";
+import ConditionCard from "@/components/seo/condition-card";
+import { getPlainText } from "@/components/seo/section-content";
+import { getPagesByCategory, getSeoPage, resolveSlug } from "@/lib/seo-pages/registry";
+import { CLINIC } from "@/lib/seo-pages/constants";
+import type { ConditionSeoPage, DiagnosticSeoPage, DoctorSeoPage, SpecialistSeoPage, SymptomSeoPage } from "@/lib/seo-pages/types";
 
 interface PageProps {
   params: Promise<{ lang: string }>;
@@ -21,10 +26,115 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 type Service = { name: string; details: string; benefits: string[] };
 type Department = { title: string; description: string; services: Service[] };
 
+const OPHTHALMOLOGY_SERVICE_SLUGS: string[][] = [
+  [
+    "diabetic-retinopathy-treatment-in-ranchi",
+    "retinal-laser-treatment-in-ranchi",
+    "vitrectomy-in-ranchi",
+    "cataract-surgery-in-ranchi",
+    "fundus-photography-in-ranchi",
+    "oct-scan-in-ranchi",
+    "octa-scan-in-ranchi",
+    "retinal-detachment-surgery-in-ranchi",
+    "endophthalmitis-treatment-in-ranchi",
+    "macular-hole-surgery-in-ranchi",
+    "armd-treatment-in-ranchi",
+    "ocular-oncology-in-ranchi",
+  ],
+  [
+    "oct-scan-in-ranchi",
+    "visual-field-testing-in-ranchi",
+  ],
+];
+
+const FEATURED_OPHTHALMOLOGY_SLUGS = [
+  "dr-dibya-prabha-ophthalmologist-ranchi",
+  "best-ophthalmologist-in-ranchi",
+  "retina-specialist-in-ranchi",
+];
+
+function getDepartmentJsonLd() {
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "@id": `${CLINIC.url}/ophthalmology#clinic`,
+      name: `${CLINIC.name} - Ophthalmology Department`,
+      url: `${CLINIC.url}/ophthalmology`,
+      telephone: CLINIC.phone,
+      email: CLINIC.email,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: CLINIC.address.street,
+        addressLocality: CLINIC.address.city,
+        addressRegion: CLINIC.address.state,
+        postalCode: CLINIC.address.postalCode,
+        addressCountry: CLINIC.address.country,
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: CLINIC.geo.latitude,
+        longitude: CLINIC.geo.longitude,
+      },
+      openingHours: CLINIC.hours.full,
+      medicalSpecialty: "Ophthalmology",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: CLINIC.url },
+        { "@type": "ListItem", position: 2, name: "Ophthalmology", item: `${CLINIC.url}/ophthalmology` },
+      ],
+    },
+  ];
+}
+
 export default async function OphthalmologyPage({ params }: PageProps) {
   const { lang } = await params;
   const t = await getTranslations({ locale: lang, namespace: "pages.ophthalmology" });
   const departments = t.raw("departments") as unknown as Department[];
+
+  const allConditions = getPagesByCategory("condition") as ConditionSeoPage[];
+  const ophthalmologyConditions = allConditions.filter(
+    (c) => c.parentDepartment === "ophthalmology"
+  );
+
+  const allDiagnostics = getPagesByCategory("diagnostic") as DiagnosticSeoPage[];
+  const ophthalmologyDiagnostics = allDiagnostics.filter(
+    (d) => d.parentDepartment === "ophthalmology" || d.parentDepartment === "both"
+  );
+
+  const allSymptoms = getPagesByCategory("symptom") as SymptomSeoPage[];
+  const ophthalmologySymptoms = allSymptoms.filter(
+    (s) => s.clinician === "dr-prabha"
+  );
+
+  const featuredSpecialists = FEATURED_OPHTHALMOLOGY_SLUGS.map((slug) => {
+    const lookupSlug = lang === "hi" ? resolveSlug(slug, "hi") : slug;
+    const page = getSeoPage(lookupSlug, lang) as DoctorSeoPage | SpecialistSeoPage | undefined;
+    if (!page) return null;
+    return {
+      slug: resolveSlug(slug, lang),
+      name: "doctorName" in page ? page.doctorName : page.title,
+      image: "doctorImage" in page ? page.doctorImage : undefined,
+      qualifications:
+        "doctorQualifications" in page
+          ? page.doctorQualifications
+          : "qualifications" in page
+            ? [page.qualifications]
+            : [],
+      intro: "specialistIntro" in page ? page.specialistIntro : "bio" in page ? page.bio : "",
+    };
+  }).filter(Boolean) as {
+    slug: string;
+    name: string;
+    image?: string;
+    qualifications: string[];
+    intro: string;
+  }[];
+
+  const jsonLdBlocks = getDepartmentJsonLd();
 
   return (
     <section className="">
@@ -34,13 +144,38 @@ export default async function OphthalmologyPage({ params }: PageProps) {
           title={t("headerTitle")}
           subtitle={t("headerSubtitle")}
         />
-        <div className="mt-12 space-y-12">
+
+        {/* Stats Banner */}
+        <div className="grid grid-cols-3 gap-6 sm:gap-8">
+          {[
+            { icon: "users" as const, value: t("stats.patientsTreated"), label: t("stats.patientsTreatedLabel") },
+            { icon: "clock" as const, value: t("stats.experience"), label: t("stats.experienceLabel") },
+            { icon: "check" as const, value: t("stats.successRate"), label: t("stats.successRateLabel") },
+          ].map((stat, i) => {
+            const Icon = Icons[stat.icon];
+            return (
+              <div
+                key={i}
+                className="text-center p-6 bg-card border border-border rounded-xl"
+              >
+                <Icon className="h-8 w-8 text-primary mx-auto mb-3" />
+                <div className="text-2xl sm:text-3xl font-bold text-foreground">
+                  {stat.value}
+                </div>
+                <div className="text-sm text-muted-foreground mt-1">{stat.label}</div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Departments & Services */}
+        <div className="space-y-12">
           {departments.map((dept, index) => {
             const deptIcons = ["eye", "search"];
             const Icon = Icons[deptIcons[index] as keyof typeof Icons];
             return (
               <div key={index} className="relative">
-                <div className="absolute left-5 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
+                <div className="absolute left-5 top-0 h-full w-0.5 bg-border" aria-hidden="true" />
                 <div className="relative pl-16">
                   <div className="absolute left-0 top-0 flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
                     <Icon className="h-6 w-6 text-primary" />
@@ -49,8 +184,18 @@ export default async function OphthalmologyPage({ params }: PageProps) {
                   <p className="mt-2 text-muted-foreground">{dept.description}</p>
                   <div className="mt-6 space-y-4">
                     {dept.services.map((svc, subIndex) => {
-                      const subIcons = ["eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye", "eye"];
-                      const SubIcon = Icons[subIcons[subIndex] as keyof typeof Icons] || Icons.arrowRight;
+                      const subIcons = [
+                        "syringe", "target", "zap", "eye", "camera", "eye",
+                        "eye", "eye", "shieldCheck", "eye", "pill", "stethoscope",
+                        "eye", "eye",
+                      ];
+                      const SubIcon = Icons[subIcons[subIndex] as keyof typeof Icons] || Icons.eye;
+                      const slug = OPHTHALMOLOGY_SERVICE_SLUGS[index]?.[subIndex];
+                      const resolvedSlug = slug ? resolveSlug(slug, lang) : null;
+                      const href = resolvedSlug
+                        ? lang === "hi" ? `/hi/${resolvedSlug}` : `/${resolvedSlug}`
+                        : null;
+
                       return (
                         <div
                           key={subIndex}
@@ -71,6 +216,14 @@ export default async function OphthalmologyPage({ params }: PageProps) {
                               ))}
                             </ul>
                           </div>
+                          {href && (
+                            <a
+                              href={href}
+                              className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                            >
+                              {t("learnMore")}
+                            </a>
+                          )}
                         </div>
                       );
                     })}
@@ -80,8 +233,124 @@ export default async function OphthalmologyPage({ params }: PageProps) {
             );
           })}
         </div>
+
+        {/* Common Conditions */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {t("commonConditions.heading")}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {t("commonConditions.subtitle")}
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {ophthalmologyConditions.map((c) => (
+              <ConditionCard
+                key={c.slug}
+                condition={{ name: c.conditionName, description: getPlainText(c.whatIsIt), slug: c.slug }}
+                lang={lang}
+                resolvedSlug={resolveSlug(c.slug, lang)}
+              />
+            ))}
+          </div>
+        </div>
+
+        {/* Diagnostic Tests */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {t("diagnosticTests.heading")}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {t("diagnosticTests.subtitle")}
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {ophthalmologyDiagnostics.map((d) => (
+              <ConditionCard
+                key={d.slug}
+                condition={{ name: d.testName, description: getPlainText(d.whatIsIt), slug: d.slug }}
+                lang={lang}
+                resolvedSlug={resolveSlug(d.slug, lang)}
+              />
+            ))}
+          </div>
+        </div>
+
+        {/* Common Symptoms */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {t("commonSymptoms.heading")}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {t("commonSymptoms.subtitle")}
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {ophthalmologySymptoms.map((s) => (
+              <ConditionCard
+                key={s.slug}
+                condition={{ name: s.symptomName, description: s.hero.subtitle, slug: s.slug }}
+                lang={lang}
+                resolvedSlug={resolveSlug(s.slug, lang)}
+              />
+            ))}
+          </div>
+        </div>
+
+        {/* Meet Our Specialists */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {t("meetOurSpecialists.heading")}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {t("meetOurSpecialists.subtitle")}
+          </p>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredSpecialists.map((specialist) => {
+              const href = lang === "hi" ? `/hi/${specialist.slug}` : `/${specialist.slug}`;
+              return (
+                <a
+                  key={specialist.slug}
+                  href={href}
+                  className="block p-6 bg-card border border-border rounded-xl hover:border-primary/40 hover:shadow-md transition-all group"
+                >
+                  {specialist.image && (
+                    <img
+                      src={specialist.image}
+                      alt={specialist.name}
+                      className="w-20 h-20 rounded-full object-cover mx-auto mb-4 border-2 border-primary/20"
+                    />
+                  )}
+                  <h3 className="text-lg font-semibold text-foreground text-center group-hover:text-primary transition-colors">
+                    {specialist.name}
+                  </h3>
+                  {specialist.qualifications.length > 0 && (
+                    <p className="mt-2 text-sm text-muted-foreground text-center">
+                      {specialist.qualifications[0]}
+                    </p>
+                  )}
+                  {specialist.intro && (
+                    <p className="mt-3 text-sm text-muted-foreground text-center line-clamp-3">
+                      {specialist.intro}
+                    </p>
+                  )}
+                  <span className="inline-flex items-center gap-1 mt-3 text-sm font-medium text-primary group-hover:text-primary/80 transition-colors justify-center w-full">
+                    {t("learnMore")}
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        </div>
       </MaxWidthWrapper>
+
       <CTA />
+
+      {/* JSON-LD */}
+      {jsonLdBlocks.map((block, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(block) }}
+        />
+      ))}
     </section>
   );
 }

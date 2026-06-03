@@ -2,6 +2,7 @@ import { InfoSeoPage } from "@/lib/seo-pages/types";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
+import SectionContent from "@/components/seo/section-content";
 import { Icons } from "@/components/shared/icons";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -45,7 +46,7 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
               {section.icon && iconMap[section.icon] && (() => { const Icon = iconMap[section.icon]; return <Icon className="size-6 text-primary" />; })()}
               {section.heading}
             </h2>
-            <p className="text-foreground leading-relaxed text-lg">{section.content}</p>
+            <SectionContent content={section.content} />
           </section>
         ))}
       </div>

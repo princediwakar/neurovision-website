@@ -104,6 +104,14 @@
       "Your vision becomes blurred or hazy and does not improve with blinking or artificial tears.",
       "You are already under treatment for uveitis but experience a recurrence of symptoms, suggesting a flare-up that may require re-evaluation.",
       "You have a history of eye trauma or recent eye surgery followed by persistent redness, pain, or visual decline."
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard uveitis textbooks classify uveitis by anatomic location — anterior, intermediate, posterior, or panuveitis — with a wide differential including autoimmune, infectious, and masquerade aetiologies.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision observes a higher-than-expected incidence of tubercular uveitis in Jharkhand patients, reflecting the high prevalence of latent and active tuberculosis in eastern India. Additionally, toxoplasma retinochoroiditis is not uncommon and is linked to consumption of untreated water and undercooked meat in rural households.",
+        "treatmentModification": "We routinely order chest X-ray and Mantoux/QuantiFERON testing for uveitis patients in Jharkhand before initiating corticosteroids. In suspected infectious uveitis, we treat the underlying infection first — starting steroids without covering for TB can be catastrophic. We counsel patients in Hindi about the need for prolonged treatment and follow-up.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -210,6 +218,14 @@
       "There is a family history of squint or amblyopia, and you wish to schedule a screening examination for your child even if no misalignment is obvious.",
       "An abnormal head tilt, face turn, or chin-up posture is observed, as children often adopt compensatory head positions to achieve single binocular vision.",
       "Following head trauma, neurological illness, or orbital injury, you develop sudden misalignment of the eyes or double vision that does not resolve quickly."
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard paediatric ophthalmology describes strabismus as a misalignment of the visual axes, managed with glasses, occlusion therapy for amblyopia, and strabismus surgery where indicated.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees a high proportion of neglected adult squint in Jharkhand — patients who have lived with strabismus since childhood without intervention because their families could not access paediatric ophthalmology services. By adulthood, many have developed dense amblyopia in the deviating eye that cannot be reversed, and the squint surgery at this stage is primarily cosmetic.",
+        "treatmentModification": "We emphasise to parents in Hindi that a child with a misaligned eye must be evaluated before age 7 — ideally before age 5 — because 'bacche ki aankh ka rasta dimaag band kar deta hai agar sahi waqt par ilaaj na ho' (the brain shuts off the pathway from the squinting eye if not treated in time). We actively screen children in our camps for strabismus.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -317,6 +333,137 @@
       "An episode of 'red eye' that was initially mild does not improve within 24 hours and instead worsens with increasing pain or visual decline.",
       "You have a history of cold sores or shingles and develop eye pain with a branching corneal pattern or a vesicular rash around the eye.",
       "You have had any eye surgery, corneal abrasion, or ocular surface disease and subsequently develop worsening pain, haze, or discharge that is not explained by the original condition."
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard corneal textbooks describe infectious keratitis as a microbial infection of the cornea, with bacterial causes most common in contact lens wearers and fungal keratitis more common in agricultural settings.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees a high volume of fungal corneal ulcers in farmers from Jharkhand's paddy-growing regions — caused by vegetative trauma from rice stalks, hay, and thorns during field work. These patients often present 5–7 days after injury, having used steroid-containing eye drops from local chemists that worsen fungal infections.",
+        "treatmentModification": "We perform corneal scraping for KOH mount and Gram stain on the day of presentation to guide antimicrobial selection. We counsel patients and local chemists in Hindi that using steroid eye drops ('safed boond') on a red, painful eye after a plant injury can cause the ulcer to 'explode' — making a treatable infection sight-threatening.",
+        "clinician": "dr-prabha"
+      }
+    ]
+  },
+  {
+    "slug": "pterygium-treatment-in-ranchi",
+    "category": "condition",
+    "title": "Pterygium (Nakhuna) Treatment in Ranchi",
+    "metaTitle": "Pterygium (Nakhuna) Treatment in Ranchi | Eye Surface Specialist | Neurovision Clinic",
+    "metaDescription": "Expert pterygium (nakhuna) treatment in Ranchi at Neurovision Clinic. Dr. Dibya Prabha offers advanced diagnosis and surgical excision with conjunctival autograft to remove the fleshy growth and prevent recurrence. Restore clear, comfortable vision.",
+    "keywords": [
+      "pterygium treatment ranchi",
+      "nakhuna eye surgery ranchi",
+      "pterygium excision specialist jharkhand",
+      "eye growth removal ranchi",
+      "conjunctival autograft surgery ranchi",
+      "pterygium eye doctor ranchi",
+      "nakhuna ka ilaj ranchi",
+      "eye surface lesion treatment jharkhand"
+    ],
+    "hero": {
+      "label": "Ophthalmology",
+      "title": "Pterygium (Nakhuna) Treatment in Ranchi",
+      "subtitle": "Expert diagnosis and surgical management of pterygium by Dr. Dibya Prabha, MS Ophthalmology, FICO at Neurovision Clinic, Ranchi."
+    },
+    "faqs": [
+      {
+        "question": "What is pterygium (nakhuna) and why does it develop?",
+        "answer": "Pterygium, commonly called nakhuna in Hindi due to its nail-like appearance, is a benign, wing-shaped overgrowth of conjunctival tissue that extends onto the cornea. It typically develops on the nasal side of the eye, though it can appear on the temporal side as well. The primary cause is cumulative ultraviolet (UV) radiation exposure, which induces elastotic degeneration of the conjunctival stroma. Additional risk factors include chronic exposure to dust, wind, and dry heat — all of which are prevalent in Jharkhand's climate. Pterygium is far more common in populations living near the equator and in those with outdoor occupations such as farming and construction. At Neurovision Clinic, Ranchi, Dr. Dibya Prabha sees a high prevalence of pterygium among agricultural workers and outdoor labourers from across Jharkhand, Bihar, and adjoining states. While pterygium is non-cancerous, it can progressively grow across the cornea, obscuring the visual axis and inducing corneal astigmatism that distorts vision."
+      },
+      {
+        "question": "When does a pterygium need surgery?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic recommends surgical excision when the pterygium meets any of these criteria: it is progressively growing towards the centre of the cornea and threatening the visual axis; it has already begun to cover the pupillary area and reduce vision; it is inducing significant astigmatism confirmed by corneal topography; it is causing persistent irritation, redness, or foreign body sensation that does not respond to lubricants; it is restricting eye movements due to symblepharon formation; or the patient desires removal for cosmetic reasons. Small, asymptomatic pterygia that are not progressing can be managed conservatively with UV-protective sunglasses, lubricating eye drops, and periodic monitoring. Dr. Prabha emphasises that surgery performed before the pterygium reaches the visual axis yields the best visual outcomes and lowest recurrence rates."
+      },
+      {
+        "question": "What surgical technique does Dr. Dibya Prabha use for pterygium removal?",
+        "answer": "Dr. Dibya Prabha performs pterygium excision with conjunctival autograft, which is the gold standard technique with the lowest recurrence rate (approximately 2–5% versus up to 40–50% for bare sclera excision). The procedure involves carefully dissecting and removing the pterygium tissue from the corneal surface and underlying sclera, then harvesting a healthy piece of conjunctival tissue from the superior bulbar conjunctiva of the same eye. This autograft is secured over the bare scleral defect using fibrin glue or fine sutures. The graft acts as a biological barrier that prevents fibrovascular tissue from re-invading the cornea. The surgery is performed under local anaesthesia as a day-care procedure at a partnered surgical facility in Ranchi, and patients go home the same day with an eye patch. Dr. Prabha provides comprehensive post-operative care including topical antibiotic-steroid drops, lubricants, and scheduled follow-up visits."
+      },
+      {
+        "question": "Can pterygium come back after surgery, and how is recurrence prevented?",
+        "answer": "Recurrence is the most significant long-term concern after pterygium surgery. With the conjunctival autograft technique that Dr. Dibya Prabha uses, the recurrence rate is reduced to approximately 2–5%. This is dramatically lower than the 40–50% recurrence rate seen with older bare sclera techniques. To further minimise recurrence, Dr. Prabha recommends strict UV protection with wraparound sunglasses post-operatively, regular use of preservative-free lubricating drops, and avoidance of dusty and windy environments during the healing period. In cases where recurrence does occur, she may consider adjunctive therapies such as topical mitomycin C or conjunctival rotation flaps. Early follow-up after surgery is critical because most recurrences develop within the first six months. Dr. Prabha schedules regular post-operative reviews at Neurovision Clinic to detect and manage any early signs of recurrence."
+      }
+    ],
+    "relatedPages": [
+      "ophthalmologist-in-ranchi",
+      "best-eye-doctor-in-ranchi",
+      "eye-doctor-in-ranchi",
+      "eye-hospital-in-ranchi",
+      "when-to-see-an-ophthalmologist",
+      "dr-dibya-prabha-ophthalmologist-ranchi",
+      "conjunctivitis-treatment-in-ranchi",
+      "eye-health-tips"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "MedicalCondition",
+    "parentDepartment": "ophthalmology",
+    "conditionName": "Pterygium (Nakhuna)",
+    "whatIsIt": "Pterygium, known as nakhuna in Hindi due to its resemblance to a fingernail growing over the eye, is a benign fibrovascular proliferation of conjunctival tissue that encroaches onto the cornea in a triangular or wing-shaped configuration. The lesion consists of a head (the apical portion on the cornea), a neck, and a body (the bulbar conjunctival portion). Histologically, it demonstrates elastotic degeneration of subepithelial collagen, believed to result from chronic actinic (ultraviolet) damage. Pterygium is strongly associated with cumulative UV-B exposure and is therefore more prevalent in tropical and subtropical regions, with prevalence rates in some Indian populations exceeding 10%. It is typically located on the nasal limbus, as the cornea's nasal aspect receives focused UV radiation reflected and refracted from the nasal bridge. Pterygium occurs bilaterally in many patients, though often asymmetrically. While classified as a benign lesion, progressive pterygia can cause significant visual morbidity through direct corneal invasion, induced astigmatism, chronic ocular surface inflammation, and tear film instability. At Neurovision Clinic, Ranchi, Dr. Dibya Prabha provides comprehensive pterygium care ranging from conservative management to advanced surgical excision with conjunctival autograft.",
+    "symptoms": [
+      "A visible fleshy, triangular growth on the white of the eye extending towards the cornea, usually on the nasal side",
+      "Persistent redness and irritation of the affected eye, worse with exposure to sun, wind, or dust",
+      "Foreign body or gritty sensation, often described by patients as feeling like 'there is something in the eye'",
+      "Tearing and burning, particularly in dry, windy, or smoky conditions common in Jharkhand's summers",
+      "Blurring or distortion of vision when the pterygium grows sufficiently to cover the visual axis or induce corneal astigmatism",
+      "Cosmetic concern about the visible growth, which can be a source of social anxiety for many patients",
+      "Contact lens intolerance as the pterygium elevates the conjunctival surface and disrupts the tear film"
+    ],
+    "causes": [
+      "Chronic ultraviolet (UV-B) radiation exposure is the primary and most well-established aetiological factor, causing actinic damage to conjunctival stromal collagen",
+      "Prolonged outdoor occupational exposure: farmers, labourers, construction workers, and fishermen are at highest risk in Jharkhand and eastern India",
+      "Dry, dusty, and windy environmental conditions that cause chronic ocular surface microtrauma and inflammation",
+      "Living in tropical and subtropical latitudes near the equator, where UV intensity is highest year-round",
+      "Increasing age: pterygium prevalence increases with age, reflecting cumulative UV exposure over decades",
+      "Male sex: higher prevalence in men, likely due to greater occupational sun exposure rather than inherent biological susceptibility",
+      "Genetic predisposition: family history and certain HLA types may increase susceptibility to pterygium formation"
+    ],
+    "diagnosticTests": [
+      {
+        "name": "Slit-Lamp Biomicroscopy",
+        "description": "The primary diagnostic tool for pterygium. Dr. Dibya Prabha uses slit-lamp examination to assess the size, vascularity, and extent of corneal encroachment, measure the distance from the limbus to the head of the pterygium, evaluate the degree of conjunctival inflammation, and rule out other ocular surface lesions such as pinguecula, conjunctival intraepithelial neoplasia, or squamous cell carcinoma. The presence of Stocker's line — an iron deposition line in the corneal epithelium just ahead of the pterygium head — indicates chronicity and stability.",
+        "slug": "oct-scan-in-ranchi"
+      },
+      {
+        "name": "Corneal Topography",
+        "description": "Computerised corneal topography provides a detailed map of the corneal surface curvature. Dr. Dibya Prabha uses topography to quantify the degree of corneal astigmatism induced by the pterygium, which is often greater than what manifest refraction alone suggests. Topographic evidence of progressive astigmatism is an important indication for surgical intervention. Post-operative topography objectively documents the reduction in corneal irregularity achieved by surgery.",
+        "slug": "fundus-photography-in-ranchi"
+      },
+      {
+        "name": "Anterior Segment Photography",
+        "description": "Serial high-resolution anterior segment photographs are taken at each visit at Neurovision Clinic to objectively document pterygium size, vascularity, and progression over time. These images are invaluable for monitoring growth, counselling patients about the need for surgery, and assessing post-operative outcomes. Photographic documentation also helps distinguish true growth from fluctuations in conjunctival injection that can make the pterygium appear larger during periods of active inflammation.",
+        "slug": "oct-scan-in-ranchi"
+      }
+    ],
+    "treatmentApproach": {
+      "intro": "At Neurovision Clinic, Ranchi, Dr. Dibya Prabha individualises pterygium management based on lesion size, growth rate, proximity to the visual axis, degree of induced astigmatism, severity of symptoms, and the patient's visual needs and cosmetic concerns. Management spans from conservative observation to surgical excision with conjunctival autograft.",
+      "methods": [
+        {
+          "name": "Conservative Management and UV Protection",
+          "description": "Small, quiescent pterygia that are not threatening vision are managed conservatively. Dr. Prabha emphasises lifelong UV protection with high-quality wraparound sunglasses that block 99–100% of both UVA and UVB rays. Preservative-free lubricating eye drops are prescribed four to six times daily to maintain tear film stability and reduce friction. Intermittent short courses of topical non-steroidal anti-inflammatory drops (ketorolac) or mild corticosteroid drops (fluorometholone) may be used for symptomatic flares of redness and irritation, always under close supervision to avoid steroid-related complications."
+        },
+        {
+          "name": "Pterygium Excision with Conjunctival Autograft",
+          "description": "The gold standard surgical treatment. Under local anaesthesia, Dr. Dibya Prabha meticulously dissects the pterygium head off the corneal surface using a combination of blunt and sharp dissection. The fibrovascular body is excised down to bare sclera. A free conjunctival graft of matching size is harvested from the superior bulbar conjunctiva — an area protected from UV exposure by the upper eyelid. The graft is transferred to the recipient bed and secured with fibrin glue, which reduces operative time and post-operative discomfort compared to sutures. This autograft provides a biological barrier that prevents fibrovascular re-invasion and reduces the recurrence rate to 2–5%."
+        },
+        {
+          "name": "Post-Operative Care and Recurrence Prevention",
+          "description": "Post-operatively, Dr. Prabha prescribes a tapering regimen of topical antibiotic-steroid combination drops to prevent infection and control post-surgical inflammation. Preservative-free lubricants are continued aggressively to support conjunctival and corneal re-epithelialisation. Patients are seen at day one, day seven, day thirty, and at three, six, and twelve months post-operatively. Strict UV protection with sunglasses is mandatory from the first post-operative day. Dr. Prabha counsels patients in Hindi that 'dhoop aur dhool se bachav sabse zaroori hai' — protection from sunlight and dust is the most important factor in preventing the pterygium from returning."
+        }
+      ]
+    },
+    "whenToSeeDoctor": [
+      "You notice a fleshy growth on your eye that is progressively moving towards the coloured part (cornea), especially if it has grown noticeably over several months",
+      "Your vision becomes blurred or distorted, or you notice a change in the shape of objects, suggesting induced astigmatism from the pterygium",
+      "You experience persistent redness, irritation, or a foreign body sensation in one or both eyes that does not resolve with over-the-counter eye drops",
+      "The growth is causing significant cosmetic concern that affects your self-confidence in social or professional settings",
+      "You have a pterygium that has been previously operated upon but appears to be growing back with redness and thickening at the surgical site",
+      "You work outdoors in farming, construction, or other occupations with high UV exposure and want a screening examination to check for early pterygium or other UV-related eye conditions"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ophthalmology texts describe pterygium as a benign fibrovascular proliferation of conjunctival tissue onto the cornea, linked to UV exposure. Surgery is indicated for visual threat, significant symptoms, or cosmetic concern.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees a disproportionately high burden of advanced pterygium in Jharkhand — particularly in farmers and daily-wage labourers who have never worn sunglasses and were unaware that the 'nakhuna' growing over their eye was treatable. Many patients present only when the pterygium has already crossed the visual axis, which limits the quality of post-operative visual recovery.",
+        "treatmentModification": "We counsel patients in Hindi and regional dialects that 'aankh par chadha ye maans jitna jaldi nikalwayein, utna behtar hai — dekhne ki roshni bach jaati hai' (the earlier this fleshy growth is removed, the better — your eyesight can be saved). We strongly advise post-operative sunglass use and have started keeping affordable UV-protective sunglasses at the clinic for our surgical patients.",
+        "clinician": "dr-prabha"
+      }
     ]
   }
 ]

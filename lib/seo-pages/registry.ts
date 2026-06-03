@@ -63,8 +63,8 @@ for (let i = 0; i < allEnPages.length; i++) {
 }
 
 export function getSeoPage(slug: string, lang: string = "en"): SeoPage | undefined {
-  if (lang === "hi") return seoPageMapByHi.get(slug) ?? seoPageMapByEn.get(slug);
-  return seoPageMapByEn.get(slug) ?? seoPageMapByHi.get(slug);
+  if (lang === "hi") return seoPageMapByHi.get(slug);
+  return seoPageMapByEn.get(slug);
 }
 
 export function resolveSlug(englishSlug: string, lang: string): string {

@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
+    "postinstall": "cp scripts/pre-commit.sh .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit",
+    "prebuild": "node scripts/generate-content-dates.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"

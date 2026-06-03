@@ -28,7 +28,13 @@ interface SeoPageBase {
     title: string;
     subtitle: string;
   };
-  faqs: { question: string; answer: string }[];
+  faqs: { question: string; answer: string; bluf?: string }[];
+  clinicalObservations?: {
+    standardView: string;
+    neurovisionObservation: string;
+    treatmentModification: string;
+    clinician: Clinician;
+  }[];
   relatedPages: string[];
   clinician: Clinician;
   jsonLdType: JsonLdType;
@@ -58,7 +64,7 @@ export interface ConditionSeoPage extends SeoPageBase {
   category: "condition";
   conditionName: string;
   parentDepartment: "neurology" | "ophthalmology";
-  whatIsIt: string;
+  whatIsIt: string | InfoContentBlock[];
   symptoms: string[];
   causes: string[];
   diagnosticTests: {
@@ -72,15 +78,21 @@ export interface ConditionSeoPage extends SeoPageBase {
   };
   whenToSeeDoctor: string[];
   testimonials?: { quote: string; name: string; location: string }[];
+  clinicStats?: {
+    metric: string;
+    value: string;
+    sampleSize?: string;
+    timeframe?: string;
+  }[];
 }
 
 export interface DiagnosticSeoPage extends SeoPageBase {
   category: "diagnostic";
   testName: string;
   parentDepartment: "neurology" | "ophthalmology" | "both";
-  whatIsIt: string;
+  whatIsIt: string | InfoContentBlock[];
   whyItIsDone: string[];
-  procedureSteps: { step: number; title: string; description: string }[];
+  procedureSteps: { step: number; title: string; description: string | InfoContentBlock[] }[];
   preparation: string[];
   relatedConditions: string[];
 }
@@ -105,9 +117,14 @@ export interface LocationSeoPage extends SeoPageBase {
   servingRegions: string[];
 }
 
+export type InfoContentBlock =
+  | { type: "paragraphs"; items: string[] }
+  | { type: "bullets"; items: string[] }
+  | { type: "highlight"; title?: string; text: string };
+
 export interface InfoSeoPage extends SeoPageBase {
   category: "info";
-  sections: { heading: string; content: string; icon?: string }[];
+  sections: { heading: string; content: string | InfoContentBlock[]; icon?: string }[];
   callToAction: string;
 }
 

@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { allEnPages, allHiPages } from '@/lib/seo-pages/registry'
 import { CLINIC } from '@/lib/seo-pages/constants'
+import { getContentDates } from '@/lib/seo-pages/content-dates'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = CLINIC.url
@@ -24,16 +25,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/hi/terms`, lastModified: new Date(), changeFrequency: 'yearly' as const, priority: 0.3 },
   ]
 
+  const seoRouteDate = (slug: string) => {
+    const dates = getContentDates(slug);
+    return dates.dateModified ? new Date(dates.dateModified) : new Date();
+  };
+
   const enSeoRoutes: MetadataRoute.Sitemap = allEnPages.map((page) => ({
     url: `${baseUrl}/${page.slug}`,
-    lastModified: new Date(),
+    lastModified: seoRouteDate(page.slug),
     changeFrequency: 'monthly' as const,
     priority: page.category === 'specialist' ? 0.9 : page.category === 'doctor' ? 0.8 : 0.7,
   }))
 
   const hiSeoRoutes: MetadataRoute.Sitemap = allHiPages.map((page) => ({
     url: `${baseUrl}/hi/${page.slug}`,
-    lastModified: new Date(),
+    lastModified: seoRouteDate(page.slug),
     changeFrequency: 'monthly' as const,
     priority: page.category === 'specialist' ? 0.9 : page.category === 'doctor' ? 0.8 : 0.7,
   }))

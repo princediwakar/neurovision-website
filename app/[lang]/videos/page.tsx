@@ -1,7 +1,25 @@
 import CTA from '@/components/sections/cta';
 import MaxWidthWrapper from '@/components/shared/max-width-wrapper';
 import { PageHeader } from '@/components/shared/page-header';
+import { resolveSlug } from '@/lib/seo-pages/registry';
 import { getTranslations } from 'next-intl/server';
+import Link from 'next/link';
+
+const VIDEO_SLUG_MAP: Record<string, string> = {
+  'Brain Stroke': 'stroke-rehabilitation-in-ranchi',
+  'Spinal Tuberculosis': 'spine-treatment-in-ranchi',
+  'Nerve Pain Solutions': 'neuropathy-treatment-in-ranchi',
+  'Conjunctivitis | Pink Eye': 'conjunctivitis-treatment-in-ranchi',
+  'Cataract Symptoms': 'cataract-surgery-in-ranchi',
+  'Pterygium/ Nakhuna': 'pterygium-treatment-in-ranchi',
+};
+
+function getHref(title: string, lang: string): string | null {
+  const enSlug = VIDEO_SLUG_MAP[title];
+  if (!enSlug) return null;
+  const slug = resolveSlug(enSlug, lang);
+  return lang === 'hi' ? `/hi/${slug}` : `/${slug}`;
+}
 
 export default async function VideosPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -49,6 +67,17 @@ export default async function VideosPage({ params }: { params: Promise<{ lang: s
                   <div className="p-4">
                     <h3 className="text-xl font-semibold mb-2">{video.title}</h3>
                     <p className="text-muted-foreground">{video.description}</p>
+                    {(() => {
+                      const href = getHref(video.title, lang);
+                      return href ? (
+                        <Link
+                          href={href}
+                          className="inline-flex items-center gap-1 mt-3 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                        >
+                          {t("learnMore")}
+                        </Link>
+                      ) : null;
+                    })()}
                   </div>
                 </div>
               ))}
@@ -87,6 +116,17 @@ export default async function VideosPage({ params }: { params: Promise<{ lang: s
                   <div className="p-4">
                     <h3 className="text-xl font-semibold mb-2">{video.title}</h3>
                     <p className="text-muted-foreground">{video.description}</p>
+                    {(() => {
+                      const href = getHref(video.title, lang);
+                      return href ? (
+                        <Link
+                          href={href}
+                          className="inline-flex items-center gap-1 mt-3 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                        >
+                          {t("learnMore")}
+                        </Link>
+                      ) : null;
+                    })()}
                   </div>
                 </div>
               ))}

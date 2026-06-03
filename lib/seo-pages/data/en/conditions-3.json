@@ -45,7 +45,8 @@
       "retinal-laser-treatment-in-ranchi",
       "oct-scan-in-ranchi",
       "octa-scan-in-ranchi",
-      "fundus-photography-in-ranchi"
+      "fundus-photography-in-ranchi",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -116,6 +117,14 @@
       "If your vision becomes blurry and doesn't improve with glasses",
       "During pregnancy if you have diabetes — more frequent monitoring is essential",
       "If your HbA1c or blood pressure is uncontrolled — eye complications progress faster"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ophthalmology guidelines recommend annual dilated fundus examination for all diabetic patients, with anti-VEGF injections or laser photocoagulation for those who develop proliferative diabetic retinopathy or diabetic macular oedema.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees diabetic retinopathy in Jharkhand patients at significantly more advanced stages than in metropolitan Indian cities. By the time a patient from rural Ranchi or Khunti walks into our clinic, they often have already developed vitreous haemorrhage or tractional retinal detachment — complications that require complex vitreoretinal surgery rather than simple laser treatment.",
+        "treatmentModification": "We run monthly diabetic retinopathy screening camps in Ranchi's peripheral blocks with a portable fundus camera, and educate diabetics in Hindi that 'sugar ki bimari aankhon ki roshni cheen sakti hai' (diabetes can steal eyesight) — even when vision seems normal. We offer same-day OCT and OCTA imaging so the patient sees their own retinal scans.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -165,7 +174,8 @@
       "uveitis-treatment-in-ranchi",
       "oct-scan-in-ranchi",
       "vision-loss-treatment-in-ranchi",
-      "when-to-see-an-ophthalmologist"
+      "when-to-see-an-ophthalmologist",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalProcedure",
@@ -230,6 +240,14 @@
       "If you are highly myopic and notice new floaters or flashes — you are at higher risk",
       "If you have a family history of retinal detachment and experience any warning symptoms",
       "After any eye surgery — report any new visual symptoms promptly"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard vitreoretinal textbooks describe retinal detachment as a separation of the neurosensory retina from the retinal pigment epithelium, classified as rhegmatogenous, tractional, or exudative. Timely surgical repair within 7–10 days is recommended for macula-on detachments.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision notes that retinal detachment patients from rural Jharkhand routinely arrive 2–4 weeks after the initial 'curtain' or 'shadow' symptom, having first consulted local practitioners who may prescribe eye drops for presumed 'weak eyesight.' The delay means macula-on detachments have often progressed to macula-off by the time surgery is performed, reducing the chance of full visual recovery.",
+        "treatmentModification": "We educate general practitioners and optometrists across Ranchi and neighbouring districts that 'sudden flashes and floaters with a shadow in peripheral vision is a retinal emergency — send the patient to a retina specialist the same day.' We also train patients post-operatively in Hindi about positioning requirements after gas or silicone oil tamponade.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -279,7 +297,8 @@
       "oct-scan-in-ranchi",
       "octa-scan-in-ranchi",
       "fundus-photography-in-ranchi",
-      "vision-loss-treatment-in-ranchi"
+      "vision-loss-treatment-in-ranchi",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -351,6 +370,14 @@
       "Annually after age 50 — comprehensive eye exam with retinal evaluation",
       "If you have a family history of ARMD — begin screening at an earlier age",
       "If you are a smoker or former smoker — screening is especially important"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ophthalmology texts describe age-related macular degeneration (ARMD) as the leading cause of irreversible vision loss in the elderly, with dry ARMD managed by nutritional supplements (AREDS2 formula) and wet ARMD treated with intravitreal anti-VEGF injections.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision observes that ARMD in Jharkhand's elderly is frequently exacerbated by chronic sun exposure from a lifetime of outdoor agricultural work without UV protection. Additionally, poor dietary intake of lutein and zeaxanthin — found in green leafy vegetables — contributes to faster progression, as many elderly in rural areas subsist on rice-heavy diets with limited vegetable variety.",
+        "treatmentModification": "We counsel patients and their families in Hindi about the importance of eating green leafy vegetables (saag), yellow-orange fruits, and wearing a wide-brimmed hat or cap when outdoors — low-cost interventions that can slow dry ARMD progression. For wet ARMD, we offer intravitreal anti-VEGF injections with a pro-re-nata (PRN) protocol to reduce the financial burden of monthly injections.",
+        "clinician": "dr-prabha"
+      }
     ]
   }
 ]

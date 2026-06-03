@@ -47,7 +47,15 @@
     "jsonLdType": "MedicalProcedure",
     "testName": "OCT (Optical Coherence Tomography)",
     "parentDepartment": "ophthalmology",
-    "whatIsIt": "Optical Coherence Tomography (OCT) is a advanced, non-invasive imaging test that uses light waves to create high-resolution, cross-sectional images of the retina — the light-sensitive tissue lining the back of the eye. Think of it as an 'optical ultrasound' that can visualize the retina's distinct layers with incredible detail, down to a few microns (thousandths of a millimeter). OCT can detect subtle retinal changes long before they cause visible symptoms, making it invaluable for early diagnosis and monitoring of conditions like diabetic retinopathy, macular degeneration, glaucoma, and macular holes. At Neurovision Clinic, Dr. Dibya Prabha uses OCT as a cornerstone of retinal evaluation — the test takes only a few minutes and provides immediate, detailed information about your retinal health.",
+    "whatIsIt": [
+      {
+        "type": "paragraphs",
+        "items": [
+          "Optical Coherence Tomography (OCT) is a advanced, non-invasive imaging test that uses light waves to create high-resolution, cross-sectional images of the retina — the light-sensitive tissue lining the back of the eye. Think of it as an 'optical ultrasound' that can visualize the retina's distinct layers with incredible detail, down to a few microns (thousandths of a millimeter). OCT can detect subtle retinal changes long before they cause visible symptoms, making it invaluable for early diagnosis and monitoring of conditions like diabetic retinopathy, macular degeneration, glaucoma, and macular holes.",
+          "At Neurovision Clinic, Dr. Dibya Prabha uses OCT as a cornerstone of retinal evaluation — the test takes only a few minutes and provides immediate, detailed information about your retinal health."
+        ]
+      }
+    ],
     "whyItIsDone": [
       "Diagnose and monitor wet and dry age-related macular degeneration (ARMD)",
       "Detect diabetic macular edema — fluid accumulation in the retina from diabetic retinopathy",
@@ -140,7 +148,15 @@
     "jsonLdType": "MedicalProcedure",
     "testName": "OCTA (OCT Angiography)",
     "parentDepartment": "ophthalmology",
-    "whatIsIt": "OCTA (Optical Coherence Tomography Angiography) is the latest advancement in retinal imaging that captures detailed 3D maps of blood vessels in the retina and choroid — entirely without injecting any dye. It uses the movement of red blood cells through retinal vessels to create high-resolution images of blood flow. Compared to traditional fluorescein angiography which requires IV dye injection and takes 20+ minutes, OCTA is completely non-invasive, takes only seconds, and provides depth-resolved images showing exactly which retinal layer is affected. At Neurovision Clinic, Dr. Dibya Prabha uses OCTA to detect and monitor retinal vascular diseases with unprecedented precision.",
+    "whatIsIt": [
+      {
+        "type": "paragraphs",
+        "items": [
+          "OCTA (Optical Coherence Tomography Angiography) is the latest advancement in retinal imaging that captures detailed 3D maps of blood vessels in the retina and choroid — entirely without injecting any dye. It uses the movement of red blood cells through retinal vessels to create high-resolution images of blood flow. Compared to traditional fluorescein angiography which requires IV dye injection and takes 20+ minutes, OCTA is completely non-invasive, takes only seconds, and provides depth-resolved images showing exactly which retinal layer is affected.",
+          "At Neurovision Clinic, Dr. Dibya Prabha uses OCTA to detect and monitor retinal vascular diseases with unprecedented precision."
+        ]
+      }
+    ],
     "whyItIsDone": [
       "Detect abnormal blood vessel growth (choroidal neovascularization) in wet macular degeneration",
       "Identify areas of retinal non-perfusion (poor blood flow) in diabetic retinopathy",
@@ -231,7 +247,15 @@
     "jsonLdType": "MedicalProcedure",
     "testName": "Fundus Photography",
     "parentDepartment": "ophthalmology",
-    "whatIsIt": "Fundus photography is a specialized ophthalmic imaging technique that captures high-resolution, full-color photographs of the fundus — the interior back surface of the eye including the retina, optic nerve head, macula, and retinal blood vessels. A fundus camera is essentially a specialized low-power microscope with an attached camera. The images serve as a permanent, objective record of retinal appearance, allowing Dr. Dibya Prabha at Neurovision Clinic to precisely monitor even subtle changes over time. This is critically important for chronic, progressive conditions like diabetic retinopathy, glaucoma, and age-related macular degeneration where year-over-year comparison guides treatment decisions.",
+    "whatIsIt": [
+      {
+        "type": "paragraphs",
+        "items": [
+          "Fundus photography is a specialized ophthalmic imaging technique that captures high-resolution, full-color photographs of the fundus — the interior back surface of the eye including the retina, optic nerve head, macula, and retinal blood vessels. A fundus camera is essentially a specialized low-power microscope with an attached camera. The images serve as a permanent, objective record of retinal appearance, allowing Dr.",
+          "Dibya Prabha at Neurovision Clinic to precisely monitor even subtle changes over time. This is critically important for chronic, progressive conditions like diabetic retinopathy, glaucoma, and age-related macular degeneration where year-over-year comparison guides treatment decisions."
+        ]
+      }
+    ],
     "whyItIsDone": [
       "Document baseline retinal appearance for future comparison and disease monitoring",
       "Monitor diabetic retinopathy progression by comparing serial photographs over time",

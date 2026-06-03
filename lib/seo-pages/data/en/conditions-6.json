@@ -40,7 +40,7 @@
     ],
     "relatedPages": [
       "neurologist-in-ranchi",
-      "spine-doctor-in-ranchi",
+      "when-to-see-a-neurologist",
       "back-pain-specialist-in-ranchi",
       "nerve-specialist-in-ranchi",
       "neuropathy-treatment-in-ranchi",
@@ -118,6 +118,14 @@
       "If you have difficulty walking, climbing stairs, or performing daily activities due to spine pain",
       "EMERGENCY: If you develop bowel or bladder incontinence with leg weakness — go to the hospital immediately (cauda equina syndrome)",
       "If you have had a fall or injury and have new spine pain with neurological symptoms"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard orthopaedic and neurological textbooks attribute degenerative spine disease to age, obesity, and sedentary lifestyle. Occupation-related spine disorders are discussed mainly in the context of heavy lifting and construction work.",
+        "neurovisionObservation": "At Neurovision, Dr. Yuvraj Lahre treats a distinct population of young men from Jharkhand's mining districts and construction sites who present with severe multi-level disc prolapses by age 30–35. The combination of heavy load-bearing without core muscle conditioning, and chronic whole-body vibration from operating drilling machinery without ergonomic protection, accelerates disc degeneration.",
+        "treatmentModification": "We emphasise core-strengthening physiotherapy in addition to medical management, and counsel patients in Hindi about proper lifting biomechanics. For those who cannot change occupations, we prescribe a daily 15-minute spinal decompression routine that can be done at home without equipment.",
+        "clinician": "dr-lahre"
+      }
     ]
   }
 ]

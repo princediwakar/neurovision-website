@@ -106,6 +106,14 @@
       "Fluctuating vision or difficulty with prolonged reading and screen-based work",
       "Redness, pain, or a sensation of sand or grit that interferes with daily activities",
       "Known autoimmune condition (Sjögren's, rheumatoid arthritis) requiring baseline ocular assessment"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ophthalmology literature describes dry eye syndrome as a multifactorial disease of the tear film and ocular surface, managed with artificial tears, anti-inflammatory drops, and environmental modifications.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees dry eye disease at unusually high severity and at younger ages in Jharkhand patients — particularly those from mining-adjacent areas like Ramgarh and Dhanbad. Airborne particulate matter (PM2.5 and PM10) from coal dust and mining operations destabilises the tear film lipid layer, causing evaporative dry eye that standard artificial tears alone cannot manage.",
+        "treatmentModification": "We counsel patients in Hindi about wearing wrap-around protective glasses when outdoors in dusty environments, using a humidifier at home, and practising warm compression eyelid hygiene. For moderate-to-severe cases, we prescribe lipid-based artificial tears and consider punctal plugs — an underutilised intervention in this population.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -217,6 +225,14 @@
       "Noticeable decline in near vision after age 40, suggesting presbyopia onset",
       "Sudden or progressive increase in myopia, particularly in children and adolescents",
       "Distorted or ghosted vision even with current glasses or contacts"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard optometry guidelines describe refractive errors — myopia, hyperopia, astigmatism, and presbyopia — as correctable with glasses, contact lenses, or refractive surgery.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees a significant burden of uncorrected refractive error in Jharkhand's school-going children, particularly in government schools in rural blocks around Ranchi. School eye screening programmes are inconsistent, and many children with -3.00 dioptre myopia or higher are struggling academically simply because they cannot see the blackboard.",
+        "treatmentModification": "We run school eye screening camps in partnership with local NGOs, providing free glasses to children from BPL families. We teach teachers a simple 6/9 Snellen screening method in Hindi. For children with progressive myopia, we counsel parents about outdoor time (at least 1 hour daily) as a proven intervention to slow myopia progression.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -324,6 +340,14 @@
       "Contact lens wearer with any red or painful eye needing urgent keratitis exclusion",
       "Conjunctivitis in a neonate (under one month) requiring immediate systemic evaluation and treatment",
       "Symptoms persisting beyond one week or worsening despite initial treatment"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ophthalmology texts describe conjunctivitis as inflammation of the conjunctiva, classified as viral, bacterial, or allergic. Viral conjunctivitis is typically self-limiting with supportive care.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision observes two distinct seasonal conjunctivitis outbreaks in Jharkhand: viral conjunctivitis during the monsoon (July–August) that spreads rapidly through schools and households, and allergic conjunctivitis during the spring pollen season (March–April) when palash and simul trees are in bloom across the Chotanagpur plateau.",
+        "treatmentModification": "During monsoon outbreaks, we counsel families in Hindi that viral conjunctivitis is highly contagious and spreads through touching — hand hygiene and separate towels are the most effective prevention. We actively discourage the use of antibiotic-steroid combination drops that local chemists dispense without prescription, as these can cause steroid-induced glaucoma with prolonged use.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -431,6 +455,14 @@
       "Inability to achieve acceptable vision with glasses, suggesting irregular astigmatism",
       "Family history of keratoconus in first-degree relatives warranting screening topography",
       "History of chronic eye rubbing or atopic disease with any visual symptoms"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard corneal textbooks describe keratoconus as a progressive, non-inflammatory ectasia of the cornea, with onset typically in adolescence. Risk factors include eye rubbing, atopy, and genetic predisposition.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision diagnoses keratoconus at higher-than-expected rates in Jharkhand adolescents and young adults with a history of chronic allergic eye rubbing — driven by high pollen counts from the region's sal and mahua forests. The condition is almost universally missed by local optometrists, who keep changing glasses prescriptions without ever performing corneal topography.",
+        "treatmentModification": "We perform corneal topography on every young patient with progressively worsening astigmatism. For diagnosed keratoconus, we counsel in Hindi about the critical importance of stopping eye rubbing — 'aankh mat maliye' — and offer corneal collagen cross-linking (C3R) to halt progression before the cornea becomes too thin. We also treat the underlying allergic conjunctivitis to remove the trigger for rubbing.",
+        "clinician": "dr-prabha"
+      }
     ]
   }
 ]

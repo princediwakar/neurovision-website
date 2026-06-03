@@ -1,16 +1,24 @@
-import { ConditionSeoPage } from "@/lib/seo-pages/types";
+import { ConditionSeoPage, Clinician } from "@/lib/seo-pages/types";
 import { resolveSlug } from "@/lib/seo-pages/registry";
+import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ConditionCard from "@/components/seo/condition-card";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
+import SectionContent from "@/components/seo/section-content";
+
+function getClinicianName(clinician: Clinician): string {
+  if (clinician === "dr-lahre") return DOCTORS.lahre.name;
+  if (clinician === "dr-prabha") return DOCTORS.prabha.name;
+  return CLINIC.name;
+}
 
 export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPage; lang: string }) {
   const t = useTranslations("templates.condition");
   const conditionName = page.conditionName;
   return (
-    <main>
+    <article itemScope itemType="https://schema.org/MedicalCondition">
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
@@ -21,7 +29,7 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
 
       <section className="max-w-4xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("whatIs", { condition: conditionName })}</h2>
-        <p className="text-foreground leading-relaxed text-lg">{page.whatIsIt}</p>
+        <SectionContent content={page.whatIsIt} />
       </section>
 
       <section className="bg-muted py-10">
@@ -37,6 +45,47 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
           </ul>
         </div>
       </section>
+
+      {page.clinicalObservations && page.clinicalObservations.length > 0 && (
+        <section className="max-w-4xl mx-auto px-4 py-10">
+          <h2 className="text-2xl font-bold mb-6">Clinical Observations at Neurovision</h2>
+          <div className="space-y-6">
+            {page.clinicalObservations.map((obs, i) => (
+              <div key={i} className="border border-border rounded-lg p-6 bg-card">
+                <h3 className="font-semibold text-foreground mb-3">{obs.neurovisionObservation}</h3>
+                <p className="text-sm text-muted-foreground mb-3">Standard medical literature states:</p>
+                <p className="text-muted-foreground mb-4">{obs.standardView}</p>
+                <p className="text-foreground">{obs.treatmentModification}</p>
+                <p className="text-sm text-muted-foreground mt-4">
+                  &mdash; <strong>{getClinicianName(obs.clinician)}</strong>
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {page.clinicStats && page.clinicStats.length > 0 && (
+        <section className="bg-primary/5 py-10">
+          <div className="max-w-4xl mx-auto px-4">
+            <h2 className="text-2xl font-bold mb-6 text-center">Treatment Outcomes at Neurovision</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {page.clinicStats.map((stat, i) => (
+                <div key={i} className="bg-card border border-border rounded-lg p-6 text-center">
+                  <p className="text-3xl font-bold text-primary mb-1">{stat.value}</p>
+                  <p className="text-foreground font-medium">{stat.metric}</p>
+                  {stat.timeframe && (
+                    <p className="text-sm text-muted-foreground mt-1">{stat.timeframe}</p>
+                  )}
+                  {stat.sampleSize && (
+                    <p className="text-xs text-muted-foreground mt-2">{stat.sampleSize}</p>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="max-w-4xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("causesAndRiskFactors")}</h2>
@@ -64,14 +113,14 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
       <section className="max-w-4xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("treatmentApproach")}</h2>
         <p className="text-foreground mb-6">{page.treatmentApproach.intro}</p>
-        <div className="space-y-4">
+        <dl className="space-y-4">
           {page.treatmentApproach.methods.map((m, i) => (
             <div key={i} className="border border-border rounded-lg p-5">
-              <h3 className="text-lg font-semibold mb-2 text-primary">{m.name}</h3>
-              <p className="text-muted-foreground">{m.description}</p>
+              <dt className="text-lg font-semibold mb-2 text-primary">{m.name}</dt>
+              <dd className="text-muted-foreground">{m.description}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </section>
 
       <WarningSigns items={page.whenToSeeDoctor} title={t("whenToSeeDoctor")} />
@@ -79,6 +128,6 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
       <FaqSection faqs={page.faqs} />
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
-    </main>
+    </article>
   );
 }

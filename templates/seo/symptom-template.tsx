@@ -1,8 +1,15 @@
-import { SymptomSeoPage } from "@/lib/seo-pages/types";
+import { SymptomSeoPage, Clinician } from "@/lib/seo-pages/types";
+import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
+
+function getClinicianName(clinician: Clinician): string {
+  if (clinician === "dr-lahre") return DOCTORS.lahre.name;
+  if (clinician === "dr-prabha") return DOCTORS.prabha.name;
+  return CLINIC.name;
+}
 
 export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; lang: string }) {
   const t = useTranslations("templates.symptom");
@@ -11,7 +18,7 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
   const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : td("prabhaName");
   const symptomName = page.symptomName;
   return (
-    <main>
+    <article itemScope itemType="https://schema.org/MedicalSymptom">
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
@@ -46,6 +53,25 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
         <p className="text-foreground leading-relaxed text-lg">{page.diagnosticApproach}</p>
       </section>
 
+      {page.clinicalObservations && page.clinicalObservations.length > 0 && (
+        <section className="max-w-4xl mx-auto px-4 py-10">
+          <h2 className="text-2xl font-bold mb-6">Clinical Observations at Neurovision</h2>
+          <div className="space-y-6">
+            {page.clinicalObservations.map((obs, i) => (
+              <div key={i} className="border border-border rounded-lg p-6 bg-card">
+                <h3 className="font-semibold text-foreground mb-3">{obs.neurovisionObservation}</h3>
+                <p className="text-sm text-muted-foreground mb-3">Standard medical literature states:</p>
+                <p className="text-muted-foreground mb-4">{obs.standardView}</p>
+                <p className="text-foreground">{obs.treatmentModification}</p>
+                <p className="text-sm text-muted-foreground mt-4">
+                  &mdash; <strong>{getClinicianName(obs.clinician)}</strong>
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="bg-primary text-primary-foreground py-12 px-4 text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold mb-4">{t("experiencing", { symptom: symptomName })}</h2>
@@ -60,6 +86,6 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
       <FaqSection faqs={page.faqs} />
 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
-    </main>
+    </article>
   );
 }

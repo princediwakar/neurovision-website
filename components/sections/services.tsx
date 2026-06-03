@@ -2,7 +2,22 @@
 import { HeaderSection } from "@/components/shared/header-section";
 import { Icons } from "@/components/shared/icons";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
+import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
+import Link from "next/link";
+
+const CONDITION_SLUGS: string[][] = [
+  // Brain Care
+  ["migraine-treatment-in-ranchi", "epilepsy-treatment-in-ranchi", "stroke-rehabilitation-in-ranchi", "parkinsons-disease-treatment-in-ranchi"],
+  // Eye Care
+  ["glaucoma-treatment-in-ranchi", "cataract-surgery-in-ranchi", "diabetic-retinopathy-treatment-in-ranchi", "retinal-detachment-surgery-in-ranchi"],
+  // Nerve Care
+  ["neuropathy-treatment-in-ranchi", "carpal-tunnel-treatment-in-ranchi", "neuropathy-treatment-in-ranchi"],
+  // Retina Care
+  ["retinal-detachment-surgery-in-ranchi", "macular-degeneration-treatment-in-ranchi", "diabetic-retinopathy-treatment-in-ranchi"],
+  // Spine Care
+  ["spine-treatment-in-ranchi", "spine-treatment-in-ranchi", "spine-treatment-in-ranchi", "spine-treatment-in-ranchi"],
+];
 
 export default function Services({ lang }: { lang?: string }) {
   const t = useTranslations("sections.services");
@@ -38,11 +53,20 @@ export default function Services({ lang }: { lang?: string }) {
                   <div className="mt-4">
                     <h4 className="text-sm font-semibold text-foreground">{t("conditionsWeTreat")}</h4>
                     <ul className="mt-2 space-y-1">
-                      {service.conditions.map((condition, idx) => (
-                        <li key={idx} className="text-sm text-muted-foreground">
-                          &bull; {condition}
-                        </li>
-                      ))}
+                      {service.conditions.map((condition, j) => {
+                        const resolvedSlug = resolveSlug(CONDITION_SLUGS[i]?.[j] ?? "", lang ?? "en");
+                        const href = lang === "hi" ? `/hi/${resolvedSlug}` : `/${resolvedSlug}`;
+                        return (
+                          <li key={j} className="text-sm">
+                            <Link
+                              href={href}
+                              className="text-muted-foreground hover:text-primary transition-colors"
+                            >
+                              &bull; {condition}
+                            </Link>
+                          </li>
+                        );
+                      })}
                     </ul>
                   </div>
                 </div>

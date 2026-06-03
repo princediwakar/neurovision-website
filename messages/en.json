@@ -73,7 +73,8 @@
     "neuroVideosTitle": "Neurology Videos by Dr. Yuvraj Lahre",
     "eyeVideosTitle": "Ophthalmology Videos by Dr. Dibya Prabha",
     "viewAllNeuro": "View All Neurology Videos",
-    "viewAllEye": "View All Ophthalmology Videos"
+    "viewAllEye": "View All Ophthalmology Videos",
+    "learnMore": "Learn more →"
   },
   "doctors": {
     "label": "Our Specialists",
@@ -90,7 +91,8 @@
     "lahreTitle": "Neurologist",
     "prabhaTitle": "Ophthalmologist & Retina Specialist",
     "lahreBio": "Dr. Yuvraj Lahre is passionate about bringing advanced neurology care to Ranchi and surrounding areas. He believes in treating each patient with empathy and understanding, ensuring they receive the best possible care.",
-    "prabhaBio": "Dr. Dibya Prabha is dedicated to providing cutting-edge eye care to the people of Ranchi and nearby regions. She is known for her compassionate approach and commitment to patient well-being."
+    "prabhaBio": "Dr. Dibya Prabha is dedicated to providing cutting-edge eye care to the people of Ranchi and nearby regions. She is known for her compassionate approach and commitment to patient well-being.",
+    "viewFullProfile": "View full profile →"
   },
   "clinic": {
     "name": "Neurovision Clinic",
@@ -239,7 +241,28 @@
           ]
         }
       ],
-      "keyBenefits": "Key Benefits:"
+      "keyBenefits": "Key Benefits:",
+      "learnMore": "Learn more →",
+      "commonConditions": {
+        "heading": "Common Conditions We Treat",
+        "subtitle": "Expert diagnosis and treatment for a wide range of neurological conditions at Neurovision Clinic, Ranchi."
+      },
+      "meetOurSpecialists": {
+        "heading": "Meet Our Specialists",
+        "subtitle": "Our team is led by experienced, fellowship-trained specialists dedicated to providing the highest standard of neurological care."
+      },
+      "diagnosticTests": {
+        "heading": "Advanced Diagnostic Tests",
+        "subtitle": "We use state-of-the-art technology to accurately diagnose and monitor neurological conditions."
+      },
+      "stats": {
+        "patientsTreated": "10,000+",
+        "patientsTreatedLabel": "Patients Treated",
+        "experience": "15+",
+        "experienceLabel": "Years of Experience",
+        "successRate": "98%",
+        "successRateLabel": "Success Rate"
+      }
     },
     "ophthalmology": {
       "metaTitle": "Ophthalmology Department - Neurovision Clinic",
@@ -387,7 +410,32 @@
           ]
         }
       ],
-      "keyBenefits": "Key Benefits:"
+      "keyBenefits": "Key Benefits:",
+      "learnMore": "Learn more →",
+      "commonConditions": {
+        "heading": "Common Conditions We Treat",
+        "subtitle": "Expert diagnosis and treatment for a wide range of eye conditions at Neurovision Clinic, Ranchi."
+      },
+      "meetOurSpecialists": {
+        "heading": "Meet Our Specialists",
+        "subtitle": "Our team is led by experienced, fellowship-trained specialists dedicated to providing the highest standard of eye care."
+      },
+      "diagnosticTests": {
+        "heading": "Advanced Diagnostic Tests",
+        "subtitle": "We use state-of-the-art technology to accurately diagnose and monitor eye conditions."
+      },
+      "commonSymptoms": {
+        "heading": "Common Eye Symptoms",
+        "subtitle": "Expert evaluation and treatment for eye-related symptoms at Neurovision Clinic, Ranchi."
+      },
+      "stats": {
+        "patientsTreated": "10,000+",
+        "patientsTreatedLabel": "Patients Treated",
+        "experience": "15+",
+        "experienceLabel": "Years of Experience",
+        "successRate": "98%",
+        "successRateLabel": "Success Rate"
+      }
     },
     "privacy": {
       "metaTitle": "Privacy Policy - Neurovision Clinic",
@@ -639,7 +687,8 @@
         "Specializes in neurology, providing expert care for brain, spine, and nerve conditions.",
         "Specializes in ophthalmology, offering advanced care for eye and retina conditions."
       ],
-      "consultButton": "Consult with Us"
+      "consultButton": "Consult with Us",
+      "learnMore": "Learn more →"
     },
     "cta": {
       "heading": "Book Your Visit Today",

@@ -24,7 +24,16 @@
       "title": "NCS Test in Ranchi — Advanced Neurophysiology",
       "subtitle": "Precise electrophysiological assessment of your peripheral nerves with same-day reporting at Neurovision Clinic, Ranchi."
     },
-    "whatIsIt": "A Nerve Conduction Study (NCS), also called a Nerve Conduction Velocity (NCV) test, is a diagnostic procedure that measures how quickly and effectively electrical impulses travel along your peripheral nerves. During the test, small surface electrodes are placed on the skin overlying specific nerves, and a mild, brief electrical stimulus is delivered to activate the nerve. The resulting electrical response is recorded, and the speed (conduction velocity) and amplitude (signal strength) are calculated. These measurements help determine whether a nerve is functioning normally or has been damaged by compression, disease, or injury. NCS is often performed alongside electromyography (EMG) for a comprehensive neuromuscular assessment, though each test provides distinct and complementary information. At Neurovision Clinic in Ranchi, Dr. Yuvraj Lahre (DM Neurology, AIIMS, Gold Medalist) personally oversees all NCS studies using modern digital equipment that ensures high accuracy and patient comfort. The test typically takes 30 to 60 minutes depending on how many nerves are studied, and results are available the same day.",
+    "whatIsIt": [
+      {
+        "type": "paragraphs",
+        "items": [
+          "A Nerve Conduction Study (NCS), also called a Nerve Conduction Velocity (NCV) test, is a diagnostic procedure that measures how quickly and effectively electrical impulses travel along your peripheral nerves. During the test, small surface electrodes are placed on the skin overlying specific nerves, and a mild, brief electrical stimulus is delivered to activate the nerve. The resulting electrical response is recorded, and the speed (conduction velocity) and amplitude (signal strength) are calculated.",
+          "These measurements help determine whether a nerve is functioning normally or has been damaged by compression, disease, or injury. NCS is often performed alongside electromyography (EMG) for a comprehensive neuromuscular assessment, though each test provides distinct and complementary information. At Neurovision Clinic in Ranchi, Dr.",
+          "Yuvraj Lahre (DM Neurology, AIIMS, Gold Medalist) personally oversees all NCS studies using modern digital equipment that ensures high accuracy and patient comfort. The test typically takes 30 to 60 minutes depending on how many nerves are studied, and results are available the same day."
+        ]
+      }
+    ],
     "whyItIsDone": [
       "To diagnose carpal tunnel syndrome by measuring median nerve conduction across the wrist, where slowing indicates compression.",
       "To evaluate peripheral neuropathy — including diabetic neuropathy, alcoholic neuropathy, and chemotherapy-induced neuropathy — by detecting reduced conduction velocity and amplitude.",
@@ -129,7 +138,16 @@
       "title": "VEP Test in Ranchi — Visual Pathway Assessment",
       "subtitle": "Advanced electrophysiological testing of the optic nerve and visual brain pathways at Neurovision Clinic, Ranchi."
     },
-    "whatIsIt": "A Visual Evoked Potential (VEP) test is a non-invasive electrophysiological procedure that measures the electrical activity generated in the visual cortex of the brain in response to visual stimuli. During the test, the patient sits in front of a screen displaying a checkerboard pattern that alternates at a fixed frequency, while small recording electrodes placed on the scalp over the occipital region detect the brain's response. The time it takes for the visual signal to travel from the retina, through the optic nerve, optic chiasm, and optic tract, to reach the visual cortex is recorded as the P100 latency — the key measurement in standard pattern-reversal VEP. A delayed P100 latency indicates demyelination or conduction block somewhere along the visual pathway, most classically in optic neuritis. Though the test involves visual stimulation, it is fundamentally a neurophysiological investigation of brain function rather than an eye examination. At Neurovision Clinic in Ranchi, Dr. Yuvraj Lahre (DM Neurology, AIIMS, Gold Medalist) interprets all VEP tracings, correlating the electrophysiological findings with the patient's clinical presentation and neuroimaging results. The test takes approximately 30 to 45 minutes, is entirely painless, and does not require any injections or radiation exposure.",
+    "whatIsIt": [
+      {
+        "type": "paragraphs",
+        "items": [
+          "A Visual Evoked Potential (VEP) test is a non-invasive electrophysiological procedure that measures the electrical activity generated in the visual cortex of the brain in response to visual stimuli. During the test, the patient sits in front of a screen displaying a checkerboard pattern that alternates at a fixed frequency, while small recording electrodes placed on the scalp over the occipital region detect the brain's response. The time it takes for the visual signal to travel from the retina, through the optic nerve, optic chiasm, and optic tract, to reach the visual cortex is recorded as the P100 latency — the key measurement in standard pattern-reversal VEP.",
+          "A delayed P100 latency indicates demyelination or conduction block somewhere along the visual pathway, most classically in optic neuritis. Though the test involves visual stimulation, it is fundamentally a neurophysiological investigation of brain function rather than an eye examination. At Neurovision Clinic in Ranchi, Dr.",
+          "Yuvraj Lahre (DM Neurology, AIIMS, Gold Medalist) interprets all VEP tracings, correlating the electrophysiological findings with the patient's clinical presentation and neuroimaging results. The test takes approximately 30 to 45 minutes, is entirely painless, and does not require any injections or radiation exposure."
+        ]
+      }
+    ],
     "whyItIsDone": [
       "To confirm the diagnosis of optic neuritis when a patient presents with acute or subacute painful vision loss, especially in young adults where multiple sclerosis is a concern.",
       "To detect subclinical lesions in the optic pathway in patients with known or suspected multiple sclerosis, as VEP can reveal demyelination even before symptoms or MRI changes appear in the optic nerves.",
@@ -205,7 +223,7 @@
       "eeg-test-in-ranchi",
       "mri-scan-in-ranchi",
       "numbness-tingling-treatment-in-ranchi",
-      "headache-treatment-in-ranchi",
+      "headache-specialist-in-ranchi",
       "dr-yuvraj-lahre-neurologist-ranchi"
     ]
   }

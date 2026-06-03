@@ -1016,7 +1016,7 @@
     "relatedPages": [
       "neurologist-in-ranchi",
       "nerve-specialist-in-ranchi",
-      "spine-treatment-in-ranchi",
+      "mri-scan-in-ranchi",
       "back-pain-specialist-in-ranchi",
       "neuropathy-treatment-in-ranchi",
       "numbness-tingling-treatment-in-ranchi"
@@ -1348,6 +1348,1469 @@
       "Comprehensive neurology services — from headache management to complex movement disorder care",
       "Evidence-based, protocol-driven treatments personalized to each patient's needs",
       "Affordable care model making advanced neurology accessible to patients from all backgrounds"
+    ]
+  },
+  {
+    "slug": "eye-specialist-in-ranchi",
+    "category": "specialist",
+    "title": "Eye Specialist in Ranchi",
+    "metaTitle": "Eye Specialist in Ranchi | Dr. Dibya Prabha | Neurovision Clinic",
+    "metaDescription": "Looking for the best eye specialist in Ranchi? Dr. Dibya Prabha (MS Ophthalmology, FICO, Retina Fellow — LVP Eye Institute) at Neurovision Clinic provides expert eye care, cataract surgery, and retinal treatments. 5000+ successful surgeries. Book your consultation — call +91 99557 07207.",
+    "keywords": [
+      "eye specialist in Ranchi",
+      "best eye specialist Ranchi",
+      "eye specialist near me Ranchi",
+      "eye doctor Ranchi",
+      "eye surgeon Ranchi",
+      "top eye specialist Jharkhand",
+      "eye clinic Ranchi"
+    ],
+    "hero": {
+      "label": "Book Your Consultation",
+      "title": "Eye Specialist in Ranchi",
+      "subtitle": "Dr. Dibya Prabha — Fellowship-trained Retina Specialist with 5000+ successful surgeries. Advanced eye care at Neurovision Clinic, Ranchi. New patients seen within 24 hours. Call +91 99557 07207 to book."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best eye specialist in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is one of the most qualified eye specialists in Ranchi. She holds an MS in Ophthalmology from RIMS Ranchi, is a Fellow of the International Council of Ophthalmology (FICO), and completed advanced Retina & Vitreous fellowship training at LVP Eye Institute, Hyderabad — one of India's top eye hospitals. With over 5,000 successful eye surgeries, she is the trusted choice for patients across Jharkhand."
+      },
+      {
+        "question": "How do I book an appointment with an eye specialist in Ranchi?",
+        "answer": "Booking is simple. Call Neurovision Clinic at +91 99557 07207 or click the WhatsApp button on this page. Appointments are available Monday to Saturday, 9 AM to 8 PM. Most new patients are seen within 24 hours. Walk-in consultations are also welcome."
+      },
+      {
+        "question": "How much does an eye specialist consultation cost in Ranchi?",
+        "answer": "At Neurovision Clinic, the consultation fee for Dr. Dibya Prabha is Rs. 500 — significantly more affordable than comparable specialists in metropolitan cities, with no compromise on quality. Surgical procedure costs are discussed transparently during your consultation."
+      },
+      {
+        "question": "What conditions does the eye specialist treat at Neurovision Clinic?",
+        "answer": "Dr. Dibya Prabha treats all eye conditions: cataracts, glaucoma, diabetic retinopathy, retinal detachment, macular degeneration, refractive errors, eye infections, dry eye, squint, corneal ulcers, and ocular tumors. She performs cataract surgery, retinal laser, intravitreal injections, and complex vitreoretinal surgeries."
+      },
+      {
+        "question": "Does the eye specialist in Ranchi offer surgery, or only consultations?",
+        "answer": "Dr. Dibya Prabha is a surgical ophthalmologist who performs the full range of eye surgeries including advanced cataract surgery (phacoemulsification with premium IOLs), retinal detachment repair, vitrectomy, glaucoma surgery, and laser procedures. Both consultation and surgical care are provided under one roof."
+      }
+    ],
+    "relatedPages": [
+      "eye-doctor-in-ranchi",
+      "best-eye-doctor-in-ranchi",
+      "ophthalmologist-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "cataract-surgery-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "eye-hospital-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Eye Specialist",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful eye surgeries performed"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Cataract",
+        "description": "Advanced micro-incision cataract surgery with premium IOL options. 5000+ procedures performed with excellent outcomes.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Glaucoma",
+        "description": "Comprehensive glaucoma care from early detection to advanced treatment including medications, laser, and surgery.",
+        "slug": "glaucoma-treatment-in-ranchi"
+      },
+      {
+        "name": "Diabetic Retinopathy",
+        "description": "Specialized retinal care for diabetic patients. Laser, anti-VEGF injections, and surgical management available.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Emergency retinal surgery to reattach the retina and preserve vision. Prompt treatment available.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Macular Degeneration",
+        "description": "Management of age-related macular degeneration with anti-VEGF therapy and regular monitoring.",
+        "slug": "macular-degeneration-treatment-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Comprehensive Eye Examination",
+        "description": "Complete eye health evaluation with advanced diagnostics including slit-lamp exam, dilation, and retinal imaging.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Cataract Surgery",
+        "description": "Modern phacoemulsification with premium foldable IOL options. Quick recovery, minimal discomfort.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Retinal Laser & Injections",
+        "description": "Anti-VEGF/steroid injections and precision laser for diabetic retinopathy, macular edema, and retinal conditions.",
+        "icon": "Target"
+      },
+      {
+        "name": "Vitreoretinal Surgery",
+        "description": "Advanced surgical repair for retinal detachment, macular hole, vitreous hemorrhage, and epiretinal membrane.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "OCT & OCTA Imaging",
+        "description": "High-resolution retinal imaging for micron-level diagnosis — technology typically found only in metropolitan eye centers.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Emergency Eye Care",
+        "description": "Prompt evaluation and treatment for acute eye injuries, sudden vision loss, and eye infections.",
+        "icon": "AlertCircle"
+      }
+    ],
+    "specialistIntro": "When you search for an eye specialist in Ranchi, you're looking for someone who can solve your vision problem — not just diagnose it. Dr. Dibya Prabha at Neurovision Clinic is a surgical ophthalmologist and retina specialist with 5,000+ successful eye surgeries. Her credentials — MS Ophthalmology from RIMS Ranchi, international FICO certification, and advanced Retina & Vitreous fellowship from LVP Eye Institute Hyderabad — place her among the most qualified eye specialists in eastern India. Whether you need cataract surgery, retinal treatment, or simply want to know what's causing your eye discomfort, you'll receive a precise diagnosis and a clear treatment plan. New patients are typically seen within 24 hours.",
+    "whyChooseUs": [
+      "5000+ successful eye surgeries — proven expertise you can trust",
+      "Fellowship-trained Retina Specialist — one of the few in Ranchi with advanced vitreoretinal training from LVP Eye Institute, Hyderabad",
+      "FICO certified — internationally recognized ophthalmology qualification meeting UK standards",
+      "Advanced diagnostic technology (OCT, OCTA, Fundus Photography) available on-site for same-day diagnosis",
+      "Complete surgical care under one roof — cataract, retinal, glaucoma, and laser procedures",
+      "Affordable consultation at Rs. 500 with transparent surgical pricing — no hidden costs"
+    ]
+  },
+  {
+    "slug": "cataract-surgeon-in-ranchi",
+    "category": "specialist",
+    "title": "Cataract Surgeon in Ranchi",
+    "metaTitle": "Cataract Surgeon in Ranchi | 5000+ Surgeries | Dr. Dibya Prabha",
+    "metaDescription": "Need cataract surgery in Ranchi? Dr. Dibya Prabha at Neurovision Clinic has performed 5000+ successful cataract surgeries using advanced phacoemulsification with premium IOLs. Safe, stitchless procedure with rapid recovery. Call +91 99557 07207 to book your pre-surgical evaluation.",
+    "keywords": [
+      "cataract surgeon in Ranchi",
+      "cataract surgery Ranchi",
+      "best cataract surgeon Ranchi",
+      "cataract operation Ranchi",
+      "motiyabind surgeon Ranchi",
+      "phaco surgeon Ranchi",
+      "cataract eye surgery Ranchi"
+    ],
+    "hero": {
+      "label": "5000+ Surgeries Performed",
+      "title": "Cataract Surgeon in Ranchi",
+      "subtitle": "Dr. Dibya Prabha — Fellowship-trained ophthalmologist with 5,000+ successful cataract procedures. Advanced stitchless micro-incision surgery with premium lens implants at Neurovision Clinic, Ranchi. Call +91 99557 07207 to schedule your cataract evaluation."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best cataract surgeon in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is one of Ranchi's most experienced cataract surgeons, having performed over 5,000 successful cataract procedures. Her training includes MS Ophthalmology from RIMS Ranchi, international FICO certification, and advanced Retina & Vitreous fellowship from LVP Eye Institute Hyderabad. This combination of high surgical volume and elite training ensures the best possible outcomes."
+      },
+      {
+        "question": "What type of cataract surgery does the surgeon perform?",
+        "answer": "Dr. Dibya Prabha performs modern phacoemulsification (stitchless micro-incision cataract surgery) with premium intraocular lens (IOL) options including monofocal, multifocal, and toric lenses. The procedure typically takes 15–20 minutes, is performed under topical anesthesia (eye drops), and most patients resume normal activities within 2–3 days."
+      },
+      {
+        "question": "How much does cataract surgery cost in Ranchi?",
+        "answer": "Cataract surgery cost depends on the type of IOL lens chosen and your specific eye condition. At Neurovision Clinic, we offer transparent pricing with options across different budgets. An exact quote is provided during your pre-surgical evaluation. Call +91 99557 07207 for a consultation."
+      },
+      {
+        "question": "Is cataract surgery safe? What is the recovery time?",
+        "answer": "Cataract surgery is one of the safest and most commonly performed surgeries worldwide with a success rate exceeding 98%. Dr. Dibya Prabha uses advanced micro-incision techniques that minimize discomfort and speed recovery. Most patients notice vision improvement within 24 hours and can resume daily activities within 2–3 days. Full healing takes about 4–6 weeks."
+      },
+      {
+        "question": "How do I know if I need cataract surgery?",
+        "answer": "You may need cataract surgery if you experience blurry or cloudy vision, difficulty seeing at night, sensitivity to light and glare, fading colors, or frequent changes in your glasses prescription. The only way to know for sure is a comprehensive eye examination. Book a cataract evaluation at Neurovision Clinic by calling +91 99557 07207."
+      }
+    ],
+    "relatedPages": [
+      "eye-specialist-in-ranchi",
+      "eye-doctor-in-ranchi",
+      "best-eye-doctor-in-ranchi",
+      "ophthalmologist-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "eye-hospital-in-ranchi",
+      "retina-specialist-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Cataract Surgeon",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful cataract surgeries performed"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Age-Related Cataract",
+        "description": "The most common type — clouding of the natural lens with age. Treated with micro-incision phacoemulsification and premium IOL implantation.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Diabetic Cataract",
+        "description": "Earlier-onset cataract in diabetic patients. Combined management addressing both the cataract and underlying diabetic eye disease.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Traumatic Cataract",
+        "description": "Cataract resulting from eye injury. Expert surgical management considering the full extent of ocular trauma.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Secondary Cataract (PCO)",
+        "description": "Post-cataract surgery lens capsule clouding. Treated with quick, painless YAG laser capsulotomy in-clinic.",
+        "slug": "cataract-surgery-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Cataract Evaluation",
+        "description": "Complete pre-surgical assessment including biometry, corneal topography, and retinal evaluation for precise IOL power calculation.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Phacoemulsification",
+        "description": "Stitchless micro-incision cataract removal using advanced phaco technology. 15–20 minute procedure with topical anesthesia.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Premium IOL Options",
+        "description": "Monofocal, multifocal, and toric lens implants tailored to your lifestyle needs — from basic vision restoration to glasses-free near and distance vision.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Post-Operative Care",
+        "description": "Scheduled follow-ups at day 1, week 1, and month 1 post-surgery to ensure optimal healing and vision outcomes.",
+        "icon": "Clipboard"
+      }
+    ],
+    "specialistIntro": "Cataract surgery is the most commonly performed surgery worldwide — and also the one where surgeon skill matters most. Dr. Dibya Prabha at Neurovision Clinic has performed over 5,000 cataract procedures, making her one of the most experienced cataract surgeons in Ranchi. Her approach combines advanced phacoemulsification technology with meticulous surgical technique developed through training at RIMS Ranchi and LVP Eye Institute Hyderabad. Every cataract surgery at Neurovision Clinic begins with a thorough pre-operative evaluation — precise eye measurements, a detailed retinal health check, and a conversation about your vision goals — so your surgery is planned specifically for your eyes and your life.",
+    "whyChooseUs": [
+      "5000+ successful cataract surgeries — high-volume experience with proven outcomes",
+      "Advanced stitchless phacoemulsification — smaller incision, faster recovery, minimal discomfort",
+      "Premium IOL options (monofocal, multifocal, toric) to match your vision needs and lifestyle",
+      "Complete pre-operative workup with biometry and retinal evaluation for precise surgical planning",
+      "Structured post-operative care at day 1, week 1, and month 1 — we don't disappear after surgery",
+      "Affordable pricing with transparent cost breakdown — no surprises, no hidden charges"
+    ]
+  },
+  {
+    "slug": "retina-doctor-in-ranchi",
+    "category": "specialist",
+    "title": "Retina Doctor in Ranchi",
+    "metaTitle": "Retina Doctor in Ranchi | Dr. Dibya Prabha, Retina Specialist | Neurovision",
+    "metaDescription": "Looking for a retina doctor in Ranchi? Dr. Dibya Prabha is a fellowship-trained retina specialist (LVP Eye Institute, Hyderabad) at Neurovision Clinic. Expert care for diabetic retinopathy, retinal detachment, macular degeneration, and all retinal conditions. Advanced diagnostics and treatment including injections, laser, and vitreoretinal surgery. Call +91 99557 07207.",
+    "keywords": [
+      "retina doctor in Ranchi",
+      "retina specialist Ranchi",
+      "retinal surgeon Ranchi",
+      "vitreoretinal surgeon Ranchi",
+      "diabetic retinopathy doctor Ranchi",
+      "retinal detachment surgery Ranchi",
+      "retina clinic Ranchi"
+    ],
+    "hero": {
+      "label": "Retina Specialist — Same-Week Appointments",
+      "title": "Retina Doctor in Ranchi",
+      "subtitle": "Dr. Dibya Prabha — one of the few fellowship-trained retina specialists in Ranchi. Advanced retinal care at Neurovision Clinic: injections, laser, and vitreoretinal surgery for all retinal and vitreous conditions. Call +91 99557 07207 to book."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best retina doctor in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is one of the few fellowship-trained retina specialists practicing in Ranchi. She completed her advanced Retina & Vitreous fellowship at LVP Eye Institute, Hyderabad — one of India's premier eye hospitals. With MS Ophthalmology from RIMS Ranchi and international FICO certification, she provides specialized retinal care including injections, laser, and complex vitreoretinal surgery."
+      },
+      {
+        "question": "When should I see a retina doctor?",
+        "answer": "See a retina doctor immediately if you experience: sudden floaters or flashes of light, a curtain-like shadow over your vision, distorted or wavy straight lines, sudden vision loss or blurring, or if you have diabetes and have not had a recent retinal exam. These can indicate serious retinal conditions requiring urgent specialist care."
+      },
+      {
+        "question": "What retinal treatments are available at Neurovision Clinic?",
+        "answer": "Dr. Dibya Prabha provides the full spectrum of retinal care: intravitreal injections (anti-VEGF and steroids) for macular degeneration and diabetic macular edema, retinal laser photocoagulation for diabetic retinopathy, and vitreoretinal surgery for retinal detachment, macular hole, vitreous hemorrhage, and epiretinal membrane. Advanced OCT and OCTA imaging is available on-site for precise diagnosis and monitoring."
+      },
+      {
+        "question": "Is retinal treatment painful?",
+        "answer": "Most retinal treatments are well-tolerated. Intravitreal injections involve a quick, brief sensation with numbing drops used to minimize discomfort. Retinal laser is typically painless. Vitreoretinal surgery is performed under local or general anesthesia. Dr. Dibya Prabha ensures your comfort throughout every procedure."
+      },
+      {
+        "question": "How much does retinal treatment cost in Ranchi?",
+        "answer": "The cost depends on the specific condition and treatment required. A retina consultation with Dr. Dibya Prabha is Rs. 500. Diagnostic OCT imaging and treatment costs are discussed transparently during your evaluation. For urgent retinal conditions, we prioritize getting you treated — call +91 99557 07207."
+      }
+    ],
+    "relatedPages": [
+      "retina-specialist-in-ranchi",
+      "eye-specialist-in-ranchi",
+      "eye-doctor-in-ranchi",
+      "ophthalmologist-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "retinal-detachment-surgery-in-ranchi",
+      "macular-degeneration-treatment-in-ranchi",
+      "macular-hole-surgery-in-ranchi",
+      "retinal-laser-treatment-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Retina Doctor",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "One of the few fellowship-trained retina specialists in Ranchi"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Diabetic Retinopathy",
+        "description": "Retinal damage from diabetes — the leading cause of blindness in working-age adults. Treated with laser, anti-VEGF injections, and vitrectomy.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Separation of retina from underlying tissue — a surgical emergency. Prompt repair with scleral buckle, vitrectomy, or pneumatic retinopexy.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Macular Degeneration (ARMD)",
+        "description": "Deterioration of central vision with age. Managed with anti-VEGF injections (ranibizumab, bevacizumab, aflibercept) and monitoring.",
+        "slug": "macular-degeneration-treatment-in-ranchi"
+      },
+      {
+        "name": "Macular Hole",
+        "description": "A small break in the central retina causing distorted vision. Treated surgically with vitrectomy and gas tamponade.",
+        "slug": "macular-hole-surgery-in-ranchi"
+      },
+      {
+        "name": "Vitreous Hemorrhage",
+        "description": "Bleeding into the vitreous gel causing sudden vision loss. Managed medically or surgically depending on severity.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Intravitreal Injections",
+        "description": "Anti-VEGF (ranibizumab, bevacizumab, aflibercept) and steroid injections for macular degeneration, diabetic macular edema, and retinal vein occlusion.",
+        "icon": "Syringe"
+      },
+      {
+        "name": "Retinal Laser Photocoagulation",
+        "description": "Focal, grid, and pan-retinal laser for diabetic retinopathy, retinal tears, and vascular conditions.",
+        "icon": "Target"
+      },
+      {
+        "name": "Vitrectomy Surgery",
+        "description": "Microsurgical vitreous removal for retinal detachment, macular hole, epiretinal membrane, and vitreous hemorrhage.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "OCT & OCTA Diagnostics",
+        "description": "High-resolution cross-sectional and angiographic retinal imaging for precise diagnosis and treatment monitoring.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Fundus Photography",
+        "description": "Wide-field color retinal imaging for documentation, monitoring, and patient education.",
+        "icon": "Camera"
+      }
+    ],
+    "specialistIntro": "The retina is the thin layer of light-sensitive tissue lining the back of your eye — it's what actually captures light and sends vision signals to your brain. When something goes wrong with the retina, you need a retina specialist, not a general eye doctor. Dr. Dibya Prabha at Neurovision Clinic is one of the few fellowship-trained retina doctors in Ranchi. After completing her MS Ophthalmology at RIMS Ranchi and earning international FICO certification, she pursued an advanced Retina & Vitreous fellowship at LVP Eye Institute Hyderabad — one of India's foremost centers for retinal care. This specialized training means she can handle the full spectrum of retinal disease: medical management with injections and laser, and complex vitreoretinal surgery — all under one roof.",
+    "whyChooseUs": [
+      "One of the few fellowship-trained retina specialists in Ranchi — specialized expertise most clinics cannot offer",
+      "Retina & Vitreous Fellowship from LVP Eye Institute, Hyderabad — training at one of India's top retinal surgery centers",
+      "Complete retinal care: anti-VEGF injections, retinal laser, and vitreoretinal surgery — all at one location",
+      "On-site OCT and OCTA imaging for same-day diagnosis — no waiting for reports from outside labs",
+      "Emergency retinal care for detachment and acute vision loss — prompt treatment can save your sight",
+      "Transparent, affordable pricing with a focus on getting you treated, not on selling unnecessary procedures"
+    ]
+  },
+  {
+    "slug": "best-ophthalmologist-in-jharkhand",
+    "category": "specialist",
+    "title": "Best Ophthalmologist in Jharkhand",
+    "metaTitle": "Best Ophthalmologist in Jharkhand | Dr. Dibya Prabha | Neurovision",
+    "metaDescription": "Looking for the best ophthalmologist in Jharkhand? Dr. Dibya Prabha (MS Ophthalmology, FICO, Retina Fellow — LVP Eye Institute) at Neurovision Clinic Ranchi is among Jharkhand's most qualified eye surgeons. 5000+ successful surgeries. Advanced cataract, retina, and glaucoma care. Patients visit from Ranchi, Jamshedpur, Dhanbad, Bokaro, and across Jharkhand. Call +91 99557 07207.",
+    "keywords": [
+      "best ophthalmologist in Jharkhand",
+      "top ophthalmologist Jharkhand",
+      "best eye surgeon Jharkhand",
+      "best eye doctor Jharkhand",
+      "top eye specialist Jharkhand",
+      "ophthalmologist Jharkhand",
+      "eye surgeon Jharkhand"
+    ],
+    "hero": {
+      "label": "Jharkhand's Trusted Eye Surgeon",
+      "title": "Best Ophthalmologist in Jharkhand",
+      "subtitle": "Dr. Dibya Prabha — MS Ophthalmology (RIMS), FICO (UK), Retina & Vitreous Fellow (LVP Eye Institute). 5000+ successful surgeries. Serving patients from Ranchi, Jamshedpur, Dhanbad, Bokaro, and across Jharkhand. Call +91 99557 07207 to book your consultation at Neurovision Clinic."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best ophthalmologist in Jharkhand?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic in Ranchi is among the most qualified ophthalmologists in Jharkhand. Her credentials — MS Ophthalmology from RIMS Ranchi, international FICO certification (UK), and advanced Retina & Vitreous fellowship from LVP Eye Institute Hyderabad — represent the highest level of eye care training available in the state. With over 5,000 successful surgeries, she is trusted by patients from Ranchi, Jamshedpur, Dhanbad, Bokaro, and across Jharkhand."
+      },
+      {
+        "question": "Why should I travel to Ranchi for eye treatment at Neurovision Clinic?",
+        "answer": "Dr. Dibya Prabha's combination of fellowship training in retina surgery and high-volume surgical experience is not commonly available in Jharkhand. Neurovision Clinic is equipped with advanced diagnostic technology (OCT, OCTA, Fundus Photography) typically found only in metropolitan eye centers. Patients travel from Jamshedpur, Dhanbad, Bokaro, Hazaribagh, and other Jharkhand cities because they receive specialized care at affordable rates — consultation fee is just Rs. 500."
+      },
+      {
+        "question": "What eye surgeries does the best ophthalmologist in Jharkhand perform?",
+        "answer": "Dr. Dibya Prabha performs the full range of eye surgeries: cataract surgery (phacoemulsification with premium IOLs), retinal detachment repair, vitrectomy, glaucoma surgery, retinal laser, and intravitreal injections. She has performed over 5,000 successful eye surgeries and manages even complex cases referred by other eye doctors in Jharkhand."
+      },
+      {
+        "question": "How do I book an appointment with the best ophthalmologist in Jharkhand?",
+        "answer": "Call Neurovision Clinic at +91 99557 07207 or click the WhatsApp button on our website. We see patients Monday to Saturday, 9 AM to 8 PM. If you're traveling from another city in Jharkhand, let our staff know — we will try to accommodate your schedule and minimize waiting time."
+      },
+      {
+        "question": "Does Neurovision Clinic accept patients from outside Jharkhand?",
+        "answer": "Yes. In addition to patients from across Jharkhand (Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, Deoghar, Giridih), Neurovision Clinic regularly sees patients from Bihar, West Bengal, Chhattisgarh, and Odisha. We are conveniently located in Ranchi with good connectivity by road and rail."
+      }
+    ],
+    "relatedPages": [
+      "eye-specialist-in-ranchi",
+      "cataract-surgeon-in-ranchi",
+      "retina-doctor-in-ranchi",
+      "eye-doctor-in-ranchi",
+      "best-eye-doctor-in-ranchi",
+      "ophthalmologist-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "eye-hospital-in-ranchi",
+      "eye-hospital-in-jharkhand"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Ophthalmologist",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful eye surgeries performed",
+      "Trusted by patients across Jharkhand, Bihar, West Bengal, and Chhattisgarh"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Cataract",
+        "description": "Advanced cataract surgery with premium lens implants. 5000+ procedures with excellent visual outcomes.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Diabetic Retinopathy",
+        "description": "Comprehensive retinal care for diabetic patients — laser, injections, and vitrectomy surgery.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Glaucoma",
+        "description": "Complete glaucoma management from early detection to advanced surgical intervention.",
+        "slug": "glaucoma-treatment-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Emergency surgical repair with modern techniques to reattach the retina and preserve sight.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Macular Degeneration",
+        "description": "ARMD management with anti-VEGF injections, monitoring, and low-vision guidance.",
+        "slug": "macular-degeneration-treatment-in-ranchi"
+      },
+      {
+        "name": "Complex Eye Conditions",
+        "description": "Referral-level care for challenging cases including ocular tumors, severe infections, and multi-condition eye disease.",
+        "slug": "ocular-oncology-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Advanced Cataract Surgery",
+        "description": "Stitchless micro-incision phacoemulsification with premium IOLs — monofocal, multifocal, and toric options.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Vitreoretinal Surgery",
+        "description": "Complex retinal and vitreous procedures including retinal detachment repair, vitrectomy, and macular surgery.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Retinal Laser & Injections",
+        "description": "Anti-VEGF therapy and precision laser for diabetic retinopathy, macular edema, and retinal vascular diseases.",
+        "icon": "Target"
+      },
+      {
+        "name": "Glaucoma Surgery",
+        "description": "Trabeculectomy, laser trabeculoplasty, and MIGS procedures for glaucoma management.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Comprehensive Eye Exam",
+        "description": "Full eye health evaluation with OCT, OCTA, Fundus Photography, and Visual Field Testing on-site.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Emergency Eye Care",
+        "description": "Prompt treatment for acute eye conditions — injuries, sudden vision loss, infections, and retinal emergencies.",
+        "icon": "AlertCircle"
+      }
+    ],
+    "specialistIntro": "When you search for the best ophthalmologist in Jharkhand, you are not looking for an ordinary eye doctor. You're looking for the specialist other doctors refer to. Dr. Dibya Prabha at Neurovision Clinic in Ranchi is that ophthalmologist. With MS Ophthalmology from RIMS Ranchi, international FICO certification, and an advanced Retina & Vitreous fellowship from LVP Eye Institute Hyderabad, her training represents the highest level of ophthalmology expertise available in Jharkhand. She has performed over 5,000 successful eye surgeries — from routine cataract procedures to complex vitreoretinal operations that most eye surgeons in the state do not perform. Patients come to her from Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, and across Jharkhand, as well as from neighboring states. Her practice is built on a simple principle: every patient deserves the same standard of care available at India's best eye institutes — delivered with warmth, clarity, and respect.",
+    "whyChooseUs": [
+      "Among Jharkhand's most qualified ophthalmologists: MS Ophthalmology (RIMS), FICO (UK), Retina Fellow (LVP Eye Institute)",
+      "5000+ successful eye surgeries — high-volume experience across cataract, retina, and glaucoma procedures",
+      "One of the few fellowship-trained retina specialists in Jharkhand — expertise most eye clinics in the state cannot match",
+      "Advanced diagnostic technology on-site (OCT, OCTA, Fundus Photography, Visual Field Testing) — no need to visit multiple labs",
+      "Patients come from across Jharkhand and neighboring states, reflecting the trust in Dr. Prabha's care",
+      "Affordable, transparent pricing: consultation at Rs. 500, surgical costs discussed clearly upfront — no hidden charges"
+    ]
+  },
+  {
+    "slug": "best-neurologist-in-jharkhand",
+    "category": "specialist",
+    "title": "Best Neurologist in Jharkhand",
+    "metaTitle": "Best Neurologist in Jharkhand | Dr. Yuvraj Lahre, DM Neurology AIIMS | Neurovision",
+    "metaDescription": "Looking for the best neurologist in Jharkhand? Dr. Yuvraj Lahre (DM Neurology, AIIMS Bhubaneswar, Gold Medalist) at Neurovision Clinic Ranchi is among Jharkhand's most qualified neurology specialists. Expert care for migraines, epilepsy, stroke, Parkinson's, and all brain, nerve, and spine conditions. Patients visit from Ranchi, Jamshedpur, Dhanbad, Bokaro, and across Jharkhand. Call +91 99557 07207.",
+    "keywords": [
+      "best neurologist in Jharkhand",
+      "top neurologist Jharkhand",
+      "best neuro doctor Jharkhand",
+      "best brain specialist Jharkhand",
+      "neurologist Jharkhand",
+      "DM neurologist Jharkhand",
+      "AIIMS neurologist Jharkhand"
+    ],
+    "hero": {
+      "label": "Jharkhand's Trusted Neurologist",
+      "title": "Best Neurologist in Jharkhand",
+      "subtitle": "Dr. Yuvraj Lahre — DM Neurology (AIIMS Bhubaneswar), Gold Medalist, providing world-class brain and nerve care at Neurovision Clinic, Ranchi. Serving patients from Ranchi, Jamshedpur, Dhanbad, Bokaro, and across Jharkhand. Call +91 99557 07207 to book your consultation."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best neurologist in Jharkhand?",
+        "answer": "Dr. Yuvraj Lahre at Neurovision Clinic in Ranchi is among the most qualified neurologists in Jharkhand. His credentials — MBBS from GMC Nagpur, MD Medicine from RIMS Ranchi (Gold Medalist), and DM Neurology from AIIMS Bhubaneswar — represent the highest level of neurology training available in the state. He is one of the few DM Neurology-qualified specialists practicing in Jharkhand, and patients come to him from Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, and across the state."
+      },
+      {
+        "question": "Why should I travel to Ranchi for neurology treatment at Neurovision Clinic?",
+        "answer": "Dr. Yuvraj Lahre's combination of DM Neurology from AIIMS Bhubaneswar (India's premier neurology training center) and a Gold Medal in MD Medicine is not commonly available in Jharkhand. Neurovision Clinic is equipped with on-site EEG and nerve conduction study facilities for same-day diagnosis. Patients travel from Jamshedpur, Dhanbad, Bokaro, Hazaribagh, and other Jharkhand cities because they receive specialized care at affordable rates — consultation fee is just Rs. 500."
+      },
+      {
+        "question": "What neurological conditions does the best neurologist in Jharkhand treat?",
+        "answer": "Dr. Yuvraj Lahre treats all major neurological conditions: migraines and chronic headaches, epilepsy and seizures, stroke (acute management and rehabilitation), Parkinson's disease and movement disorders, peripheral neuropathy and nerve disorders, spine conditions with nerve involvement, dementia and memory disorders, vertigo and balance disorders, and neuromuscular conditions. He provides both initial diagnosis and long-term disease management."
+      },
+      {
+        "question": "How do I book an appointment with the best neurologist in Jharkhand?",
+        "answer": "Call Neurovision Clinic at +91 99557 07207 or click the WhatsApp button on our website. We see patients Monday to Saturday, 9 AM to 8 PM. If you're traveling from another city in Jharkhand, let our staff know — we will try to accommodate your schedule and minimize waiting time."
+      },
+      {
+        "question": "Does Neurovision Clinic accept patients from outside Jharkhand?",
+        "answer": "Yes. In addition to patients from across Jharkhand (Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, Deoghar, Giridih), Neurovision Clinic regularly sees patients from Bihar, West Bengal, Chhattisgarh, and Odisha. We are conveniently located in Ranchi with good connectivity by road and rail."
+      }
+    ],
+    "relatedPages": [
+      "neurologist-in-ranchi",
+      "best-neurologist-in-ranchi",
+      "brain-doctor-in-ranchi",
+      "neurology-hospital-in-ranchi",
+      "nerve-specialist-in-ranchi",
+      "spine-doctor-in-ranchi",
+      "migraine-treatment-in-ranchi",
+      "epilepsy-treatment-in-ranchi",
+      "stroke-rehabilitation-in-ranchi"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "Physician",
+    "specialistType": "Neurologist",
+    "doctorName": "Dr. Yuvraj Lahre",
+    "doctorImage": "/_static/illustrations/yuvraj.jpeg",
+    "doctorQualifications": [
+      "MBBS from GMC Nagpur",
+      "MD Medicine from RIMS Ranchi (Gold Medalist)",
+      "DM Neurology from AIIMS Bhubaneswar",
+      "One of the few DM Neurology-qualified neurologists in Jharkhand",
+      "Trusted by patients across Jharkhand, Bihar, West Bengal, and Chhattisgarh"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Migraine & Headaches",
+        "description": "Advanced management of chronic migraines and all headache disorders with preventive and acute treatment strategies.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Epilepsy & Seizures",
+        "description": "Expert epilepsy diagnosis with on-site EEG, medication optimization, and long-term seizure management.",
+        "slug": "epilepsy-treatment-in-ranchi"
+      },
+      {
+        "name": "Stroke",
+        "description": "Acute stroke management and comprehensive rehabilitation to maximize recovery and prevent recurrence.",
+        "slug": "stroke-rehabilitation-in-ranchi"
+      },
+      {
+        "name": "Parkinson's Disease",
+        "description": "Specialized movement disorder care with individualized medication plans and quality-of-life optimization.",
+        "slug": "parkinsons-disease-treatment-in-ranchi"
+      },
+      {
+        "name": "Neuropathy & Nerve Disorders",
+        "description": "Diagnosis and treatment of peripheral neuropathy, nerve pain, and nerve compression conditions.",
+        "slug": "neuropathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Complex Neurological Conditions",
+        "description": "Referral-level care for challenging cases including multiple sclerosis, neuromuscular disorders, and atypical presentations.",
+        "slug": "when-to-see-a-neurologist"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Advanced Neurological Diagnostics",
+        "description": "On-site EEG, nerve conduction studies, and coordinated MRI/CT imaging for precise, same-day diagnosis.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Medication Management",
+        "description": "Expert pharmacological treatment plans tailored to your specific neurological condition and lifestyle.",
+        "icon": "Pill"
+      },
+      {
+        "name": "Preventive Neurology",
+        "description": "Stroke risk assessment, lifestyle counseling, and preventive strategies for long-term brain and nerve health.",
+        "icon": "Shield"
+      },
+      {
+        "name": "Headache & Migraine Clinic",
+        "description": "Dedicated headache care with trigger identification, preventive therapy, and acute treatment protocols.",
+        "icon": "Brain"
+      },
+      {
+        "name": "Movement Disorder Care",
+        "description": "Specialized management of Parkinson's disease, tremors, dystonia, and other movement disorders.",
+        "icon": "Hand"
+      },
+      {
+        "name": "Rehabilitation Guidance",
+        "description": "Post-stroke and neurological rehabilitation planning coordinated with physiotherapy services.",
+        "icon": "Activity"
+      }
+    ],
+    "specialistIntro": "When you search for the best neurologist in Jharkhand, you are not looking for an ordinary doctor. You are looking for the specialist other doctors refer to — someone with the highest qualifications, deep experience, and a track record of accurate diagnoses. Dr. Yuvraj Lahre at Neurovision Clinic in Ranchi is that neurologist. With DM Neurology from AIIMS Bhubaneswar (India's premier neurology training center), a Gold Medal in MD Medicine from RIMS Ranchi, and extensive clinical experience managing complex neurological cases, his training represents the highest level of neurology expertise available in Jharkhand. Patients come to him from Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, and across the state, as well as from neighboring Bihar, West Bengal, and Chhattisgarh. His practice is built on a simple principle: every patient deserves the same standard of neurological care available at India's best medical centers — delivered with warmth, clarity, and respect.",
+    "whyChooseUs": [
+      "Among Jharkhand's most qualified neurologists: DM Neurology from AIIMS Bhubaneswar + Gold Medalist in MD Medicine",
+      "One of the few DM Neurology-qualified specialists practicing in Jharkhand — expertise most clinics in the state cannot match",
+      "On-site EEG and nerve conduction studies for same-day diagnosis — no waiting for outside lab reports",
+      "Comprehensive neurology care: from common headaches to complex movement disorders — all under one roof",
+      "Patients come from across Jharkhand and neighboring states, reflecting the trust in Dr. Lahre's care",
+      "Affordable, transparent pricing: consultation at Rs. 500, treatment costs discussed clearly upfront — no hidden charges"
+    ]
+  },
+  {
+    "slug": "best-brain-doctor-in-ranchi",
+    "category": "specialist",
+    "title": "Best Brain Doctor in Ranchi",
+    "metaTitle": "Best Brain Doctor in Ranchi | Dr. Yuvraj Lahre, Neurologist | Neurovision Clinic",
+    "metaDescription": "Looking for the best brain doctor in Ranchi? Dr. Yuvraj Lahre (DM Neurology, AIIMS Bhubaneswar, Gold Medalist) at Neurovision Clinic is Ranchi's most qualified brain specialist. Expert care for headaches, epilepsy, stroke, memory loss, Parkinson's, and all brain conditions. 500+ brain patients treated. Call +91 99557 07207 to book.",
+    "keywords": [
+      "best brain doctor in Ranchi",
+      "best brain specialist Ranchi",
+      "top brain doctor Ranchi",
+      "best neurologist for brain Ranchi",
+      "brain specialist near me Ranchi",
+      "top rated brain doctor Jharkhand",
+      "best brain treatment doctor Ranchi"
+    ],
+    "hero": {
+      "label": "Top Brain Care — Same-Week Appointments",
+      "title": "Best Brain Doctor in Ranchi",
+      "subtitle": "Dr. Yuvraj Lahre — AIIMS-trained neurologist and Gold Medalist — providing world-class brain care at Neurovision Clinic, Ranchi. Expert diagnosis and treatment for all brain conditions including migraines, epilepsy, stroke, and memory disorders. Call +91 99557 07207 to book your consultation."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best brain doctor in Ranchi?",
+        "answer": "Dr. Yuvraj Lahre at Neurovision Clinic is one of the most qualified brain doctors (neurologists) in Ranchi. He holds a DM in Neurology from AIIMS Bhubaneswar — the highest qualification in neurology in India — and earned a Gold Medal in MD Medicine from RIMS Ranchi. His elite training, extensive clinical experience, and patient-centered approach make him the trusted choice for brain conditions in Ranchi."
+      },
+      {
+        "question": "What brain conditions does the best brain doctor in Ranchi treat?",
+        "answer": "Dr. Yuvraj Lahre treats all brain-related conditions: chronic migraines and headaches, epilepsy and seizure disorders, stroke and post-stroke rehabilitation, Parkinson's disease and movement disorders, memory loss and dementia, vertigo and balance disorders, brain infections, and other neurological conditions affecting brain function."
+      },
+      {
+        "question": "What makes Dr. Yuvraj Lahre the best brain doctor in Ranchi?",
+        "answer": "Three things set Dr. Yuvraj Lahre apart: First, his training — DM Neurology from AIIMS Bhubaneswar is the gold standard in neurology education in India. Second, his academic excellence — a Gold Medal in MD Medicine from RIMS Ranchi demonstrates exceptional diagnostic ability. Third, his approach — he takes time to listen, explains complex brain conditions in simple terms, and creates treatment plans that work for your life, not just your diagnosis."
+      },
+      {
+        "question": "How do I book an appointment with the best brain doctor in Ranchi?",
+        "answer": "Call Neurovision Clinic at +91 99557 07207 or click the WhatsApp button on this page. Appointments are available Monday to Saturday, 9 AM to 8 PM. Most new patients are seen within the same week. Walk-in consultations are also welcome, though prior appointments are recommended for minimal waiting time."
+      },
+      {
+        "question": "What tests can the brain doctor perform at Neurovision Clinic?",
+        "answer": "Neurovision Clinic has on-site EEG (electroencephalogram) for recording brain electrical activity, which is essential for diagnosing epilepsy and seizure disorders. Dr. Yuvraj Lahre also performs detailed neurological examinations including cognitive assessment, coordination testing, and reflex evaluation. When needed, he coordinates MRI and CT scans for comprehensive brain imaging."
+      }
+    ],
+    "relatedPages": [
+      "brain-doctor-in-ranchi",
+      "neurologist-in-ranchi",
+      "best-neurologist-in-ranchi",
+      "headache-specialist-in-ranchi",
+      "migraine-treatment-in-ranchi",
+      "epilepsy-treatment-in-ranchi",
+      "stroke-rehabilitation-in-ranchi",
+      "memory-loss-specialist-in-ranchi"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "Physician",
+    "specialistType": "Brain Doctor / Neurologist",
+    "doctorName": "Dr. Yuvraj Lahre",
+    "doctorImage": "/_static/illustrations/yuvraj.jpeg",
+    "doctorQualifications": [
+      "MBBS from GMC Nagpur",
+      "MD Medicine from RIMS Ranchi (Gold Medalist)",
+      "DM Neurology from AIIMS Bhubaneswar",
+      "500+ brain patients treated at Neurovision Clinic"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Migraine & Chronic Headaches",
+        "description": "Comprehensive headache evaluation and personalized treatment combining medication, trigger management, and preventive strategies.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Epilepsy & Seizures",
+        "description": "Expert seizure diagnosis with EEG and customized medication plans for optimal seizure control.",
+        "slug": "epilepsy-treatment-in-ranchi"
+      },
+      {
+        "name": "Stroke & Brain Attack",
+        "description": "Acute stroke management and dedicated rehabilitation to maximize brain recovery and prevent future strokes.",
+        "slug": "stroke-rehabilitation-in-ranchi"
+      },
+      {
+        "name": "Parkinson's & Movement Disorders",
+        "description": "Specialized care for Parkinson's disease, tremors, and other brain conditions affecting movement.",
+        "slug": "parkinsons-disease-treatment-in-ranchi"
+      },
+      {
+        "name": "Memory Loss & Dementia",
+        "description": "Thorough evaluation of memory complaints, cognitive decline, and dementia with individualized management plans.",
+        "slug": "memory-loss-specialist-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Brain Health Assessment",
+        "description": "Comprehensive neurological examination including cognitive function, coordination, reflexes, and sensory evaluation.",
+        "icon": "Brain"
+      },
+      {
+        "name": "EEG (Brain Wave Test)",
+        "description": "On-site electroencephalogram to evaluate brain electrical activity for seizures, epilepsy, and other conditions.",
+        "icon": "Activity"
+      },
+      {
+        "name": "Headache & Migraine Treatment",
+        "description": "Personalized treatment plans with preventive medications, acute therapy, and lifestyle optimization.",
+        "icon": "Brain"
+      },
+      {
+        "name": "Stroke Prevention",
+        "description": "Individualized risk assessment and management to reduce the likelihood of first or recurrent stroke.",
+        "icon": "Heart"
+      },
+      {
+        "name": "Memory Evaluation",
+        "description": "Structured cognitive assessment for memory complaints, dementia screening, and cognitive decline monitoring.",
+        "icon": "Clipboard"
+      }
+    ],
+    "specialistIntro": "Your brain controls everything — your thoughts, your movements, your memories, and your very sense of self. When something goes wrong with the brain, you need the best brain doctor you can find. In Ranchi, that doctor is Dr. Yuvraj Lahre at Neurovision Clinic. With DM Neurology from AIIMS Bhubaneswar — the highest neurology qualification in India — and a Gold Medal in MD Medicine from RIMS Ranchi, Dr. Lahre brings elite-level expertise to the diagnosis and treatment of brain disorders. From debilitating migraines that disrupt your work to frightening seizure episodes, from the early signs of Parkinson's disease to concerns about memory loss, every patient receives a meticulous diagnostic evaluation and a clear, evidence-based treatment plan. Dr. Lahre believes that understanding your brain condition is the first step toward managing it — and he takes the time to ensure you understand.",
+    "whyChooseUs": [
+      "DM Neurology from AIIMS Bhubaneswar — India's most prestigious neurology training program",
+      "Gold Medalist in MD Medicine — exceptional diagnostic skills recognized at the national level",
+      "On-site EEG for same-day brain wave diagnosis — no waiting for outside labs",
+      "Comprehensive brain care spanning headaches, epilepsy, stroke, Parkinson's, and memory disorders",
+      "Patient-first communication — complex brain conditions explained in clear, simple language you understand",
+      "Affordable consultation at Rs. 500 — world-class brain care at accessible rates"
+    ]
+  },
+  {
+    "slug": "headache-specialist-in-ranchi",
+    "category": "specialist",
+    "title": "Headache Specialist in Ranchi",
+    "metaTitle": "Headache Specialist in Ranchi | Dr. Yuvraj Lahre | Neurovision Clinic",
+    "metaDescription": "Suffering from chronic headaches or migraines? Dr. Yuvraj Lahre (DM Neurology, AIIMS) at Neurovision Clinic is Ranchi's trusted headache specialist. Expert diagnosis and treatment for migraines, tension headaches, cluster headaches, and all chronic headache disorders. Get lasting relief — call +91 99557 07207 to book your consultation.",
+    "keywords": [
+      "headache specialist in Ranchi",
+      "headache doctor Ranchi",
+      "migraine specialist Ranchi",
+      "chronic headache treatment Ranchi",
+      "sir dard specialist Ranchi",
+      "best headache doctor Ranchi",
+      "migraine doctor near me Ranchi",
+      "headache clinic Ranchi"
+    ],
+    "hero": {
+      "label": "Don't Live With Headache Pain",
+      "title": "Headache Specialist in Ranchi",
+      "subtitle": "Dr. Yuvraj Lahre — AIIMS-trained neurologist specializing in headache and migraine disorders. If headaches are disrupting your life, there is treatment that works. Get a precise diagnosis and effective treatment plan at Neurovision Clinic, Ranchi. Call +91 99557 07207."
+    },
+    "faqs": [
+      {
+        "question": "When should I see a headache specialist?",
+        "answer": "You should consult a headache specialist like Dr. Yuvraj Lahre if: your headaches occur more than twice a week, over-the-counter medications no longer help, headaches interfere with work or daily activities, you experience headaches with nausea or vomiting, you have headaches that wake you from sleep, or you experience thunderclap headaches (sudden, severe headache that peaks within seconds). Early specialist care leads to better headache control."
+      },
+      {
+        "question": "What types of headaches does Dr. Yuvraj Lahre treat?",
+        "answer": "Dr. Yuvraj Lahre at Neurovision Clinic treats all headache types: migraine (with or without aura), tension-type headaches, cluster headaches, medication-overuse headaches, cervicogenic headaches, trigeminal autonomic cephalalgias, and secondary headaches caused by underlying conditions. He performs a detailed evaluation to identify your exact headache type before starting treatment."
+      },
+      {
+        "question": "What headache treatments are available at Neurovision Clinic?",
+        "answer": "Dr. Yuvraj Lahre provides comprehensive headache care including: preventive medications to reduce headache frequency, acute/abortive treatments to stop headaches when they start, trigger identification and lifestyle modification guidance, management of medication-overuse headaches, and coordination with other specialists when headaches have complex causes. Treatment is always personalized — no two headache patients are the same."
+      },
+      {
+        "question": "How is migraine different from a regular headache?",
+        "answer": "Migraine is a neurological condition, not just a bad headache. It typically involves moderate to severe throbbing pain (usually on one side), nausea or vomiting, sensitivity to light and sound, and can last 4–72 hours. Some people experience aura — visual disturbances, tingling, or speech changes before the headache starts. Dr. Yuvraj Lahre can accurately diagnose whether your headaches are migraines and provide migraine-specific treatment."
+      },
+      {
+        "question": "How much does headache treatment cost in Ranchi?",
+        "answer": "A headache consultation with Dr. Yuvraj Lahre at Neurovision Clinic costs Rs. 500. Medication costs vary depending on the treatment plan. We believe effective headache treatment should be accessible — we do not push unnecessary tests or expensive treatments. Call +91 99557 07207 to book your appointment."
+      }
+    ],
+    "relatedPages": [
+      "migraine-treatment-in-ranchi",
+      "neurologist-in-ranchi",
+      "best-neurologist-in-ranchi",
+      "brain-doctor-in-ranchi",
+      "best-brain-doctor-in-ranchi",
+      "when-to-see-a-neurologist",
+      "best-neurologist-in-jharkhand"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "Physician",
+    "specialistType": "Headache Specialist / Neurologist",
+    "doctorName": "Dr. Yuvraj Lahre",
+    "doctorImage": "/_static/illustrations/yuvraj.jpeg",
+    "doctorQualifications": [
+      "MBBS from GMC Nagpur",
+      "MD Medicine from RIMS Ranchi (Gold Medalist)",
+      "DM Neurology from AIIMS Bhubaneswar",
+      "Specialized training in headache and migraine management"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Migraine",
+        "description": "A neurological condition causing moderate to severe throbbing headaches with nausea, light sensitivity, and visual disturbances. Managed with preventive and acute treatment strategies.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Tension-Type Headaches",
+        "description": "The most common headache type — a dull, pressure-like pain often related to stress, poor posture, or muscle tension. Effectively managed with medication and lifestyle changes.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Cluster Headaches",
+        "description": "Excruciatingly painful headaches occurring in clusters over weeks to months. One of the most severe pain conditions known — requires specialized neurological management.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Medication-Overuse Headaches",
+        "description": "Headaches caused by taking pain relievers too frequently — a common but treatable condition. Managed through structured medication withdrawal and preventive therapy.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Cervicogenic Headaches",
+        "description": "Headaches originating from the neck and spine. Diagnosed and managed with a combined approach addressing both the neurological and musculoskeletal components.",
+        "slug": "spine-treatment-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Headache Diagnosis",
+        "description": "Thorough clinical evaluation to identify your exact headache type — the foundation of effective treatment.",
+        "icon": "Brain"
+      },
+      {
+        "name": "Preventive Treatment",
+        "description": "Daily medications and strategies to reduce headache frequency, severity, and duration over the long term.",
+        "icon": "Pill"
+      },
+      {
+        "name": "Acute Headache Relief",
+        "description": "Fast-acting treatments to stop headaches when they start, tailored to your specific headache type.",
+        "icon": "Zap"
+      },
+      {
+        "name": "Trigger Management",
+        "description": "Identification of headache triggers (foods, stress, sleep patterns, environmental factors) with personalized avoidance strategies.",
+        "icon": "Target"
+      },
+      {
+        "name": "Lifestyle & Preventive Counseling",
+        "description": "Guidance on sleep hygiene, stress management, exercise, and nutrition to reduce headache burden naturally.",
+        "icon": "Heart"
+      }
+    ],
+    "specialistIntro": "If you are searching for a headache specialist in Ranchi, chances are you have been living with headaches long enough. The occasional headache is normal — but headaches that are frequent, severe, or disruptive are not something you should simply endure. Dr. Yuvraj Lahre at Neurovision Clinic is a DM Neurology-qualified neurologist with specialized expertise in headache and migraine disorders. He understands that chronic headaches steal your productivity, your mood, and your quality of life. His approach goes beyond handing you a prescription: he performs a detailed diagnostic evaluation to identify your exact headache type, uncovers triggers specific to your lifestyle, and creates a multi-pronged treatment plan that includes preventive medication, acute relief, and lifestyle strategies. Most patients experience significant improvement within weeks of starting treatment. You do not have to live with headache pain.",
+    "whyChooseUs": [
+      "DM Neurology from AIIMS Bhubaneswar — specialized training in headache and migraine neurology",
+      "Gold Medalist in MD Medicine — exceptional diagnostic skills for identifying exact headache types",
+      "Comprehensive headache evaluation — not just a quick prescription, but a thorough diagnostic workup",
+      "Multi-modal treatment: preventive medication, acute relief, trigger management, and lifestyle strategies",
+      "Most headache patients see significant improvement within 2–4 weeks of initiating treatment",
+      "Affordable consultation at Rs. 500 with transparent treatment costs — quality headache care that is accessible"
+    ]
+  },
+  {
+    "slug": "best-cataract-surgeon-in-ranchi",
+    "category": "specialist",
+    "title": "Best Cataract Surgeon in Ranchi",
+    "metaTitle": "Best Cataract Surgeon in Ranchi | 5000+ Surgeries | Dr. Dibya Prabha",
+    "metaDescription": "Searching for the best cataract surgeon in Ranchi? Dr. Dibya Prabha at Neurovision Clinic has performed 5,000+ successful cataract surgeries using advanced stitchless phacoemulsification with premium IOLs. Fellowship-trained at LVP Eye Institute Hyderabad. 98%+ success rate. Call +91 99557 07207 to book your cataract evaluation.",
+    "keywords": [
+      "best cataract surgeon in Ranchi",
+      "best cataract surgeon Ranchi",
+      "top cataract surgeon Ranchi",
+      "best motiyabind surgeon Ranchi",
+      "best cataract operation Ranchi",
+      "best phaco surgeon Ranchi",
+      "best cataract eye surgeon Jharkhand"
+    ],
+    "hero": {
+      "label": "5000+ Cataract Surgeries — 98%+ Success Rate",
+      "title": "Best Cataract Surgeon in Ranchi",
+      "subtitle": "Dr. Dibya Prabha — Fellowship-trained ophthalmologist with the highest cataract surgery volume in private practice in Ranchi. Advanced stitchless micro-incision surgery with premium lens implants at Neurovision Clinic. Call +91 99557 07207 to schedule your cataract evaluation."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best cataract surgeon in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is widely regarded as the best cataract surgeon in Ranchi, having performed over 5,000 successful cataract procedures — the highest volume in private ophthalmic practice in the city. Her credentials include MS Ophthalmology from RIMS Ranchi, international FICO certification (UK), and advanced Retina & Vitreous fellowship from LVP Eye Institute Hyderabad. Her 98%+ success rate and premium IOL expertise make her the top choice for patients across Jharkhand."
+      },
+      {
+        "question": "What makes Dr. Dibya Prabha the best cataract surgeon in Ranchi?",
+        "answer": "Three things set Dr. Prabha apart: (1) Surgical volume — 5,000+ cataract procedures performed, which directly correlates with better outcomes. (2) Training pedigree — MS Ophthalmology from RIMS Ranchi followed by advanced fellowship at LVP Eye Institute Hyderabad, one of India's premier eye surgery centers. (3) Technology — she uses the latest micro-incision phacoemulsification with premium IOL options (multifocal, toric, trifocal) that most surgeons in Ranchi do not offer. Patients from Jamshedpur, Dhanbad, Bokaro, and across Jharkhand travel to Ranchi specifically for her cataract surgery."
+      },
+      {
+        "question": "How much does cataract surgery cost with the best surgeon in Ranchi?",
+        "answer": "The cost of cataract surgery depends on the type of intraocular lens (IOL) you choose — monofocal (basic), multifocal (glasses-free near and distance), or toric (astigmatism-correcting). At Neurovision Clinic, we offer transparent pricing with options across budgets. A detailed quote is provided during your pre-surgical evaluation after Dr. Prabha assesses your eye and recommends the best lens for your vision goals. Call +91 99557 07207 to schedule your evaluation."
+      },
+      {
+        "question": "What type of cataract surgery does the best cataract surgeon in Ranchi perform?",
+        "answer": "Dr. Dibya Prabha performs modern micro-incision phacoemulsification — a stitchless, minimally invasive technique where the cataract is broken up with ultrasound and removed through a 2.2 mm incision. A foldable intraocular lens (IOL) is then implanted. The procedure takes 15–20 minutes, uses only topical anesthetic eye drops, and most patients resume normal activities within 2–3 days. Premium lens options include monofocal, multifocal, trifocal, and toric IOLs."
+      },
+      {
+        "question": "How do I book an appointment with the best cataract surgeon in Ranchi?",
+        "answer": "Call Neurovision Clinic at +91 99557 07207 or click the WhatsApp button on this page. Appointments for cataract evaluation are available Monday through Saturday, 9 AM to 8 PM. If you are traveling from outside Ranchi, inform our staff and we will coordinate your evaluation and surgery schedule to minimize your stay."
+      }
+    ],
+    "relatedPages": [
+      "cataract-surgeon-in-ranchi",
+      "cataract-surgery-in-ranchi",
+      "eye-specialist-in-ranchi",
+      "eye-surgeon-in-ranchi",
+      "best-ophthalmologist-in-ranchi",
+      "best-eye-doctor-in-ranchi",
+      "eye-hospital-in-ranchi",
+      "best-eye-hospital-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Cataract Surgeon",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful cataract surgeries performed — highest volume in private practice in Ranchi",
+      "98%+ cataract surgery success rate"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Age-Related Cataract",
+        "description": "The most common type — gradual clouding of the natural lens with age. Treated with micro-incision phacoemulsification and premium IOL implantation for clear, sharp vision.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Diabetic Cataract",
+        "description": "Earlier-onset cataract in diabetic patients. Combined approach addressing both the cataract and underlying diabetic retinal changes in the same surgical plan.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Traumatic Cataract",
+        "description": "Cataract caused by eye injury. Expert surgical management with careful assessment of all ocular structures affected by the trauma.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Secondary Cataract (PCO)",
+        "description": "Post-surgery lens capsule clouding. Treated with a quick, painless in-clinic YAG laser capsulotomy — takes under 5 minutes.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Congenital Cataract",
+        "description": "Cataract present at birth or developing in early childhood. Specialized pediatric cataract surgery with careful IOL power calculation for growing eyes.",
+        "slug": "cataract-surgery-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Pre-Surgical Cataract Evaluation",
+        "description": "Comprehensive assessment including biometry, corneal topography, specular microscopy, and dilated retinal exam for precise surgical planning.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Micro-Incision Phacoemulsification",
+        "description": "Stitchless 2.2 mm incision cataract surgery with ultrasound emulsification. 15–20 minute procedure under topical anesthesia.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Premium IOL Selection",
+        "description": "Monofocal, multifocal, trifocal, and toric IOL options explained clearly. Lens choice matched to your lifestyle — reading, driving, screen work, or all three.",
+        "icon": "Eye"
+      },
+      {
+        "name": "YAG Laser Capsulotomy",
+        "description": "In-clinic laser treatment for post-cataract surgery capsule clouding. Quick, painless, and restores clear vision immediately.",
+        "icon": "Target"
+      },
+      {
+        "name": "Post-Operative Care Protocol",
+        "description": "Structured follow-up at day 1, week 1, and month 1 post-surgery with detailed recovery guidance at every step.",
+        "icon": "Clipboard"
+      }
+    ],
+    "specialistIntro": "When you search for the best cataract surgeon in Ranchi, you are making one of the most important healthcare decisions of your life. Your vision — your ability to read, drive, recognize faces, and live independently — depends on the skill of the surgeon you choose. Dr. Dibya Prabha at Neurovision Clinic has earned the reputation as Ranchi's best cataract surgeon through sheer surgical volume and consistently excellent outcomes: 5,000+ successful cataract procedures with a 98%+ success rate. Her training pathway — MS Ophthalmology from RIMS Ranchi, international FICO certification, and advanced Retina & Vitreous fellowship at LVP Eye Institute Hyderabad — represents the highest level of ophthalmic surgical training available. But what truly distinguishes her is her approach: every cataract surgery at Neurovision Clinic begins with a thorough 45-minute pre-operative evaluation, precise biometric measurements for perfect IOL power calculation, and an honest conversation about which lens option best fits your vision goals and your budget. There is no assembly line. There is no rush. Just meticulous, personalized surgical care.",
+    "whyChooseUs": [
+      "5000+ successful cataract surgeries — the highest private-practice volume in Ranchi, and surgical volume directly correlates with better outcomes",
+      "98%+ success rate — tracked and verified across all cataract procedures performed at Neurovision Clinic",
+      "Fellowship-trained at LVP Eye Institute Hyderabad — training at one of India's top 3 eye hospitals, with techniques most Ranchi surgeons have not been exposed to",
+      "Premium IOL options (monofocal, multifocal, trifocal, toric) — lens technology most eye clinics in Jharkhand do not stock or offer",
+      "Comprehensive 45-minute pre-operative evaluation — no rushed consultations; every measurement, every retinal check, every question answered before surgery",
+      "Transparent pricing with a detailed written quote before surgery — no surprises, no hidden charges, no pressure"
+    ]
+  },
+  {
+    "slug": "eye-surgeon-in-ranchi",
+    "category": "specialist",
+    "title": "Eye Surgeon in Ranchi",
+    "metaTitle": "Eye Surgeon in Ranchi | 5000+ Eye Surgeries | Dr. Dibya Prabha",
+    "metaDescription": "Need an eye surgeon in Ranchi? Dr. Dibya Prabha at Neurovision Clinic is a fellowship-trained surgical ophthalmologist with 5,000+ successful eye surgeries: cataract, retina, glaucoma, and laser procedures. Surgical expertise backed by training at RIMS Ranchi and LVP Eye Institute Hyderabad. Call +91 99557 07207.",
+    "keywords": [
+      "eye surgeon in Ranchi",
+      "eye surgeon Ranchi",
+      "eye surgery Ranchi",
+      "best eye surgeon Ranchi",
+      "ophthalmic surgeon Ranchi",
+      "cataract eye surgeon Ranchi",
+      "retinal surgeon Ranchi",
+      "eye operation Ranchi"
+    ],
+    "hero": {
+      "label": "Surgical Eye Care — Not Just Checkups",
+      "title": "Eye Surgeon in Ranchi",
+      "subtitle": "Dr. Dibya Prabha — Fellowship-trained surgical ophthalmologist with 5,000+ successful eye surgeries. Advanced cataract, retina, glaucoma, and laser surgery at Neurovision Clinic, Ranchi. If you need an operation, not just a prescription — call +91 99557 07207."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best eye surgeon in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is the most qualified eye surgeon in Ranchi, with 5,000+ successful surgeries across cataract, retina, glaucoma, and laser procedures. She is one of the few ophthalmologists in Ranchi with advanced surgical fellowship training — her Retina & Vitreous fellowship at LVP Eye Institute Hyderabad equipped her with surgical techniques most eye doctors in Jharkhand have not mastered. Whether you need cataract surgery, retinal detachment repair, or advanced laser treatment, Dr. Prabha provides surgical care at the standard of India's best eye institutes."
+      },
+      {
+        "question": "What is the difference between an eye surgeon and an eye doctor?",
+        "answer": "An eye surgeon (surgical ophthalmologist) performs operations on the eye — cataract removal, retinal detachment repair, vitrectomy, glaucoma surgery, and laser procedures. An eye doctor (optometrist or general ophthalmologist) primarily provides eye exams and prescriptions. Dr. Dibya Prabha is a surgical ophthalmologist — she both diagnoses eye conditions AND operates when surgery is needed. This means you do not get referred elsewhere for your procedure — diagnosis, surgical planning, the operation itself, and post-operative care all happen under one roof."
+      },
+      {
+        "question": "What eye surgeries does Dr. Dibya Prabha perform in Ranchi?",
+        "answer": "Dr. Dibya Prabha performs the full spectrum of eye surgeries: (1) Cataract surgery — advanced micro-incision phacoemulsification with premium IOLs (monofocal, multifocal, toric, trifocal). (2) Retinal surgery — retinal detachment repair (scleral buckle, vitrectomy, pneumatic retinopexy), macular hole surgery, epiretinal membrane peeling. (3) Glaucoma surgery — trabeculectomy, laser trabeculoplasty. (4) Laser procedures — YAG capsulotomy, retinal laser photocoagulation, laser iridotomy. (5) Intravitreal injections — anti-VEGF for macular degeneration and diabetic retinopathy."
+      },
+      {
+        "question": "How do I know if I need eye surgery or just a consultation?",
+        "answer": "The only way to know is a comprehensive eye examination by a surgical ophthalmologist. Common signs you may need eye surgery include: progressively blurry vision not corrected by glasses (possible cataract), sudden floaters or flashes of light (possible retinal tear or detachment), a curtain-like shadow over your vision (possible retinal detachment — emergency), eye pressure or pain with vision loss (possible glaucoma), or wavy/distorted central vision (possible macular problem). Book an evaluation at Neurovision Clinic — call +91 99557 07207."
+      },
+      {
+        "question": "How much does eye surgery cost in Ranchi?",
+        "answer": "Surgery costs vary by procedure type, complexity, and the technology used (e.g., premium vs. standard IOL for cataract). At Neurovision Clinic, a surgical consultation with Dr. Dibya Prabha is Rs. 500. During your evaluation, you will receive a detailed written quote with a complete cost breakdown — surgeon fee, facility fee, lens/implant cost (if applicable), and follow-up care. We believe in complete price transparency before any procedure is scheduled."
+      }
+    ],
+    "relatedPages": [
+      "eye-specialist-in-ranchi",
+      "cataract-surgeon-in-ranchi",
+      "best-cataract-surgeon-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "ophthalmologist-in-ranchi",
+      "best-ophthalmologist-in-ranchi",
+      "eye-hospital-in-ranchi",
+      "cataract-surgery-in-ranchi",
+      "retinal-detachment-surgery-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Eye Surgeon / Surgical Ophthalmologist",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful eye surgeries performed",
+      "One of the few fellowship-trained surgical retina specialists in Ranchi"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Cataract",
+        "description": "Clouding of the natural lens. Surgically removed with micro-incision phacoemulsification and replaced with a premium intraocular lens (IOL).",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Separation of retina from underlying tissue — a surgical emergency. Repaired with scleral buckling, vitrectomy, or pneumatic retinopexy.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Glaucoma (Surgical)",
+        "description": "When medications and laser are insufficient, surgical intervention (trabeculectomy, MIGS) is performed to lower eye pressure and prevent vision loss.",
+        "slug": "glaucoma-treatment-in-ranchi"
+      },
+      {
+        "name": "Macular Hole",
+        "description": "A small break in the central retina causing distorted vision. Surgically repaired with vitrectomy and gas tamponade.",
+        "slug": "macular-hole-surgery-in-ranchi"
+      },
+      {
+        "name": "Diabetic Retinopathy (Surgical)",
+        "description": "Advanced diabetic eye disease requiring vitrectomy for vitreous hemorrhage or tractional retinal detachment.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Cataract Surgery",
+        "description": "Stitchless micro-incision phacoemulsification with premium IOLs. 15–20 minute procedure, topical anesthesia, rapid recovery.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Vitreoretinal Surgery",
+        "description": "Complex retinal and vitreous procedures: retinal detachment repair, vitrectomy, macular hole surgery, epiretinal membrane peel.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Glaucoma Surgery",
+        "description": "Trabeculectomy, MIGS procedures, and laser trabeculoplasty for glaucoma management when medications are insufficient.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Retinal Laser Procedures",
+        "description": "Focal/grid laser, pan-retinal photocoagulation, and YAG laser capsulotomy — all performed in-clinic.",
+        "icon": "Target"
+      },
+      {
+        "name": "Intravitreal Injections",
+        "description": "Anti-VEGF and steroid injections for macular degeneration, diabetic macular edema, and retinal vein occlusion.",
+        "icon": "Syringe"
+      },
+      {
+        "name": "Surgical Evaluation & Second Opinion",
+        "description": "Comprehensive pre-surgical assessment and second-opinion consultations for patients considering or questioning recommended eye surgery.",
+        "icon": "Clipboard"
+      }
+    ],
+    "specialistIntro": "There is an important difference between an eye doctor who does checkups and an eye surgeon who operates. When you search for an eye surgeon in Ranchi, you are looking for the latter — someone who can take you through diagnosis, surgical planning, the operation itself, and post-operative recovery, all with the same pair of hands. Dr. Dibya Prabha at Neurovision Clinic is a fellowship-trained surgical ophthalmologist. Her MS Ophthalmology from RIMS Ranchi gave her broad surgical training. Her advanced Retina & Vitreous fellowship at LVP Eye Institute Hyderabad — where she trained under some of India's best eye surgeons — gave her mastery of complex procedures most general ophthalmologists do not perform. With 5,000+ successful eye surgeries, she has the volume that produces consistently excellent outcomes. At Neurovision Clinic, surgery is never the first answer — but when it is the right answer, you are in the most qualified hands in Ranchi.",
+    "whyChooseUs": [
+      "Fellowship-trained surgical ophthalmologist — Retina & Vitreous training at LVP Eye Institute Hyderabad, one of India's top surgical eye centers",
+      "5000+ successful eye surgeries — high volume across cataract, retina, glaucoma, and laser procedures",
+      "Full surgical spectrum under one roof — no referrals to other surgeons; diagnosis, surgery, and follow-up all with Dr. Prabha",
+      "Surgery is never the first recommendation — honest, conservative advice; you will never be pushed toward an unnecessary procedure",
+      "Advanced surgical technology — modern phacoemulsification system, surgical microscope, and premium IOL inventory maintained on-site",
+      "Transparent surgical pricing with a detailed written quote — know exactly what your procedure costs before it is scheduled"
+    ]
+  },
+  {
+    "slug": "best-ophthalmologist-in-ranchi",
+    "category": "specialist",
+    "title": "Best Ophthalmologist in Ranchi",
+    "metaTitle": "Best Ophthalmologist in Ranchi | Dr. Dibya Prabha | Neurovision Clinic",
+    "metaDescription": "Looking for the best ophthalmologist in Ranchi? Dr. Dibya Prabha (MS Ophthalmology, FICO, Retina Fellow — LVP Eye Institute) at Neurovision Clinic is Ranchi's most qualified eye specialist. 5000+ successful surgeries. Expert cataract, retina, glaucoma, and comprehensive eye care. Call +91 99557 07207. Same-week appointments available.",
+    "keywords": [
+      "best ophthalmologist in Ranchi",
+      "best ophthalmologist Ranchi",
+      "best eye specialist Ranchi",
+      "best eye doctor Ranchi",
+      "top ophthalmologist Ranchi",
+      "best eye surgeon Ranchi",
+      "top rated ophthalmologist Ranchi",
+      "ophthalmologist near me Ranchi"
+    ],
+    "hero": {
+      "label": "Ranchi's Most Qualified Eye Specialist",
+      "title": "Best Ophthalmologist in Ranchi",
+      "subtitle": "Dr. Dibya Prabha — MS Ophthalmology (RIMS), FICO (UK), Retina & Vitreous Fellow (LVP Eye Institute Hyderabad). 5000+ successful surgeries. Same-week appointments at Neurovision Clinic, Ranchi. Call +91 99557 07207 to book."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best ophthalmologist in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is widely considered the best ophthalmologist in Ranchi. Her credentials are unmatched in the city: MS Ophthalmology from RIMS Ranchi (the state's premier medical college), FICO international certification from the UK (a rigorous examination that tests ophthalmology knowledge to global standards), and an advanced Retina & Vitreous surgical fellowship from LVP Eye Institute Hyderabad — one of India's top 3 eye hospitals. With 5,000+ successful eye surgeries and patients traveling to her from across Jharkhand, Bihar, West Bengal, and Chhattisgarh, her reputation is built on consistently excellent outcomes."
+      },
+      {
+        "question": "What makes Dr. Dibya Prabha different from other ophthalmologists in Ranchi?",
+        "answer": "Three differences: (1) Fellowship training — Dr. Prabha completed an advanced Retina & Vitreous fellowship at LVP Eye Institute Hyderabad, giving her surgical expertise in complex retinal procedures most Ranchi ophthalmologists do not perform. (2) International certification — her FICO (UK) credential means her ophthalmology knowledge has been tested against international standards, not just Indian board exams. (3) Surgical volume — 5,000+ successful procedures with tracked outcomes, giving her the experience that produces consistently better results."
+      },
+      {
+        "question": "How do I book an appointment with the best ophthalmologist in Ranchi?",
+        "answer": "Call Neurovision Clinic at +91 99557 07207 or use the WhatsApp button on this page. Appointments are available Monday to Saturday, 9 AM to 8 PM. Most new patients are seen within the same week. Walk-in patients are also welcome, though prior appointments ensure minimal waiting time."
+      },
+      {
+        "question": "What conditions does the best ophthalmologist in Ranchi treat?",
+        "answer": "Dr. Dibya Prabha treats all eye conditions across medical, laser, and surgical care: cataracts, glaucoma, diabetic retinopathy, retinal detachment, macular degeneration, macular hole, refractive errors, dry eye, eye infections, corneal ulcers, squint, ocular tumors, uveitis, keratoconus, and eye trauma. She is particularly sought after for complex cases that other eye doctors in Ranchi refer out — advanced retinal surgery, complicated cataracts, and multi-condition eye disease."
+      },
+      {
+        "question": "How much does a consultation with the best ophthalmologist in Ranchi cost?",
+        "answer": "A consultation with Dr. Dibya Prabha at Neurovision Clinic costs Rs. 500. This includes a comprehensive eye examination with slit-lamp evaluation, refraction, and retinal assessment. Additional diagnostic tests (OCT, fundus photography) are priced transparently and recommended only when clinically necessary. Surgical procedure costs are discussed in detail during your consultation with a written quote provided."
+      }
+    ],
+    "relatedPages": [
+      "ophthalmologist-in-ranchi",
+      "eye-specialist-in-ranchi",
+      "eye-surgeon-in-ranchi",
+      "cataract-surgeon-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "cataract-surgery-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "when-to-see-an-ophthalmologist",
+      "best-eye-hospital-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Ophthalmologist",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful eye surgeries performed",
+      "International Council of Ophthalmology certified — meeting global standards of eye care"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Cataract",
+        "description": "Advanced micro-incision cataract surgery with premium IOLs (multifocal, trifocal, toric). 5000+ procedures with 98%+ success rate.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Glaucoma",
+        "description": "Complete glaucoma management: medication, laser trabeculoplasty, and surgical options including trabeculectomy.",
+        "slug": "glaucoma-treatment-in-ranchi"
+      },
+      {
+        "name": "Diabetic Retinopathy",
+        "description": "Comprehensive retinal care for diabetic patients — laser, anti-VEGF injections, and vitrectomy when needed.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Emergency surgical repair to reattach the retina and preserve vision. Prompt treatment with modern surgical techniques.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Macular Degeneration (ARMD)",
+        "description": "Anti-VEGF therapy and comprehensive monitoring for both dry and wet age-related macular degeneration.",
+        "slug": "macular-degeneration-treatment-in-ranchi"
+      },
+      {
+        "name": "Complex & Referral Cases",
+        "description": "Second opinions and management of complex eye conditions referred by other ophthalmologists in the region.",
+        "slug": "ocular-oncology-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Comprehensive Eye Examination",
+        "description": "Thorough eye health evaluation with slit-lamp biomicroscopy, applanation tonometry, dilated fundus examination, and refraction.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Cataract Surgery",
+        "description": "Stitchless micro-incision phacoemulsification with premium IOL implantation. 15–20 minute procedure, rapid visual recovery.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Vitreoretinal Surgery",
+        "description": "Complex retinal procedures: retinal detachment repair, vitrectomy, macular hole surgery, epiretinal membrane peeling.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Retinal Laser & Injections",
+        "description": "Anti-VEGF/steroid intravitreal injections and precision retinal laser for diabetic retinopathy, macular edema, and more.",
+        "icon": "Target"
+      },
+      {
+        "name": "Glaucoma Management",
+        "description": "Full spectrum glaucoma care from medication to laser (SLT, LPI) to incisional surgery (trabeculectomy).",
+        "icon": "Eye"
+      },
+      {
+        "name": "OCT & OCTA Imaging",
+        "description": "High-resolution cross-sectional and angiographic retinal imaging — technology typically found only in metropolitan eye centers.",
+        "icon": "Scan"
+      }
+    ],
+    "specialistIntro": "When Ranchi residents search for the best ophthalmologist in Ranchi, they are looking for the eye specialist who can handle anything — from a routine eye exam to the most complex retinal surgery — without referring them elsewhere. Dr. Dibya Prabha at Neurovision Clinic is that ophthalmologist. Her training path is the most rigorous of any eye specialist practicing in Ranchi: MS Ophthalmology from RIMS Ranchi (where she trained under high patient volumes with diverse pathology), FICO international certification (a demanding examination administered by the International Council of Ophthalmology in the UK), and an advanced Retina & Vitreous surgical fellowship at LVP Eye Institute Hyderabad — one of India's premier eye surgery centers. This training means she is equally skilled at diagnosing a subtle refractive problem and performing a complex vitreoretinal procedure. With 5,000+ successful surgeries and a 98%+ cataract success rate, her outcomes back up her credentials. Her practice philosophy is simple: every patient — whether from Ranchi city or traveling from a distant district — receives the same standard of care she would want for her own family.",
+    "whyChooseUs": [
+      "The most rigorous training of any ophthalmologist in Ranchi: MS (RIMS) + FICO (UK) + Retina Fellowship (LVP Eye Institute Hyderabad)",
+      "5000+ successful eye surgeries with 98%+ cataract success rate — tracked, verified outcomes",
+      "Full spectrum eye care from glasses prescription to complex vitreoretinal surgery — no referrals, no handoffs",
+      "International FICO certification — ophthalmology knowledge tested to UK and global standards",
+      "Advanced on-site diagnostic technology (OCT, OCTA, Fundus Photography, Visual Field Testing) — same-day diagnosis",
+      "Ethical, transparent practice: consultation at Rs. 500, detailed written surgical quotes, and procedures recommended only when genuinely needed"
+    ]
+  },
+  {
+    "slug": "best-eye-hospital-in-ranchi",
+    "category": "specialist",
+    "title": "Best Eye Hospital in Ranchi",
+    "metaTitle": "Best Eye Hospital in Ranchi | Neurovision Clinic | Advanced Eye Care",
+    "metaDescription": "Looking for the best eye hospital in Ranchi? Neurovision Clinic, led by Dr. Dibya Prabha (Fellowship-trained Retina Specialist), offers comprehensive eye care: advanced cataract surgery, retinal treatments, glaucoma care, and emergency eye services. Modern diagnostic technology (OCT, OCTA). Affordable, transparent pricing. Call +91 99557 07207.",
+    "keywords": [
+      "best eye hospital in Ranchi",
+      "best eye hospital Ranchi",
+      "top eye hospital Ranchi",
+      "best eye care hospital Ranchi",
+      "best eye surgery hospital Ranchi",
+      "ophthalmology hospital Ranchi",
+      "retina hospital Ranchi",
+      "best eye clinic Jharkhand"
+    ],
+    "hero": {
+      "label": "Ranchi's Most Advanced Eye Care Facility",
+      "title": "Best Eye Hospital in Ranchi",
+      "subtitle": "Neurovision Clinic — led by Dr. Dibya Prabha, Fellowship-trained Retina Specialist. Advanced diagnostic technology, modern surgical facilities, and comprehensive eye care under one roof. Call +91 99557 07207 to book your consultation."
+    },
+    "faqs": [
+      {
+        "question": "Which is the best eye hospital in Ranchi?",
+        "answer": "Neurovision Clinic is widely regarded as the best eye hospital in Ranchi, offering a combination that no other eye facility in the city matches: a fellowship-trained retina specialist (Dr. Dibya Prabha — trained at LVP Eye Institute Hyderabad, one of India's top eye hospitals), advanced diagnostic technology (OCT, OCTA, Fundus Photography, Visual Field Testing) available on-site, modern cataract and retinal surgical capabilities, and transparent, affordable pricing with consultation at just Rs. 500. It is the only private eye facility in Ranchi with a fellowship-trained vitreoretinal surgeon leading the clinical team."
+      },
+      {
+        "question": "What makes Neurovision Clinic the best eye hospital in Ranchi?",
+        "answer": "Five factors: (1) Clinical leadership — Dr. Dibya Prabha is one of the few fellowship-trained retina specialists in Ranchi, with training at LVP Eye Institute Hyderabad. (2) Technology — on-site OCT, OCTA, Fundus Photography, and Visual Field Testing for same-day diagnosis (no waiting for outside lab reports). (3) Surgical expertise — 5,000+ successful eye surgeries with 98%+ cataract success rate. (4) Comprehensiveness — medical, laser, and surgical eye care all under one roof. (5) Accessibility — consultation at Rs. 500, transparent surgical pricing, and appointments available Monday through Saturday, 9 AM to 8 PM."
+      },
+      {
+        "question": "What eye surgeries are performed at the best eye hospital in Ranchi?",
+        "answer": "Neurovision Clinic performs the full range of eye surgeries: cataract surgery (micro-incision phacoemulsification with premium IOLs — monofocal, multifocal, toric, trifocal), retinal detachment repair (scleral buckle, vitrectomy, pneumatic retinopexy), vitrectomy for vitreous hemorrhage and macular hole, glaucoma surgery (trabeculectomy, laser procedures), YAG laser capsulotomy, retinal laser photocoagulation, and intravitreal injections (anti-VEGF and steroids). All surgeries are performed or directly supervised by Dr. Dibya Prabha."
+      },
+      {
+        "question": "Does the best eye hospital in Ranchi accept health insurance?",
+        "answer": "Neurovision Clinic works with most major health insurance providers. We recommend calling +91 99557 07207 before your visit to verify coverage for your specific condition or procedure. Our front-desk staff is experienced in helping patients with insurance documentation and claim processing."
+      },
+      {
+        "question": "Is emergency eye care available at Neurovision Clinic?",
+        "answer": "Yes. Neurovision Clinic provides emergency eye care during operating hours (Monday–Saturday, 9 AM to 8 PM) for conditions including sudden vision loss, acute eye pain, eye injury, chemical exposure, sudden onset of floaters/flashes (possible retinal tear), and severe eye infections. For these emergencies, please call +91 99557 07207 immediately or come directly to the clinic. We prioritize emergency patients for same-day evaluation."
+      }
+    ],
+    "relatedPages": [
+      "eye-hospital-in-ranchi",
+      "eye-specialist-in-ranchi",
+      "best-ophthalmologist-in-ranchi",
+      "eye-surgeon-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "eye-health-tips",
+      "cataract-surgery-in-ranchi",
+      "retina-specialist-in-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "MedicalClinic",
+    "specialistType": "Eye Hospital",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology, UK)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad",
+      "5000+ successful eye surgeries performed",
+      "Only private eye facility in Ranchi led by a fellowship-trained retina specialist"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Cataract",
+        "description": "Advanced micro-incision cataract surgery with premium IOL options. 5000+ procedures, 98%+ success rate.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Glaucoma",
+        "description": "Full spectrum glaucoma care: early detection, medication, laser treatment (SLT, LPI), and surgical management (trabeculectomy).",
+        "slug": "glaucoma-treatment-in-ranchi"
+      },
+      {
+        "name": "Diabetic Retinopathy",
+        "description": "Comprehensive retinal care for diabetic patients: laser photocoagulation, anti-VEGF injections, and vitrectomy surgery.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Emergency surgical repair using modern techniques: scleral buckle, vitrectomy, pneumatic retinopexy. Prompt treatment preserves vision.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Macular Degeneration (ARMD)",
+        "description": "Anti-VEGF injection therapy and comprehensive monitoring for wet and dry age-related macular degeneration.",
+        "slug": "macular-degeneration-treatment-in-ranchi"
+      },
+      {
+        "name": "Eye Emergencies & Trauma",
+        "description": "Same-day evaluation and treatment for acute eye injuries, sudden vision loss, chemical burns, and severe eye infections.",
+        "slug": "endophthalmitis-treatment-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Comprehensive Eye Examination",
+        "description": "Complete eye health evaluation including slit-lamp exam, tonometry (eye pressure), dilated retinal examination, and refraction.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Cataract Surgery",
+        "description": "Modern stitchless phacoemulsification with premium IOL options. Rapid recovery, excellent visual outcomes.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Vitreoretinal Surgery",
+        "description": "Advanced surgical repair for retinal detachment, macular hole, vitreous hemorrhage, and epiretinal membrane.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Retinal Laser & Injections",
+        "description": "Anti-VEGF/steroid injections and precision laser for diabetic retinopathy, macular edema, and retinal vascular disease.",
+        "icon": "Target"
+      },
+      {
+        "name": "OCT & OCTA Imaging",
+        "description": "High-resolution cross-sectional and angiographic retinal imaging for micron-level diagnosis — technology rarely available in Ranchi.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Emergency Eye Care",
+        "description": "Same-day urgent evaluation and treatment for eye injuries, sudden vision loss, acute eye pain, and severe infections.",
+        "icon": "AlertCircle"
+      },
+      {
+        "name": "Fundus Photography",
+        "description": "Wide-field color retinal imaging for documentation, disease monitoring, and patient education.",
+        "icon": "Camera"
+      }
+    ],
+    "specialistIntro": "The difference between an average eye hospital and the best eye hospital in Ranchi comes down to three things: who leads the clinical team, what technology they have, and how they treat patients. At Neurovision Clinic, the clinical team is led by Dr. Dibya Prabha — one of the few fellowship-trained retina specialists in Ranchi, with advanced surgical training from LVP Eye Institute Hyderabad. The technology includes OCT and OCTA retinal imaging (which most eye facilities in Ranchi do not have), modern phacoemulsification for cataract surgery, and a full suite of diagnostic equipment. And the patient experience is built on transparency: Rs. 500 consultations, detailed written surgical quotes, and treatment recommendations based on what you genuinely need — not on what generates the most revenue. Neurovision Clinic serves patients from across Ranchi, Jharkhand, Bihar, West Bengal, and Chhattisgarh. When patients travel hours to see our ophthalmologist, it is because they have learned that not all eye hospitals are the same.",
+    "whyChooseUs": [
+      "Led by a fellowship-trained retina specialist (LVP Eye Institute Hyderabad) — clinical leadership most eye facilities in Ranchi cannot match",
+      "Advanced diagnostic technology on-site (OCT, OCTA, Fundus Photography, Visual Field Testing) — same-day diagnosis, no external labs",
+      "5000+ successful eye surgeries with 98%+ cataract success rate — outcomes that speak for themselves",
+      "Full spectrum of eye care — glasses prescription, medical treatment, laser procedures, and complex eye surgery — all under one roof",
+      "Emergency eye care with same-day evaluation — we prioritize acute vision-threatening conditions",
+      "Transparent, affordable pricing: Rs. 500 consultation, detailed written surgical quotes, insurance assistance provided"
     ]
   }
 ]

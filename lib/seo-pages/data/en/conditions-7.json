@@ -114,6 +114,14 @@
       "If there are new personality changes — apathy, social withdrawal, disinhibition, or paranoia",
       "For a baseline evaluation if there is a strong family history of dementia",
       "For regular follow-ups if already diagnosed — medication review, progression assessment, and caregiver support"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature classifies dementia primarily as Alzheimer's disease, vascular dementia, or mixed type. Risk factors include age, hypertension, diabetes, and low education.",
+        "neurovisionObservation": "Dr. Yuvraj Lahre at Neurovision observes that vascular dementia is far more common than Alzheimer's in the Jharkhand elderly population — likely driven by decades of undiagnosed and untreated hypertension. Many patients from rural Jharkhand have never had a blood pressure check before presenting with cognitive decline at age 60–65.",
+        "treatmentModification": "Our workup for cognitive decline in Jharkhand patients starts with aggressive blood pressure monitoring and a vascular risk panel. We educate families in Hindi that controlling blood pressure can slow further decline, and we train community health workers in Ranchi's peripheral blocks to screen elderly residents for hypertension.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -230,6 +238,14 @@
       "If MS symptoms are worsening or you suspect a relapse — prompt evaluation distinguishes true relapses from pseudo-relapses",
       "If on a DMT and experiencing side effects — alternatives can be discussed rather than stopping treatment",
       "For regular monitoring — clinical examination every 6 months and annual surveillance MRI"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Multiple sclerosis is classically described as a disease of temperate latitudes with low prevalence in tropical regions. Vitamin D deficiency is a well-established risk factor.",
+        "neurovisionObservation": "At Neurovision, Dr. Yuvraj Lahre is diagnosing MS more frequently in young Jharkhand women than historical data would predict. Despite abundant sunlight in Jharkhand, cultural practices of full-body clothing and limited outdoor time for women result in surprisingly high vitamin D deficiency rates — challenging the latitude-based assumption that tropical populations are protected from MS.",
+        "treatmentModification": "We check vitamin D levels in every suspected MS patient and initiate aggressive supplementation where deficient. We counsel patients in Hindi about the importance of 15–20 minutes of morning sunlight exposure on arms and legs. We also maintain a low threshold for MRI brain with contrast in young women presenting with transient neurological symptoms.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -272,7 +288,7 @@
       }
     ],
     "relatedPages": [
-      "dizziness-specialist-in-ranchi",
+      "when-to-see-a-neurologist",
       "neurologist-in-ranchi",
       "best-neurologist-in-ranchi",
       "mri-scan-in-ranchi",
@@ -345,6 +361,14 @@
       "If vertigo attacks are recurrent and interfering with daily activities, work, or safety",
       "If BPPV symptoms persist after attempting self-treatment — incorrect maneuvers can move crystals into a different canal",
       "If you have vertigo with hearing loss — Meniere's disease and acoustic neuroma are treatable causes"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature classifies vertigo as peripheral (BPPV, vestibular neuritis, Meniere's) or central (brainstem stroke, vestibular migraine). BPPV is the most common cause worldwide.",
+        "neurovisionObservation": "Dr. Yuvraj Lahre at Neurovision sees a high incidence of cervical vertigo in Jharkhand patients — particularly women who carry heavy water pots and firewood on their heads for kilometres daily. The chronic cervical strain from head-loading causes proprioceptive dysfunction that mimics BPPV but does not respond to Epley manoeuvre.",
+        "treatmentModification": "We perform a detailed neck examination and cervical spine X-ray before diagnosing BPPV in patients from rural Jharkhand. When cervical vertigo is confirmed, a course of physiotherapy targeting the cervical spine often resolves symptoms that would otherwise be labelled as treatment-resistant BPPV.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -459,6 +483,14 @@
       "If facial paralysis is accompanied by ear pain, rash, or hearing loss — these suggest Ramsay Hunt syndrome needing urgent antivirals",
       "If your eye becomes red, painful, or vision becomes blurry — corneal exposure requires immediate eye care",
       "For follow-up monitoring of recovery — Dr. Lahre tracks facial function and adjusts management for incomplete recovery"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard otolaryngology literature describes Bell's palsy as an acute, idiopathic facial nerve paralysis that is typically self-limiting, with corticosteroids improving recovery rates if started within 72 hours.",
+        "neurovisionObservation": "Dr. Yuvraj Lahre at Neurovision observes a seasonal spike in Bell's palsy cases in Ranchi during the monsoon months (July–September). We suspect a viral trigger linked to the spike in upper respiratory infections during this period, but the monsoon clustering is distinct from the year-round incidence reported in Western literature.",
+        "treatmentModification": "We counsel patients in Hindi that even though one side of the face is paralysed, the vast majority recover fully within 3–6 months with early steroid treatment. We teach eye protection techniques (lubricating drops, taping the eyelid at night) and facial exercises at the first visit.",
+        "clinician": "dr-lahre"
+      }
     ]
   }
 ]

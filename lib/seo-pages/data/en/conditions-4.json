@@ -110,6 +110,14 @@
       "If your symptoms are worsening or spreading",
       "If you have balance problems or frequent falls — these can be neuropathy-related",
       "If over-the-counter pain medications are ineffective"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature states peripheral neuropathy in working-age adults is most commonly caused by diabetes, alcohol use, or vitamin deficiencies.",
+        "neurovisionObservation": "At Neurovision, Dr. Yuvraj Lahre sees a distinct pattern in Jharkhand patients: heavy metal toxicity from unregulated mining areas — particularly the Dhanbad–Bokaro coal belt and abandoned mica mines near Koderma — frequently presents as early-onset peripheral neuropathy, which local GPs often misdiagnose as diabetic nerve pain.",
+        "treatmentModification": "Our first step for patients from the Dhanbad belt is always a heavy metal panel — blood lead, arsenic, and mercury levels — before prescribing standard nerve-pain blockers. When toxicity is confirmed, chelation therapy combined with removal from the exposure source yields dramatic improvement.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -216,6 +224,14 @@
       "If you notice weakness in your grip or tendency to drop objects",
       "If your symptoms interfere with work or daily activities",
       "If you see wasting (thinning) of the muscles at the base of your thumb — this indicates advanced nerve damage"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature describes carpal tunnel syndrome as a compression neuropathy associated with repetitive hand movements, obesity, diabetes, and pregnancy.",
+        "neurovisionObservation": "Dr. Yuvraj Lahre at Neurovision sees carpal tunnel disproportionately in women from Ranchi's tribal hinterland who spend 6–8 hours daily hand-grinding millets and rice on traditional stone grinders. This repetitive high-resistance motion is biomechanically distinct from the keyboard-related carpal tunnel seen in urban populations.",
+        "treatmentModification": "We explain the mechanism in Hindi, showing patients how the grinding motion compresses the median nerve. For mild cases, night splinting and ergonomic changes to grinding posture often suffice. We recommend motorised grain mills where feasible.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -257,7 +273,8 @@
       "eye-hospital-in-ranchi",
       "retinal-detachment-surgery-in-ranchi",
       "vision-loss-treatment-in-ranchi",
-      "eye-pain-treatment-in-ranchi"
+      "eye-pain-treatment-in-ranchi",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -322,6 +339,14 @@
       "If you notice a white/yellow fluid level in your eye when looking in a mirror",
       "If you have had recent eye surgery and develop new floaters, pain, or decreasing vision",
       "After any penetrating eye injury — seek emergency eye care even if vision seems okay initially"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Endophthalmitis is a severe intraocular infection classified as exogenous (post-surgical, post-traumatic) or endogenous. It is an ophthalmic emergency requiring intravitreal antibiotics and often vitrectomy.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision manages post-traumatic endophthalmitis from penetrating eye injuries in Jharkhand's agricultural and mining workers — injuries from flying stone chips during mining, thorn penetrations during farming, and metallic foreign bodies from informal welding work without eye protection — that become infected within 24–48 hours.",
+        "treatmentModification": "We perform immediate vitreous tap for culture and Gram stain, administer intravitreal antibiotics (vancomycin + ceftazidime) on presentation, and proceed to vitrectomy within hours rather than days. We counsel workers in Hindi that wearing basic polycarbonate safety glasses costs under Rs. 200 and can prevent a blinding infection.",
+        "clinician": "dr-prabha"
+      }
     ]
   }
 ]

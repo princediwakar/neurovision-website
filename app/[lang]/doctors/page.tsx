@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/shared/page-header";
 import Image from "next/image";
 import CTA from "@/components/sections/cta";
 import { getTranslations } from "next-intl/server";
+import { resolveSlug } from "@/lib/seo-pages/registry";
 
 export default async function DoctorsPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -89,6 +90,12 @@ export default async function DoctorsPage({ params }: { params: Promise<{ lang: 
               <p className="text-muted-foreground leading-relaxed">
                 {t("lahreBio")}
               </p>
+              <a
+                href={lang === "hi" ? `/hi/${resolveSlug("dr-yuvraj-lahre-neurologist-ranchi", "hi")}` : `/dr-yuvraj-lahre-neurologist-ranchi`}
+                className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+              >
+                {t("viewFullProfile")}
+              </a>
             </div>
           </div>
         </div>
@@ -140,6 +147,12 @@ export default async function DoctorsPage({ params }: { params: Promise<{ lang: 
               <p className="text-muted-foreground leading-relaxed">
                 {t("prabhaBio")}
               </p>
+              <a
+                href={lang === "hi" ? `/hi/${resolveSlug("dr-dibya-prabha-ophthalmologist-ranchi", "hi")}` : `/dr-dibya-prabha-ophthalmologist-ranchi`}
+                className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+              >
+                {t("viewFullProfile")}
+              </a>
             </div>
           </div>
         </div>

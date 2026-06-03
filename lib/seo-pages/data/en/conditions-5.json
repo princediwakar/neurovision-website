@@ -37,7 +37,8 @@
       "retinal-detachment-surgery-in-ranchi",
       "eye-hospital-in-ranchi",
       "oct-scan-in-ranchi",
-      "vision-loss-treatment-in-ranchi"
+      "vision-loss-treatment-in-ranchi",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalProcedure",
@@ -143,7 +144,8 @@
       "eye-hospital-in-ranchi",
       "oct-scan-in-ranchi",
       "octa-scan-in-ranchi",
-      "vision-loss-treatment-in-ranchi"
+      "vision-loss-treatment-in-ranchi",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -251,7 +253,8 @@
       "oct-scan-in-ranchi",
       "octa-scan-in-ranchi",
       "fundus-photography-in-ranchi",
-      "vision-loss-treatment-in-ranchi"
+      "vision-loss-treatment-in-ranchi",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -324,6 +327,14 @@
       "If you notice a bump, lump, or thickening on your eyelid that doesn't heal",
       "Annual comprehensive dilated eye exam for everyone — many eye tumors are found incidentally",
       "If you have a history of skin melanoma — you need annual eye exams (higher risk of eye melanoma)"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ocular oncology literature describes retinoblastoma as the most common primary intraocular malignancy of childhood, with survival rates exceeding 95% in developed countries when diagnosed early.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees retinoblastoma in Jharkhand children at advanced stages — Reese-Ellsworth group D and E — where the tumour has already filled most of the eye. Delayed diagnosis occurs because families from rural districts interpret the white pupillary reflex (leukocoria) as 'nazar dosh' (evil eye) rather than a medical emergency, and seek traditional healing before consulting a doctor.",
+        "treatmentModification": "We educate paediatricians in Ranchi and district hospitals to check for leukocoria with a simple pen-torch test during every child's routine check-up and counsel parents in Hindi that 'bachche ki aankh ki putli mein safed chamak dikhe toh turant aankh ke doctor ko dikhayein' (a white glow in a child's pupil means see an eye doctor immediately).",
+        "clinician": "dr-prabha"
+      }
     ]
   }
 ]

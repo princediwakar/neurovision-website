@@ -111,6 +111,14 @@
       "If you feel unusually stiff, slow, or unsteady when walking",
       "If you have unexplained loss of smell along with any motor symptoms",
       "For regular follow-ups if already diagnosed — optimal treatment requires ongoing adjustment"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature identifies Parkinson's disease as a neurodegenerative disorder linked to age, genetics, and environmental factors. Pesticide exposure is cited as a risk factor in Western epidemiological studies.",
+        "neurovisionObservation": "Dr. Yuvraj Lahre at Neurovision observes early-onset Parkinson's in agricultural workers from Jharkhand's paddy-growing belt — Ranchi, Lohardaga, and Gumla — who have decades of exposure to organophosphate pesticides without protective equipment. These patients present 10–15 years younger than the typical Parkinson's onset age.",
+        "treatmentModification": "We take a detailed occupational history for every movement disorder patient from Jharkhand and initiate levodopa earlier in this subset due to faster disease progression. We also counsel on pesticide safety in Hindi for family members still working in agriculture.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -235,6 +243,14 @@
       "If colors appear dull or yellowed",
       "Annual eye exams after age 60 for early cataract detection",
       "If you have diabetes — regular eye exams are essential as cataracts develop earlier"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard ophthalmology practice treats cataract with phacoemulsification and intraocular lens implantation, typically when the cataract causes visually significant symptoms affecting daily activities.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision sees a distinct pattern in Jharkhand's tribal population: dense, brunescent cataracts presenting at a younger age (45–55 years) than typical senile cataracts. Chronic UV-B exposure from outdoor agricultural and mining labour, combined with high rates of smoking and bidis (hand-rolled tobacco) in men, accelerates lens protein denaturation.",
+        "treatmentModification": "For dense brunescent cataracts common in this population, we use a manual small-incision cataract surgery (MSICS) technique rather than phacoemulsification when the nucleus is too hard — MSICS is equally effective, faster, and more cost-effective for these advanced cataracts. We counsel patients in Hindi about UV protection and smoking cessation for the fellow eye.",
+        "clinician": "dr-prabha"
+      }
     ]
   },
   {
@@ -283,7 +299,8 @@
       "corneal-ulcer-treatment-in-ranchi",
       "oct-scan-in-ranchi",
       "visual-field-testing-in-ranchi",
-      "when-to-see-an-ophthalmologist"
+      "when-to-see-an-ophthalmologist",
+      "best-eye-doctor-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -352,6 +369,14 @@
       "If you have been using steroid medications (eye drops, inhalers, creams) long-term",
       "Immediately if you experience sudden eye pain, redness, blurred vision, and halos — acute glaucoma emergency",
       "For regular follow-ups if already diagnosed — glaucoma requires lifelong monitoring"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard glaucoma guidelines emphasise intraocular pressure reduction through topical medications, laser trabeculoplasty, or filtration surgery. Regular visual field testing and optic nerve head analysis are standard for monitoring progression.",
+        "neurovisionObservation": "Dr. Dibya Prabha at Neurovision notes that glaucoma in Jharkhand is diagnosed dangerously late — over 70% of primary open-angle glaucoma patients present with advanced cupping and significant visual field loss at the first visit. This is because glaucoma remains asymptomatic until advanced stages, and routine eye check-ups are uncommon in Jharkhand's rural population until vision is noticeably affected.",
+        "treatmentModification": "We screen every patient over 40 who walks into Neurovision for intraocular pressure and optic nerve head appearance, regardless of the reason for their visit. We explain in Hindi that glaucoma is 'aankh ki chori se hoti bimari' (the thief of sight) — silent until late stages. We offer affordable generic latanoprost and timolol and teach proper eye drop instillation technique.",
+        "clinician": "dr-prabha"
+      }
     ]
   }
 ]

@@ -118,6 +118,14 @@
       "Sudden, severe headache unlike any you have had before (thunderclap headache)",
       "Headaches that wake you from sleep or are worse in the morning",
       "New headaches after age 50"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature states that migraine is primarily managed through trigger avoidance, acute abortive medications, and preventive drugs like beta-blockers or anti-CGRP monoclonal antibodies.",
+        "neurovisionObservation": "At Neurovision, Dr. Yuvraj Lahre observes that patients across Ranchi and rural Jharkhand have a high burden of heat-triggered migraines during the intense April–June summer months, with dehydration from outdoor labour compounding the problem. This seasonal pattern is far more pronounced here than in temperate regions.",
+        "treatmentModification": "Our approach for Jharkhand patients includes pre-summer preventive medication initiation in March, structured hydration protocols for outdoor workers, and counselling in Hindi about electrolyte balance — steps rarely emphasised in standard Western migraine guidelines.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -160,7 +168,7 @@
     ],
     "relatedPages": [
       "neurologist-in-ranchi",
-      "seizure-treatment-in-ranchi",
+      "signs-of-neurological-problems",
       "eeg-test-in-ranchi",
       "mri-scan-in-ranchi",
       "ct-scan-in-ranchi",
@@ -237,6 +245,14 @@
       "If you experience new or worsening medication side effects",
       "Before planning a pregnancy if you have epilepsy",
       "If you have episodes of unexplained falls or loss of awareness"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard medical literature identifies epilepsy causes as genetic, structural brain abnormalities, head trauma, and infections. Neurocysticercosis is acknowledged as a cause in endemic regions but is often underemphasised in global treatment guidelines.",
+        "neurovisionObservation": "Dr. Yuvraj Lahre at Neurovision sees a disproportionate number of adult-onset epilepsy cases in Jharkhand caused by neurocysticercosis — tapeworm larvae in the brain — linked to free-range pig farming and undercooked pork consumption in rural households across Ranchi, Gumla, and Simdega districts.",
+        "treatmentModification": "Before starting long-term anti-epileptic drugs, we routinely order a contrast MRI brain and serum cysticercal serology for patients from rural Jharkhand. Treating the underlying neurocysticercosis often resolves seizures without lifelong medication.",
+        "clinician": "dr-lahre"
+      }
     ]
   },
   {
@@ -355,6 +371,14 @@
       "For post-stroke follow-up — regular appointments are essential to monitor recovery and adjust treatment",
       "If you have had a TIA (mini-stroke) — this is a warning sign; seek urgent evaluation",
       "If you have multiple stroke risk factors — preventive consultation with Dr. Lahre can significantly reduce your risk"
+    ],
+    "clinicalObservations": [
+      {
+        "standardView": "Standard stroke protocols emphasise thrombolysis within 4.5 hours and secondary prevention with antiplatelets and blood pressure control.",
+        "neurovisionObservation": "At Neurovision, Dr. Yuvraj Lahre has found that stroke patients from Jharkhand's interior districts — Chatra, Latehar, Garhwa — routinely present 24–72 hours after symptom onset because local primary health centres lack CT scanners and the nearest stroke-ready hospital is often in Ranchi, 150+ km away.",
+        "treatmentModification": "We focus heavily on secondary prevention and aggressive rehabilitation since the acute thrombolysis window is typically missed. We also counsel families in Hindi about recognising stroke symptoms early and have developed a regional referral network with district hospitals.",
+        "clinician": "dr-lahre"
+      }
     ]
   }
 ]

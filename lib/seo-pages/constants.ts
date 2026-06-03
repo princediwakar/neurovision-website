@@ -48,6 +48,13 @@ export const CLINIC = {
     "West Bengal",
     "Chhattisgarh",
   ],
+  pressMentions: [] as {
+    outlet: string;
+    title: string;
+    url: string;
+    date: string;
+    doctor: "lahre" | "prabha";
+  }[],
 } as const;
 
 export const DOCTORS = {
