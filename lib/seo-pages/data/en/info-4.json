@@ -1,5 +1,224 @@
 [
   {
+    "slug": "stroke-warning-signs",
+    "category": "info",
+    "title": "Stroke Warning Signs",
+    "metaTitle": "Stroke Warning Signs: BE FAST Guide to Recognizing Stroke Symptoms | Neurovision Clinic Ranchi",
+    "metaDescription": "Learn the BE FAST stroke warning signs: Balance, Eyesight, Face, Arm, Speech, Time. Understand ischemic vs hemorrhagic stroke, risk factors, and why every minute matters for stroke treatment.",
+    "keywords": [
+      "stroke warning signs",
+      "BE FAST stroke",
+      "stroke symptoms",
+      "ischemic vs hemorrhagic stroke",
+      "stroke risk factors",
+      "signs of stroke",
+      "brain attack",
+      "stroke treatment Ranchi",
+      "neurologist for stroke",
+      "emergency stroke care Jharkhand"
+    ],
+    "hero": {
+      "label": "Emergency Awareness",
+      "title": "Stroke Warning Signs",
+      "subtitle": "Stroke is a medical emergency where every minute counts. Recognizing the warning signs using the BE FAST method can save a life and reduce long-term disability."
+    },
+    "sections": [
+      {
+        "heading": "Understanding Stroke: A Brain Attack",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "A stroke, often called a brain attack, occurs when blood supply to a part of the brain is interrupted or severely reduced, depriving brain tissue of oxygen and nutrients. Within minutes, brain cells begin to die, and with each passing minute, approximately 1.9 million neurons, 14 billion synapses, and 12 kilometers of myelinated fibers are lost.",
+              "There are two major types of stroke. Ischemic stroke, accounting for approximately 87 percent of all strokes, occurs when a blood clot blocks a cerebral artery, either from a thrombus formed at the site of an atherosclerotic plaque in a cerebral or carotid artery, or from an embolus originating in the heart in conditions such as atrial fibrillation or from an atherosclerotic plaque in the aortic arch or carotid artery.",
+              "Hemorrhagic stroke accounts for about 13 percent of strokes but a disproportionately higher share of mortality, and occurs when a weakened blood vessel ruptures, bleeding into the brain parenchyma (intracerebral hemorrhage) or into the subarachnoid space surrounding the brain (subarachnoid hemorrhage). Intracerebral hemorrhage is most commonly caused by chronic hypertension damaging small penetrating arteries, while subarachnoid hemorrhage is most frequently caused by rupture of a cerebral aneurysm.",
+              "A transient ischemic attack, or TIA, is a temporary blockage that produces stroke symptoms lasting less than 24 hours, usually minutes to an hour, without causing permanent brain infarction. A TIA is a critical warning sign, as approximately 10 to 15 percent of patients with a TIA will experience a full stroke within 90 days, with half of those occurring within the first 48 hours."
+            ]
+          }
+        ],
+        "icon": "AlertTriangle"
+      },
+      {
+        "heading": "The BE FAST Acronym: Recognizing Stroke Symptoms",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "The BE FAST acronym is a simple, memorable tool for recognizing the most common signs of stroke and emphasizes the urgency of timely action."
+            ]
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "title": "B — Balance",
+                "description": "Sudden loss of balance or coordination, difficulty walking, dizziness, or a sense of the room spinning.",
+                "icon": "Activity"
+              },
+              {
+                "title": "E — Eyesight",
+                "description": "Sudden vision changes including blurred vision, double vision, or loss of vision in one or both eyes, which may result from involvement of the occipital lobe, brainstem, or optic pathways.",
+                "icon": "Eye"
+              },
+              {
+                "title": "F — Face",
+                "description": "Ask the person to smile and observe whether one side of the face droops or feels numb; facial asymmetry is a hallmark of stroke affecting the motor cortex or facial nerve pathways.",
+                "icon": "Target"
+              },
+              {
+                "title": "A — Arm",
+                "description": "Ask the person to raise both arms and check whether one arm drifts downward or cannot be raised at all, indicating unilateral motor weakness.",
+                "icon": "Activity"
+              },
+              {
+                "title": "S — Speech",
+                "description": "Ask the person to repeat a simple sentence and listen for slurred speech, inability to find words, or incomprehensible speech, reflecting involvement of language centers in the dominant hemisphere.",
+                "icon": "Zap"
+              },
+              {
+                "title": "T — Time",
+                "description": "If any of these signs are present, even if they resolve quickly, call emergency services immediately; note the time when symptoms first appeared because it determines eligibility for time-sensitive treatments.",
+                "icon": "Clock"
+              }
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Beyond BE FAST, other stroke symptoms include sudden severe headache with no known cause, which may indicate subarachnoid hemorrhage; sudden confusion or altered mental status; and sudden numbness or weakness of the leg as well. The key principle is that stroke symptoms are acute in onset and typically affect one side of the body."
+            ]
+          }
+        ],
+        "icon": "Brain"
+      },
+      {
+        "heading": "Time Is Brain: The Critical Treatment Window",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "The principle that time is brain underscores the urgency of stroke treatment. Intravenous thrombolysis with alteplase, a recombinant tissue plasminogen activator that dissolves clots, is the cornerstone of acute ischemic stroke therapy but is only approved for administration within 4.5 hours of symptom onset, and its effectiveness declines sharply with time.",
+              "After 4.5 hours and up to 24 hours, selected patients may still benefit from mechanical thrombectomy, a procedure in which an interventional neuroradiologist or neurosurgeon threads a catheter from the groin or wrist to the occluded cerebral artery and retrieves or aspirates the clot, restoring blood flow. The therapeutic window for thrombectomy extends to 24 hours in carefully selected patients with a small core infarct and significant salvageable penumbra identified by advanced CT perfusion or MRI diffusion-perfusion imaging.",
+              "For hemorrhagic stroke, treatment focuses on controlling blood pressure, reversing any coagulopathy, managing intracranial pressure, and in selected cases, surgical evacuation of the hematoma or clipping or coiling of a ruptured aneurysm. Every minute of delay in restoring blood flow or controlling hemorrhage translates into greater brain tissue loss and worse functional outcomes. This is why stroke is always a 108 emergency and why one should never wait at home to see if symptoms resolve."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Golden Hour Principle",
+            "text": "The number needed to treat for a favorable outcome with alteplase is approximately 5 within the first 90 minutes, 9 within 91 to 180 minutes, and 14 within 181 to 270 minutes. Dr. Yuvraj Lahre emphasizes that patients arriving at the hospital within the golden hour have the best chance of returning to independent life."
+          }
+        ],
+        "icon": "Clock"
+      },
+      {
+        "heading": "Risk Factors and Prevention Strategies",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "The majority of strokes are preventable through identification and management of modifiable risk factors. Hypertension is the single most important modifiable risk factor, present in approximately 70 percent of first stroke patients, and lowering systolic blood pressure by even 10 mmHg reduces stroke risk by approximately one-third."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Atrial fibrillation increases stroke risk fivefold by allowing blood to stagnate and form clots in the left atrial appendage; anticoagulation reduces this risk by 60 to 70 percent.",
+              "Diabetes mellitus accelerates atherosclerosis and increases stroke risk two to fourfold; maintaining hemoglobin A1c below 7 percent is the recommended target for most patients.",
+              "Dyslipidemia, particularly elevated LDL cholesterol, contributes to atherosclerotic plaque formation; statin therapy reduces first stroke risk by approximately 25 percent.",
+              "Smoking doubles the risk of ischemic stroke, and cessation reduces risk to near that of nonsmokers within five years.",
+              "Physical inactivity, obesity, and diets high in sodium and low in fruits and vegetables are independent risk factors.",
+              "Excessive alcohol consumption increases both ischemic and hemorrhagic stroke risk.",
+              "Carotid artery stenosis, prior TIA or stroke, sickle cell disease, and certain autoimmune conditions causing vasculitis."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "Comprehensive stroke prevention involves a combination of pharmacological management of vascular risk factors, antiplatelet or anticoagulant therapy where indicated, and aggressive lifestyle modification."
+            ]
+          }
+        ],
+        "icon": "Heart"
+      },
+      {
+        "heading": "What to Do While Waiting for Emergency Services",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "If you suspect someone is having a stroke, call 108 immediately. Do not drive the person to the hospital yourself unless there is absolutely no alternative, as paramedics can begin assessment, provide basic life support, and alert the receiving hospital's stroke team to prepare for your arrival, significantly reducing door-to-needle time."
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Note the exact time",
+                "description": "Record when symptoms began or when the person was last seen normal — this is critical information the emergency team will need."
+              },
+              {
+                "title": "Position the person safely",
+                "description": "Lay the person flat with the head and shoulders slightly elevated on a pillow if possible. If unconscious, place them in the recovery position on their side to maintain an open airway and allow secretions to drain."
+              },
+              {
+                "title": "Do not give food or drink",
+                "description": "Do not give the person anything to eat or drink, as stroke can impair swallowing and increase the risk of aspiration."
+              },
+              {
+                "title": "Do not administer medication",
+                "description": "Do not administer aspirin or any other medication unless specifically instructed by emergency medical personnel — if the stroke is hemorrhagic rather than ischemic, aspirin can worsen bleeding."
+              },
+              {
+                "title": "Loosen tight clothing",
+                "description": "Loosen any tight clothing around the neck and chest to facilitate breathing."
+              },
+              {
+                "title": "Stay calm and monitor",
+                "description": "Speak reassuringly and provide comfort while continuously monitoring consciousness and breathing. If the person stops breathing and you are trained in CPR, begin chest compressions."
+              }
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Post-Stroke Care in Ranchi",
+            "text": "Dr. Yuvraj Lahre at Neurovision Clinic provides comprehensive post-stroke neurological care and secondary prevention, though acute stroke treatment must be initiated at a designated stroke-ready hospital."
+          }
+        ],
+        "icon": "AlertCircle"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can stroke symptoms come and go, and does that mean the danger is over?",
+        "answer": "Transient stroke symptoms that resolve completely are known as a transient ischemic attack or TIA, and they are a medical emergency, not a sign that the danger has passed. A TIA is a critical warning that a full stroke may be imminent, with approximately 10 to 15 percent of patients experiencing a stroke within 90 days, half of which occur within the first 48 hours. The ABCD2 score, which considers age, blood pressure, clinical features, duration of symptoms, and presence of diabetes, helps stratify the short-term stroke risk. Even when symptoms resolve, a TIA demands urgent neurological evaluation including brain imaging, vascular imaging of the carotid and vertebral arteries, cardiac evaluation for atrial fibrillation and other embolic sources, and comprehensive risk factor assessment. Dr. Yuvraj Lahre strongly advises against the common mistake of dismissing resolved symptoms and recommends immediate evaluation at Neurovision Clinic or an emergency department."
+      },
+      {
+        "question": "Are strokes only a problem for older people?",
+        "answer": "While advancing age is the strongest non-modifiable risk factor, with stroke risk doubling for each decade after age 55, strokes can and do occur in young adults and even children. Approximately 10 to 15 percent of all strokes occur in adults aged 18 to 50, and the incidence of ischemic stroke in younger adults has been rising, partly attributable to increasing rates of obesity, diabetes, hypertension, and substance use in this age group. Causes of stroke in young adults differ from those in the elderly and more often include arterial dissection from trauma or neck manipulation, cardioembolism from undiagnosed structural heart defects such as patent foramen ovale, hypercoagulable states, vasculitis, moyamoya disease, and recreational drug use including cocaine and amphetamines. The key message is that age does not exclude stroke, and a sudden onset of focal neurological symptoms in a young person should be evaluated with the same urgency as in an older adult. Dr. Yuvraj Lahre at Neurovision Clinic has extensive experience evaluating and managing stroke across all age groups."
+      },
+      {
+        "question": "Can you recover fully after a stroke?",
+        "answer": "Recovery after stroke depends on multiple factors including the size and location of the infarct or hemorrhage, the patient's age and premorbid health, the promptness of acute treatment, and the intensity of rehabilitation. With timely thrombolysis or thrombectomy and comprehensive rehabilitation, many patients achieve excellent recovery, with approximately 10 percent recovering almost completely and another 25 percent recovering with only minor impairments. However, stroke remains a leading cause of serious long-term disability, with about 40 percent of survivors left with moderate to severe impairments. The brain exhibits neuroplasticity, the ability of surviving neurons to form new connections and reorganize functional networks, which is the basis for recovery. This plasticity is most active in the first 3 to 6 months post-stroke, making early and intensive rehabilitation critical. Physical therapy restores motor function and gait, occupational therapy addresses activities of daily living, speech and language therapy targets aphasia and dysphagia, and cognitive rehabilitation addresses deficits in memory, attention, and executive function. Psychological support is essential given the high rates of post-stroke depression and anxiety. Dr. Yuvraj Lahre coordinates comprehensive post-stroke care at Neurovision Clinic, addressing medical secondary prevention alongside rehabilitation needs."
+      },
+      {
+        "question": "What is the difference between ischemic and hemorrhagic stroke treatment?",
+        "answer": "The treatment approaches for ischemic and hemorrhagic stroke are fundamentally different, which is why a CT scan is always performed first in the emergency department to distinguish between them. Ischemic stroke treatment focuses on restoring blood flow: intravenous alteplase within 4.5 hours dissolves the clot, and mechanical thrombectomy retrieves large clots from major cerebral arteries within 24 hours in eligible patients. After the acute phase, antiplatelet therapy such as aspirin or clopidogrel is started to prevent recurrent ischemic events, along with management of vascular risk factors. For hemorrhagic stroke, the priority is controlling active bleeding rather than breaking up clots, and administering a thrombolytic or antiplatelet agent could be catastrophic. Treatment involves aggressive blood pressure reduction, reversal of any anticoagulant medications with specific reversal agents, management of elevated intracranial pressure through head elevation, hyperventilation, osmotic therapy with mannitol or hypertonic saline, and in selected cases, neurosurgical evacuation of the hematoma or decompressive craniectomy. For subarachnoid hemorrhage from a ruptured aneurysm, early surgical clipping or endovascular coiling of the aneurysm is essential to prevent catastrophic rebleeding, which carries a mortality exceeding 70 percent. Dr. Yuvraj Lahre emphasizes that the critical first step distinguishing ischemic from hemorrhagic stroke is why every suspected stroke must be evaluated in an emergency department without delay."
+      }
+    ],
+    "relatedPages": [
+      "stroke-rehabilitation-in-ranchi",
+      "neurologist-in-ranchi",
+      "when-to-see-a-neurologist",
+      "signs-of-neurological-problems",
+      "dr-yuvraj-lahre-neurologist-ranchi",
+      "ct-scan-in-ranchi",
+      "mri-scan-in-ranchi"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "MedicalClinic",
+    "callToAction": "Time lost is brain lost."
+  },
+  {
     "slug": "signs-of-eye-problems",
     "category": "info",
     "title": "Signs of Eye Problems",
@@ -227,444 +446,5 @@
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
     "callToAction": "Your eyes are irreplaceable — and the warning signs of serious eye problems are often subtle."
-  },
-  {
-    "slug": "types-of-eye-conditions",
-    "category": "info",
-    "title": "Types of Eye Conditions",
-    "metaTitle": "Types of Eye Conditions: Retinal, Corneal, Lens & Optic Nerve Disorders | Neurovision Clinic Ranchi",
-    "metaDescription": "Comprehensive guide to the types of eye conditions — from retinal diseases (macular degeneration, diabetic retinopathy, retinal detachment) to corneal disorders, cataract, glaucoma, and neuro-ophthalmic conditions. Expert insight from Dr. Dibya Prabha, Retina Specialist, Neurovision Clinic Ranchi.",
-    "keywords": [
-      "types of eye conditions",
-      "common eye diseases",
-      "retinal conditions",
-      "corneal diseases",
-      "eye disorders list",
-      "macular degeneration",
-      "diabetic retinopathy",
-      "glaucoma types",
-      "ophthalmologist Ranchi",
-      "retina specialist Jharkhand"
-    ],
-    "hero": {
-      "label": "Patient Education",
-      "title": "Types of Eye Conditions",
-      "subtitle": "The eye is a remarkably complex organ, and the range of conditions that can affect it is vast. Understand the major categories of eye disease — from the front of the eye to the back — and the treatments available at Neurovision Clinic, Ranchi."
-    },
-    "sections": [
-      {
-        "heading": "Retinal Conditions: Diseases of the Light-Sensing Layer",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "The retina is the thin layer of light-sensitive neural tissue lining the back of the eye — essentially an extension of the brain that converts focused light into electrical signals transmitted to the brain via the optic nerve. Retinal diseases are among the most vision-threatening because the retina has limited capacity for regeneration."
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Age-related macular degeneration (AMD) affects the macula — the central, most visually critical part of the retina responsible for reading, face recognition, and fine detail. Dry AMD involves progressive atrophy of the retinal pigment epithelium and photoreceptors; wet AMD involves abnormal blood vessel growth under the macula that leaks fluid and causes rapid central vision loss.",
-              "Diabetic retinopathy, the leading cause of preventable blindness in working-age adults, results from chronic high blood sugar damaging retinal capillaries, causing leakage (macular edema), vessel closure (ischemia), and abnormal new vessel growth (proliferative retinopathy).",
-              "Retinal detachment — where the retina separates from its underlying blood supply — is a surgical emergency requiring urgent repair with vitrectomy, scleral buckling, or pneumatic retinopexy.",
-              "Retinal vein occlusion (branch or central) causes sudden vision loss from blockage of venous outflow.",
-              "Macular hole is a full-thickness defect in the central retina causing a blind spot in central vision, treated with vitrectomy and gas tamponade.",
-              "Epiretinal membrane (macular pucker) is a thin layer of scar tissue on the macular surface that contracts and wrinkles the retina, causing metamorphopsia.",
-              "Retinitis pigmentosa is a group of inherited retinal dystrophies where rod photoreceptors progressively degenerate."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Dr. Dibya Prabha, with fellowship training in retina at LVP Eye Institute Hyderabad, provides specialized diagnosis and treatment for the full spectrum of retinal diseases at Neurovision Clinic."
-            ]
-          }
-        ],
-        "icon": "Eye"
-      },
-      {
-        "heading": "Corneal and Anterior Segment Conditions",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "The cornea is the transparent, dome-shaped front surface of the eye — the most powerful refractive element, accounting for approximately two-thirds of the eye's focusing power. Corneal conditions directly degrade the optical quality of the eye."
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Keratitis — infection or inflammation of the cornea — can be bacterial (especially in contact lens wearers — Pseudomonas and Staphylococcus), viral (herpes simplex — the leading cause of infectious corneal blindness), fungal (Fusarium, Aspergillus — associated with vegetative trauma), or Acanthamoeba (a protozoan in contact lens wearers exposed to tap water). Keratitis is an ophthalmological emergency because it can perforate the cornea within 24 to 48 hours.",
-              "Keratoconus is a progressive, non-inflammatory thinning and conical deformation of the cornea causing irregular astigmatism and vision loss — strongly associated with chronic eye rubbing and atopy.",
-              "Corneal dystrophies (Fuchs endothelial dystrophy, lattice dystrophy, granular dystrophy) are inherited conditions causing progressive corneal clouding.",
-              "Dry eye syndrome, the most common ocular surface disorder, involves tear film instability, hyperosmolarity, and inflammation — it is not simply a lack of tears but a complex disease requiring systematic management.",
-              "Pterygium is a fleshy, wing-shaped growth of conjunctival tissue onto the cornea, associated with chronic UV exposure, that can obstruct vision and cause astigmatism.",
-              "Corneal abrasions and recurrent erosion syndrome cause acute, intense pain and photophobia — the cornea has the highest density of sensory nerve endings of any tissue."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Dr. Dibya Prabha evaluates the cornea and anterior segment using slit lamp biomicroscopy with fluorescein staining at Neurovision Clinic."
-            ]
-          }
-        ],
-        "icon": "Scan"
-      },
-      {
-        "heading": "Lens Conditions: Cataract and Lens Disorders",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "The crystalline lens sits behind the iris and focuses light onto the retina, with the ability to change shape (accommodation) for near focusing — a capacity that progressively declines with age (presbyopia). Cataract — clouding of the crystalline lens — is the most common cause of reversible blindness worldwide and the most frequently performed surgery globally."
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Age-related cataract is nearly universal in older adults and comes in three main types: nuclear sclerotic (central lens hardening and yellowing), cortical (spoke-like peripheral opacities), and posterior subcapsular (plaque at the back of the lens, causing disproportionate glare and difficulty reading and driving at night).",
-              "Cataracts also result from diabetes (sorbitol pathway activation), prolonged corticosteroid use (topical, oral, inhaled, or injected), ocular trauma, previous intraocular surgery, radiation exposure, and congenital factors (rubella, metabolic disorders).",
-              "The definitive treatment is phacoemulsification with intraocular lens (IOL) implantation — a 15- to 30-minute outpatient procedure performed under topical anesthesia with a success rate exceeding 98 percent.",
-              "Modern premium IOLs include: aspheric IOLs (improved contrast sensitivity), toric IOLs (correct astigmatism), multifocal and extended depth of focus IOLs (reduce spectacle dependence for near and intermediate vision), and blue-light filtering IOLs.",
-              "Ectopia lentis — dislocation of the lens from its normal position — occurs in Marfan syndrome (upward dislocation), homocystinuria (downward dislocation), and trauma."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Dr. Dibya Prabha performs comprehensive cataract evaluation at Neurovision Clinic with optical biometry (IOL Master) for precise IOL power calculation."
-            ]
-          }
-        ],
-        "icon": "Circle"
-      },
-      {
-        "heading": "Glaucoma: The Silent Thief of Sight",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "Glaucoma is a group of optic neuropathies characterized by progressive degeneration of retinal ganglion cells, resulting in a characteristic pattern of optic nerve head cupping and visual field loss. It is the second leading cause of blindness worldwide and the leading cause of irreversible blindness — because the vision loss cannot be restored."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "The major types include:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Primary open-angle glaucoma (POAG) — the most common form, where the drainage angle is open but the trabecular meshwork is dysfunctional, causing elevated intraocular pressure (IOP) and gradual, asymptomatic peripheral vision loss.",
-              "Angle-closure glaucoma (acute and chronic) — where the peripheral iris blocks the trabecular meshwork, acutely (a painful, red eye with rock-hard IOP and a mid-dilated pupil — an ophthalmological emergency) or chronically (asymptomatic progressive angle closure).",
-              "Normal-tension glaucoma — optic nerve damage and visual field loss despite IOP within the normal range, associated with vascular dysregulation, nocturnal hypotension, and possibly impaired CSF pressure.",
-              "Secondary glaucomas — resulting from uveitis, steroid use, trauma, neovascularization (in diabetic retinopathy or vein occlusion), or pigment dispersion."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Risk factors include: elevated IOP (the only modifiable risk factor), age over 60, family history (first-degree relative increases risk 4- to 9-fold), African or Hispanic ancestry, high myopia, and thin central corneal thickness (which causes IOP to be underestimated)."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Treatment — medications (prostaglandin analogs, beta-blockers, alpha-agonists, carbonic anhydrase inhibitors), laser (selective laser trabeculoplasty for POAG, laser peripheral iridotomy for angle-closure), and surgery (trabeculectomy, drainage implants) — is aimed at lowering IOP, the only proven disease-modifying intervention."
-            ]
-          },
-          {
-            "type": "highlight",
-            "title": "Critical public health message",
-            "text": "Because POAG is asymptomatic until advanced, regular comprehensive eye examinations with optic nerve assessment and IOP measurement are essential for early detection."
-          }
-        ],
-        "icon": "AlertCircle"
-      },
-      {
-        "heading": "Neuro-Ophthalmic and Eyelid Conditions",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "Several conditions straddle the boundary between ophthalmology and neurology, and their management often requires collaboration — which is uniquely available at Neurovision Clinic where Dr. Dibya Prabha (Ophthalmology) and Dr. Yuvraj Lahre (Neurology) practice under the same roof."
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Optic neuritis — inflammation of the optic nerve, often the first manifestation of multiple sclerosis — presents with subacute, painful vision loss (worse with eye movement), reduced color vision (desaturation), and a relative afferent pupillary defect.",
-              "Ischemic optic neuropathy (anterior — AION, and posterior — PION) causes sudden, painless vision loss from infarction of the optic nerve head, with non-arteritic AION associated with vascular risk factors and a crowded optic disc, and arteritic AION from giant cell arteritis requiring emergency high-dose steroids.",
-              "Papilledema — bilateral optic disc swelling from raised intracranial pressure — demands urgent brain imaging to rule out a mass lesion and, if negative, measurement of CSF opening pressure and evaluation for idiopathic intracranial hypertension.",
-              "Cranial nerve palsies affecting eye movements — third nerve (oculomotor — ptosis, down-and-out eye, possible pupil involvement indicating a PCOM aneurysm), fourth nerve (trochlear — vertical diplopia), and sixth nerve (abducens — horizontal diplopia) — require neurological workup including MRI.",
-              "Thyroid eye disease (Graves' ophthalmopathy) causes proptosis, eyelid retraction, restrictive strabismus, and compressive optic neuropathy.",
-              "Eyelid conditions — ptosis (drooping eyelid), entropion and ectropion (inward or outward turning), and eyelid tumors (basal cell carcinoma, squamous cell carcinoma, sebaceous gland carcinoma) — complete the spectrum."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "The co-location of ophthalmology and neurology at Neurovision Clinic ensures that patients with neuro-ophthalmic conditions receive seamless, integrated care from both specialists."
-            ]
-          }
-        ],
-        "icon": "Brain"
-      }
-    ],
-    "faqs": [
-      {
-        "question": "What is the most common cause of blindness that is preventable?",
-        "answer": "Diabetic retinopathy is the leading cause of preventable blindness in working-age adults (aged 20 to 65) worldwide. The tragedy is that severe vision loss from diabetic retinopathy is almost entirely preventable with: (1) tight blood sugar and blood pressure control, which reduces the risk of developing retinopathy by up to 75 percent and slows progression of existing disease; (2) annual dilated eye examinations, which detect retinopathy in its asymptomatic, treatable stages — laser treatment at the right time reduces the risk of severe vision loss by over 90 percent; and (3) timely treatment with intravitreal anti-VEGF injections for diabetic macular edema and pan-retinal photocoagulation for proliferative retinopathy. Yet, a significant proportion of diabetics do not get annual eye exams, and retinopathy remains a leading cause of blindness. On a global scale, cataract is the leading cause of reversible blindness — but it is fully curable with a 15-minute surgery. Dr. Dibya Prabha emphasizes that a dilated eye examination for every diabetic, every year, is the most impactful public health measure for preventing diabetes-related blindness."
-      },
-      {
-        "question": "Can lifestyle and diet really prevent eye conditions, or is it mostly genetic?",
-        "answer": "Both genetics and lifestyle play significant roles in eye disease, and lifestyle modifications can substantially reduce risk even in genetically predisposed individuals. The Age-Related Eye Disease Study (AREDS and AREDS2) provided Level 1 evidence that a specific combination of antioxidants (vitamin C, vitamin E, lutein, zeaxanthin, and zinc) slows the progression of moderate to advanced age-related macular degeneration by approximately 25 percent. Smoking is the strongest modifiable risk factor for AMD, increasing risk 2- to 4-fold. UV protection (sunglasses and hats) reduces the risk of cataract and pterygium. Tight blood sugar and blood pressure control in diabetes dramatically reduces the risk and progression of diabetic retinopathy. A Mediterranean-style diet rich in green leafy vegetables, fatty fish, nuts, and fruits is protective for AMD and dry eye. Regular aerobic exercise reduces intraocular pressure and improves ocular blood flow. For conditions like glaucoma, family history is a strong risk factor, but early detection through regular screening and IOP-lowering treatment can prevent vision loss even in genetically high-risk individuals. Dr. Dibya Prabha provides individualized lifestyle and nutritional counseling at Neurovision Clinic."
-      },
-      {
-        "question": "What should I do if I am diagnosed with an eye condition that cannot be cured, like glaucoma or macular degeneration?",
-        "answer": "A diagnosis of a chronic, incurable eye condition is understandably frightening, but it is important to understand that 'incurable' does not mean 'untreatable' — and most patients with these conditions maintain functional vision and quality of life with modern treatment. For glaucoma, the goal is to halt or slow progression through sustained IOP reduction — the vast majority of patients treated appropriately will not go blind from glaucoma. With medication compliance (daily eye drops) and regular monitoring (IOP checks, optic nerve imaging, and visual field testing), vision can often be preserved for a lifetime. For dry age-related macular degeneration, monitoring with an Amsler grid at home for early detection of conversion to wet AMD, AREDS2 nutritional supplementation, and UV protection are the cornerstones. For wet AMD, regular intravitreal anti-VEGF injections (typically every 4 to 12 weeks) stabilize and often improve vision. For diabetic retinopathy, strict metabolic control and regular monitoring and treatment are highly effective. For retinitis pigmentosa, low-vision rehabilitation, orientation and mobility training, and genetic counseling maximize quality of life. The key is: do not despair and do not disengage from care. Dr. Dibya Prabha walks with her patients through the journey, providing honest information, the full range of treatment options, and hope grounded in evidence — not false promises."
-      },
-      {
-        "question": "When should I see a retina specialist specifically, rather than a general ophthalmologist?",
-        "answer": "A retina specialist is an ophthalmologist who has completed an additional 1 to 2 years of fellowship training focused exclusively on diseases of the retina, vitreous, and macula — the most visually critical and technically demanding area of ophthalmology. You should see a retina specialist like Dr. Dibya Prabha for: (1) any condition affecting the macula — macular degeneration (dry or wet), diabetic macular edema, macular hole, epiretinal membrane, or central serous chorioretinopathy, (2) diabetic retinopathy, especially if there is macular edema, proliferative disease, or vitreous hemorrhage, (3) retinal detachment, retinal tears, or posterior vitreous detachment with high-risk features, (4) retinal vascular occlusions — central or branch retinal vein occlusion, or retinal artery occlusion, (5) unexplained vision loss where the cause is not apparent on routine examination, (6) need for intravitreal injections (anti-VEGF or steroids), retinal laser, or vitrectomy surgery, and (7) intraocular tumors (choroidal melanoma, retinoblastoma, choroidal metastasis). Dr. Dibya Prabha's fellowship training at LVP Eye Institute Hyderabad — one of India's premier retina centers — gives her specialized expertise in these complex conditions, and she provides comprehensive medical and laser retina care at Neurovision Clinic, Ranchi."
-      }
-    ],
-    "relatedPages": [
-      "signs-of-eye-problems",
-      "when-to-see-an-ophthalmologist",
-      "eye-health-tips",
-      "ophthalmologist-in-ranchi",
-      "best-eye-doctor-in-ranchi",
-      "dr-dibya-prabha-ophthalmologist-ranchi",
-      "retina-specialist-in-ranchi"
-    ],
-    "clinician": "dr-prabha",
-    "jsonLdType": "MedicalClinic",
-    "callToAction": "Knowledge is the first step to protecting your vision."
-  },
-  {
-    "slug": "when-to-see-a-retina-specialist",
-    "category": "info",
-    "title": "When to See a Retina Specialist",
-    "metaTitle": "When to See a Retina Specialist: Symptoms, Conditions & Referral Guide | Neurovision Clinic Ranchi",
-    "metaDescription": "Know when to see a retina specialist vs a general ophthalmologist. Learn the symptoms and conditions that warrant retina care — from flashes and floaters to diabetic retinopathy, macular degeneration, and retinal detachment. Expert care from Dr. Dibya Prabha, Retina Fellow LVP Eye Institute, at Neurovision Clinic, Ranchi.",
-    "keywords": [
-      "when to see a retina specialist",
-      "retina specialist Ranchi",
-      "retina doctor Jharkhand",
-      "retinal detachment treatment",
-      "macular degeneration specialist",
-      "diabetic retinopathy specialist",
-      "retina examination Ranchi",
-      "vitreoretinal specialist",
-      "retina surgery Ranchi",
-      "Dr. Dibya Prabha retina specialist"
-    ],
-    "hero": {
-      "label": "Patient Education",
-      "title": "When to See a Retina Specialist",
-      "subtitle": "The retina is the most visually critical and irreplaceable tissue in the eye. Knowing when to see a retina specialist — and what to expect — can be the difference between preserved vision and permanent vision loss."
-    },
-    "sections": [
-      {
-        "heading": "What Is a Retina Specialist and How Is Their Training Different?",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "A retina specialist is an ophthalmologist who has completed an additional 1 to 2 years of highly specialized fellowship training focused exclusively on diseases of the retina, vitreous, and macula — the delicate neural tissue that lines the back of the eye and is responsible for converting light into the electrical signals that become vision."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "After completing 5.5 years of MBBS and a 3-year MS in Ophthalmology, a retina specialist pursues a vitreoretinal fellowship at a high-volume tertiary center where they gain intensive experience in:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Interpreting complex retinal imaging — optical coherence tomography, fluorescein angiography, OCT angiography, and ultrasonography.",
-              "Performing intravitreal injections — anti-VEGF agents for macular degeneration and diabetic macular edema, steroids, antibiotics, and gas.",
-              "Performing retinal laser procedures — pan-retinal photocoagulation for proliferative diabetic retinopathy, focal/grid laser for macular edema, barrier laser for retinal tears, and laser retinopexy.",
-              "Performing vitreoretinal microsurgery — pars plana vitrectomy for retinal detachment, macular hole, epiretinal membrane, vitreous hemorrhage, and complex cataract complications."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "This advanced training allows retina specialists to manage conditions that are beyond the scope of a comprehensive general ophthalmologist. Dr. Dibya Prabha completed her retina fellowship at the LVP Eye Institute in Hyderabad — one of India's premier vitreoretinal training centers, where she managed thousands of complex retinal cases — giving her the expertise to provide tertiary-level retina care to patients in Ranchi and surrounding Jharkhand at Neurovision Clinic."
-            ]
-          }
-        ],
-        "icon": "GraduationCap"
-      },
-      {
-        "heading": "Symptoms That Should Prompt a Retina Evaluation",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "Certain visual symptoms are red flags for retinal pathology and should prompt a dilated retinal examination by a retina specialist, not just a general eye check."
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Sudden onset of flashes of light in the peripheral vision (especially when triggered by eye movement in dim light) and a new shower of floaters (dots, cobwebs, or a ring) — classic warning signs of posterior vitreous detachment with a 10 to 15 percent risk of an associated retinal tear, which can progress to retinal detachment.",
-              "A dark curtain, shadow, or veil that appears in any part of the peripheral vision and progressively enlarges — the cardinal symptom of retinal detachment.",
-              "Sudden, painless, severe loss of vision in one eye — a retinal artery occlusion (eye stroke) or vitreous hemorrhage.",
-              "Straight lines appearing wavy, bent, or broken (metamorphopsia) — the hallmark of macular disease (wet AMD, diabetic macular edema, macular hole, or epiretinal membrane).",
-              "A dark or missing spot in the central vision — a macular hole or severe macular degeneration.",
-              "Gradual, progressive constriction of the peripheral visual field with night blindness — retinitis pigmentosa or other inherited retinal dystrophies.",
-              "Any vision change in a patient with diabetes — diabetic retinopathy can progress silently; do not wait for symptoms to become severe.",
-              "Distortion of central vision where objects appear smaller (micropsia) or larger (macropsia) in one eye — central serous chorioretinopathy or epiretinal membrane."
-            ]
-          },
-          {
-            "type": "highlight",
-            "title": "Do not wait",
-            "text": "If you experience any of these symptoms, Dr. Dibya Prabha provides urgent, same-day retina evaluations at Neurovision Clinic, Ranchi."
-          }
-        ],
-        "icon": "Eye"
-      },
-      {
-        "heading": "Conditions That Require Retina Specialist Care",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "Several retinal conditions absolutely require the expertise of a retina specialist for optimal outcomes:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Diabetic retinopathy — especially if there is diabetic macular edema (requiring anti-VEGF injections or steroid implants), proliferative diabetic retinopathy (requiring pan-retinal photocoagulation laser), or vitreous hemorrhage (which may require vitrectomy).",
-              "Age-related macular degeneration — wet AMD requires urgent anti-VEGF injections to prevent irreversible central vision loss; dry AMD with geographic atrophy requires monitoring for conversion to wet AMD and AREDS2 nutritional supplementation.",
-              "Retinal detachment — a surgical emergency where the surgery (vitrectomy, scleral buckle, pneumatic retinopexy, or a combination) is technically demanding and must be tailored to the specific characteristics of the detachment.",
-              "Macular hole — a full-thickness defect in the central retina requiring vitrectomy with internal limiting membrane peeling and gas tamponade.",
-              "Epiretinal membrane (macular pucker) — when visually significant, requires vitrectomy and membrane peeling.",
-              "Retinal vein occlusion — branch or central, with macular edema requiring anti-VEGF injections or steroid implants, and retinal ischemia requiring laser.",
-              "Intraocular tumors — choroidal melanoma, choroidal metastasis, and retinoblastoma require retina specialist evaluation for diagnosis and management.",
-              "High myopia with retinal pathology — lattice degeneration, myopic macular degeneration, choroidal neovascularization, and retinal detachment risk.",
-              "Ocular trauma with retinal or vitreous involvement.",
-              "Complicated post-cataract surgery conditions — retained lens fragments, cystoid macular edema, endophthalmitis, and retinal detachment."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Dr. Dibya Prabha's fellowship training at LVP Eye Institute Hyderabad covers the full spectrum of medical, laser, and surgical retina care."
-            ]
-          }
-        ],
-        "icon": "Activity"
-      },
-      {
-        "heading": "What Happens During a Retina Examination",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "A retina examination at Neurovision Clinic is comprehensive and systematic. Here is what to expect:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Detailed history — Dr. Dibya Prabha begins with a detailed history focusing on: the specific visual symptom, its onset, duration, and progression, associated symptoms (flashes, floaters, pain, headache), and medical history (diabetes, hypertension, autoimmune disease, medications, and family history of retinal disease).",
-              "Visual acuity — checked with your current glasses and with a pinhole to separate refractive from retinal causes of vision loss.",
-              "Amsler grid — used to detect metamorphopsia (distortion) and scotomas.",
-              "Pupil dilation — the pupils are dilated with eye drops that take 20 to 30 minutes for full effect. You will have light sensitivity and blurred near vision for 3 to 4 hours afterward, so bring sunglasses and arrange for someone to drive you home.",
-              "Slit lamp biomicroscopy — once dilated, Dr. Prabha uses a 78D or 90D lens to obtain a magnified, stereoscopic view of the macula, optic nerve, and retinal vessels.",
-              "Indirect ophthalmoscopy with scleral depression — used to examine the peripheral retina out to the ora serrata, the far periphery where retinal tears most commonly occur. This is the single most important part of the examination for flashes and floaters.",
-              "Optical coherence tomography (OCT) — provides a high-resolution, microscopic cross-section of the macula, revealing edema, subretinal fluid, drusen, holes, membranes, and atrophy. It is the most powerful diagnostic tool for macular disease.",
-              "OCT angiography (OCTA) — visualizes retinal and choroidal blood flow without dye injection.",
-              "Fundus photography — documents the appearance of the retina for serial comparison.",
-              "Fluorescein angiography — when needed, maps retinal circulation and identifies leakage, ischemia, and neovascularization."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "After synthesizing all findings, Dr. Prabha explains the diagnosis, answers your questions, and outlines a treatment plan tailored to your specific condition — all in clear, understandable terms."
-            ]
-          }
-        ],
-        "icon": "Search"
-      },
-      {
-        "heading": "Retina Care at Neurovision Clinic, Ranchi: What We Offer",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "Neurovision Clinic brings advanced retina care to Ranchi, eliminating the need for patients from Jharkhand and surrounding areas to travel to metropolitan cities for high-quality retinal evaluation and treatment. Dr. Dibya Prabha's fellowship training at the prestigious LVP Eye Institute in Hyderabad — combined with advanced diagnostic and therapeutic technology — enables her to provide comprehensive retina care locally."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Our retina services include:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Comprehensive dilated retinal examination with indirect ophthalmoscopy and scleral depression — the gold standard for evaluating retinal tears, detachment, and peripheral retinal pathology.",
-              "Optical coherence tomography (OCT) — high-resolution cross-sectional imaging of the macula for diagnosing and monitoring macular degeneration, diabetic macular edema, macular hole, epiretinal membrane, and central serous chorioretinopathy.",
-              "OCT angiography (OCTA) — visualization of retinal and choroidal blood flow without the need for intravenous dye injection.",
-              "Fundus photography and autofluorescence imaging — for documentation and serial monitoring of retinal conditions.",
-              "Intravitreal injections — anti-VEGF agents (ranibizumab, aflibercept, bevacizumab) for wet AMD, diabetic macular edema, and retinal vein occlusion, administered under strict aseptic technique in a dedicated procedure room.",
-              "Retinal laser procedures — focal and grid laser for diabetic macular edema, barrier laser for retinal tears, and pan-retinal photocoagulation for proliferative diabetic retinopathy and ischemic vein occlusion.",
-              "Laser retinopexy for retinal tears — same-day laser treatment to seal retinal tears and prevent retinal detachment.",
-              "Coordination of vitrectomy surgery for retinal detachment, macular hole, epiretinal membrane, and vitreous hemorrhage at partner surgical centers when indicated.",
-              "Integrated care with Dr. Yuvraj Lahre (DM Neurology, AIIMS) for neuro-ophthalmic conditions — optic neuritis, papilledema, ischemic optic neuropathy, and cranial nerve palsies causing diplopia."
-            ]
-          },
-          {
-            "type": "highlight",
-            "title": "Advanced retina care, close to home",
-            "text": "At Neurovision Clinic, your retina care is in expert hands — no need to travel to metropolitan cities for high-quality retinal evaluation and treatment."
-          }
-        ],
-        "icon": "Stethoscope"
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Do I need a referral to see a retina specialist at Neurovision Clinic?",
-        "answer": "While many patients are referred to Dr. Dibya Prabha by general ophthalmologists, optometrists, or physicians, a referral is not mandatory — you can book an appointment directly if you are experiencing symptoms such as new flashes and floaters, distorted vision, sudden vision loss, or if you have diabetic retinopathy or macular degeneration that needs ongoing retina care. However, if you have been seen by another eye doctor, please bring all prior records, imaging (OCT scans, fundus photos, fluorescein angiograms), and a summary of treatments received. This helps Dr. Prabha understand your history and avoid repeating tests unnecessarily. Our front desk at +91 99557 07207 can answer any questions about the booking process and what to bring."
-      },
-      {
-        "question": "How often do I need retina follow-up if I have a chronic condition like diabetic retinopathy or macular degeneration?",
-        "answer": "The follow-up interval is individualized based on your specific condition, severity, treatment regimen, and response. For stable, mild non-proliferative diabetic retinopathy without macular edema: every 6 to 12 months. For diabetic macular edema on anti-VEGF injections: typically every 4 to 6 weeks initially, with the interval extended based on treatment response (treat-and-extend protocol). For wet AMD on anti-VEGF injections: typically every 4 to 12 weeks depending on the specific drug and regimen. For a retinal tear treated with laser: a follow-up examination in 1 to 2 weeks to confirm an adequate laser scar, then monitoring as needed. For a posterior vitreous detachment with no tear found on initial examination: a recheck in 2 to 4 weeks to ensure no delayed tear has developed (the risk period for a retinal tear is the first 4 to 6 weeks after PVD onset). For stable dry AMD: every 6 to 12 months with Amsler grid self-monitoring at home. For high myopia: annual dilated examination. Dr. Prabha provides a clear follow-up schedule at each visit and explains the rationale behind it."
-      },
-      {
-        "question": "Are intravitreal injections painful, and what are the risks?",
-        "answer": "Intravitreal injections are the most common retina procedure performed worldwide, and while the idea of an injection into the eye is understandably anxiety-provoking, the procedure is quick, well-tolerated, and extremely safe when performed under proper aseptic technique. Before the injection, the eye is numbed with topical anesthetic drops (and sometimes a subconjunctival lidocaine injection for additional anesthesia), and the surface is sterilized with povidone-iodine 5% to minimize infection risk. A speculum keeps the eye open. The injection itself takes less than a second, and most patients feel only mild pressure, not sharp pain. The entire procedure takes under 5 minutes. The most feared complication is endophthalmitis — a severe intraocular infection — which occurs in approximately 1 in 2,000 to 1 in 5,000 injections when strict aseptic protocol is followed. Other risks include: subconjunctival hemorrhage (a painless patch of blood on the white of the eye that resolves in 1 to 2 weeks — very common and harmless), temporary floaters from the drug or a small air bubble, transiently elevated intraocular pressure, and retinal detachment or tear (rare). Dr. Dibya Prabha follows rigorous aseptic protocol, uses povidone-iodine antisepsis, and monitors patients after each injection. The benefits — preventing irreversible central vision loss from wet AMD or diabetic macular edema — vastly outweigh the small procedural risks."
-      },
-      {
-        "question": "Can retinal detachment be treated without surgery?",
-        "answer": "Some retinal detachments can be treated with less invasive in-office procedures, but most established retinal detachments require surgery. The specific treatment depends on the type, location, size, and duration of the detachment. A retinal tear without detachment — the precursor to retinal detachment — is treated in the office with laser retinopexy (creating burns around the tear to seal it) or cryopexy (freezing treatment). This is quick, effective, and prevents the progression to detachment. For a small, localized retinal detachment confined to the peripheral retina and not involving the macula, pneumatic retinopexy may be an option: a gas bubble is injected into the vitreous cavity, and the patient is positioned so the bubble rises and tamponades the retinal break, allowing the subretinal fluid to pump out. Laser or cryopexy is then applied. This is an in-office or minor procedure and avoids the need for a full vitrectomy in selected cases. However, most retinal detachments — especially those that are larger, involve the macula, or have multiple or large breaks — require surgical repair by pars plana vitrectomy (removing the vitreous gel, draining subretinal fluid, applying laser around the breaks, and filling the eye with gas or silicone oil) or scleral buckling (placing a silicone band around the outside of the eye to indent the wall and close the break). The surgical approach is tailored to the individual detachment characteristics. The most important determinant of final visual outcome is whether the macula is attached at the time of surgery — which is why you must seek care urgently when you notice the symptoms of retinal detachment. Dr. Dibya Prabha provides same-day evaluation and coordinates surgical repair without delay."
-      }
-    ],
-    "relatedPages": [
-      "types-of-eye-conditions",
-      "signs-of-eye-problems",
-      "when-to-see-an-ophthalmologist",
-      "ophthalmologist-in-ranchi",
-      "best-eye-doctor-in-ranchi",
-      "dr-dibya-prabha-ophthalmologist-ranchi",
-      "retinal-detachment-surgery-in-ranchi",
-      "vision-loss-treatment-in-ranchi"
-    ],
-    "clinician": "dr-prabha",
-    "jsonLdType": "MedicalClinic",
-    "callToAction": "Your retina is irreplaceable, and expert care can preserve the vision you value."
   }
 ]

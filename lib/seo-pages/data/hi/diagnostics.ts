@@ -9,5 +9,5 @@ export const diagnosticPages: DiagnosticSeoPage[] = [
   ...(diagnosticPages1 as DiagnosticSeoPage[]),
   ...(diagnosticPages2 as DiagnosticSeoPage[]),
   ...(diagnosticPages3 as DiagnosticSeoPage[]),
-  ...(diagnosticPages4 as DiagnosticSeoPage[])
+  ...(diagnosticPages4 as DiagnosticSeoPage[]),
 ];

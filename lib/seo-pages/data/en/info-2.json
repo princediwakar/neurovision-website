@@ -1,5 +1,193 @@
 [
   {
+    "slug": "signs-of-neurological-problems",
+    "category": "info",
+    "title": "Signs of Neurological Problems",
+    "metaTitle": "Signs of Neurological Problems: Headaches, Movement, Sensory & Cognitive Red Flags | Neurovision Clinic",
+    "metaDescription": "Learn to recognize the signs of neurological problems including headache patterns, movement disorders, sensory changes, and cognitive red flags. Expert guidance from Dr. Yuvraj Lahre, DM Neurology AIIMS Bhubaneswar.",
+    "keywords": [
+      "signs of neurological problems",
+      "neurological symptoms",
+      "headache warning signs",
+      "movement disorders symptoms",
+      "numbness and tingling causes",
+      "cognitive decline signs",
+      "neurological emergency",
+      "when to see neurologist Ranchi",
+      "brain and nerve symptoms",
+      "neurology red flags"
+    ],
+    "hero": {
+      "label": "Symptom Awareness",
+      "title": "Signs of Neurological Problems",
+      "subtitle": "Your nervous system sends signals when something is wrong. Learn to interpret these warning signs and know when to seek expert neurological evaluation."
+    },
+    "sections": [
+      {
+        "heading": "Headaches That Signal Neurological Issues",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "Not all headaches are created equal, and certain patterns demand neurological investigation. Recognizing the difference between a benign headache and one requiring urgent care can be lifesaving."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Thunderclap headache — reaches maximum intensity within 60 seconds and can indicate subarachnoid hemorrhage, a life-threatening emergency.",
+              "Headaches that consistently wake you from sleep, are most severe in the early morning, or are accompanied by projectile vomiting — raise concern for raised intracranial pressure from a mass lesion.",
+              "New onset headaches in a person over 50 — warrant evaluation for giant cell arteritis, which can cause irreversible blindness if untreated.",
+              "Strictly unilateral headaches always on the same side, with autonomic symptoms such as eye redness, tearing, nasal congestion, or eyelid drooping — suggest cluster headaches or other trigeminal autonomic cephalalgias.",
+              "Headache with fever and neck stiffness — requires urgent evaluation for meningitis.",
+              "A significant change in the pattern, frequency, or severity of a previously stable headache disorder (e.g., migraine becoming daily when it was once monthly) — should prompt a neurology consultation."
+            ]
+          }
+        ],
+        "icon": "Zap"
+      },
+      {
+        "heading": "Movement and Coordination Warning Signs",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "Disorders of movement and coordination often provide early clues to neurological disease. Subtle changes in how you move can be the first indication of an underlying condition."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Resting tremor — a pill-rolling motion of the thumb and forefinger that diminishes with voluntary movement, hallmark of Parkinson's disease.",
+              "Intention tremor — worsens as the hand approaches a target, suggesting cerebellar dysfunction.",
+              "Bradykinesia (slowness in initiating and executing movements) with rigidity and a shuffling gait with reduced arm swing — the classic triad of parkinsonism.",
+              "Sudden unprovoked jerking movements of the limbs — may represent myoclonus or seizure activity.",
+              "Ataxia — unsteady wide-based gait, difficulty with tandem walking, and dysmetria on finger-to-nose testing, pointing to cerebellar pathology from stroke, multiple sclerosis, or hereditary ataxias.",
+              "Chorea — involuntary dance-like movements flowing from one body part to another, seen in Huntington's disease and Sydenham chorea.",
+              "Progressive muscle stiffness and painful spasms, particularly in the back and lower limbs — characteristic of stiff person syndrome."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "Any new involuntary movement, persistent clumsiness, or frequent unexplained falls should be evaluated by a neurologist."
+          }
+        ],
+        "icon": "Activity"
+      },
+      {
+        "heading": "Sensory Changes: Numbness, Tingling, and Vision",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "Sensory disturbances are among the most common neurological complaints and can range from benign to ominous. The key distinguishing factors are the distribution, onset speed, and associated symptoms."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Peripheral neuropathy — symmetrical stocking-glove pattern of numbness, burning, or tingling beginning in the toes and slowly ascending. Commonly associated with diabetes, vitamin B12 deficiency, alcohol use, or chemotherapy.",
+              "Sudden unilateral numbness involving the face, arm, and leg — a classic stroke presentation requiring immediate emergency care.",
+              "Single dermatome numbness, often radiating around the chest in a band-like pattern — suggests radiculopathy from a herniated disc.",
+              "Transient sensory symptoms in multiple limbs that evolve over days, particularly in a young adult — may be the first episode of multiple sclerosis.",
+              "Optic neuritis — pain with eye movement and loss of central vision, often with washed-out color perception. Another possible first manifestation of multiple sclerosis.",
+              "Lhermitte's sign — an electric shock sensation down the spine and limbs upon flexing the neck forward, occurring with cervical spinal cord lesions."
+            ]
+          }
+        ],
+        "icon": "Activity"
+      },
+      {
+        "heading": "Cognitive and Memory Red Flags",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "Cognitive changes exist on a spectrum from normal age-related slowing to pathological decline, and distinguishing the two is crucial for timely intervention.",
+              "Normal aging may bring occasional word-finding difficulty and slower processing speed, but pathological cognitive decline involves more disruptive changes."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Forgetting recently learned information and repeatedly asking the same questions.",
+              "Increasingly relying on memory aids or family members for tasks one previously managed independently.",
+              "New difficulty with planning, problem-solving, or managing finances.",
+              "Getting lost in familiar neighborhoods and inability to recognize familiar faces.",
+              "Significant personality changes: new apathy, social withdrawal, disinhibition, or paranoia — red flags for Alzheimer's disease and frontotemporal dementia.",
+              "Fluctuating cognition with visual hallucinations, REM sleep behavior disorder, and parkinsonism — suggests Lewy body dementia.",
+              "Rapidly progressive cognitive decline over weeks to months, often with myoclonus and gait disturbance — a medical emergency requiring evaluation for Creutzfeldt-Jakob disease or autoimmune encephalitis."
+            ]
+          },
+          {
+            "type": "highlight",
+            "text": "Any cognitive change that interferes with the ability to perform daily activities independently warrants a comprehensive neurological and neuropsychological assessment."
+          }
+        ],
+        "icon": "Brain"
+      },
+      {
+        "heading": "When to Seek Emergency Neurological Care",
+        "content": [
+          {
+            "type": "paragraphs",
+            "items": [
+              "Certain neurological symptoms require immediate emergency care because the window for effective treatment is measured in minutes to hours."
+            ]
+          },
+          {
+            "type": "highlight",
+            "title": "Remember BE FAST for Stroke",
+            "text": "Balance loss, Eyesight changes, Facial drooping, Arm weakness, Speech difficulty — Time to call for help. If any of these appear suddenly, go to the nearest emergency department immediately."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Status epilepticus — a seizure lasting more than five minutes or recurrent seizures without regaining consciousness between them. A life-threatening emergency.",
+              "Sudden severe headache with altered consciousness, neck stiffness, and photophobia — demands urgent evaluation for subarachnoid hemorrhage or meningitis.",
+              "Acute spinal cord compression from trauma, tumor, or infection — presenting with new bilateral limb weakness, sensory level on the trunk, and bladder or bowel dysfunction. A surgical emergency that can result in permanent paralysis if not decompressed within hours."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "At Neurovision Clinic, we guide patients on recognizing these emergencies and provide prompt outpatient follow-up care after emergency treatment has been initiated."
+            ]
+          }
+        ],
+        "icon": "AlertTriangle"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I know if my headache is serious enough to see a neurologist?",
+        "answer": "You should see a neurologist like Dr. Yuvraj Lahre if your headaches are severe enough to interfere with work or daily activities, occur more than twice a week, do not respond to over-the-counter pain relievers, are accompanied by neurological symptoms such as visual aura, numbness, or speech difficulty, or represent a significant change from your usual headache pattern. A headache that reaches peak intensity within seconds, wakes you from sleep, or is accompanied by fever and neck stiffness requires emergency evaluation."
+      },
+      {
+        "question": "Is occasional numbness in my hands something to worry about?",
+        "answer": "Occasional numbness in the hands can be benign, such as compression from sleeping in an awkward position, or it may indicate an underlying condition. Carpal tunnel syndrome typically causes numbness in the thumb, index, and middle fingers, often waking you at night. If numbness persists, recurs frequently, spreads to other areas, affects both hands symmetrically, or is accompanied by weakness, it warrants neurological evaluation. Dr. Yuvraj Lahre can perform nerve conduction studies at Neurovision Clinic to determine whether a neuropathy or nerve entrapment is present and recommend appropriate treatment."
+      },
+      {
+        "question": "What is the difference between normal forgetfulness and dementia?",
+        "answer": "Normal age-related forgetfulness includes occasionally misplacing items, momentarily forgetting an appointment, or struggling to recall a word but remembering it later. Dementia involves memory loss that disrupts daily life, such as getting lost in familiar places, inability to manage finances or medications, repeatedly asking the same questions, and significant personality or behavioral changes. The rule of thumb is that if cognitive changes interfere with the ability to complete daily activities independently, a neurological evaluation is warranted. Early diagnosis allows access to treatments that can slow progression."
+      },
+      {
+        "question": "Can stress and anxiety cause neurological symptoms?",
+        "answer": "Yes, stress and anxiety can manifest with genuine physical neurological symptoms including tension headaches, muscle twitching, tremors, dizziness, brain fog, and tingling sensations, often through mechanisms involving hyperventilation and heightened sympathetic nervous system activity. However, these same symptoms can also indicate organic neurological disease, and distinguishing between the two requires expert evaluation. A neurologist like Dr. Yuvraj Lahre performs a thorough clinical assessment and, when appropriate, diagnostic tests to rule out structural or degenerative causes before attributing symptoms to stress. In many cases, a combination of stress management and medical treatment yields the best results."
+      }
+    ],
+    "relatedPages": [
+      "when-to-see-a-neurologist",
+      "neurologist-vs-neurosurgeon",
+      "nerve-conduction-study-in-ranchi",
+      "migraine-treatment-in-ranchi",
+      "dr-yuvraj-lahre-neurologist-ranchi"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "MedicalClinic",
+    "callToAction": "Neurological symptoms can be frightening, but expert diagnosis and timely treatment make all the difference."
+  },
+  {
     "slug": "eye-health-tips",
     "category": "info",
     "title": "Eye Health Tips",
@@ -200,225 +388,5 @@
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalClinic",
     "callToAction": "Invest in your vision with expert preventive care."
-  },
-  {
-    "slug": "neurologist-vs-neurosurgeon",
-    "category": "info",
-    "title": "Neurologist vs Neurosurgeon",
-    "metaTitle": "Neurologist vs Neurosurgeon: Key Differences, Training & Which to See First | Neurovision Clinic",
-    "metaDescription": "Understand the difference between a neurologist and a neurosurgeon. Learn about their training, approach to treatment, and which specialist you should consult first for your neurological symptoms.",
-    "keywords": [
-      "neurologist vs neurosurgeon",
-      "difference between neurologist and neurosurgeon",
-      "neurologist or neurosurgeon",
-      "neurosurgeon vs neurologist",
-      "who treats neurological conditions",
-      "neurologist Ranchi",
-      "neurosurgeon Jharkhand",
-      "Dr. Yuvraj Lahre neurologist",
-      "brain specialist doctor",
-      "nerve specialist"
-    ],
-    "hero": {
-      "label": "Patient Education",
-      "title": "Neurologist vs Neurosurgeon",
-      "subtitle": "Confused about which brain and nerve specialist you need? Understand the key differences, overlaps, and how to choose the right doctor for your condition."
-    },
-    "sections": [
-      {
-        "heading": "What Is a Neurologist: Diagnosis and Medical Management",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "A neurologist is a medical doctor who has completed medical school, a three-year residency in neurology, and in many cases, additional fellowship training in a subspecialty such as epilepsy, movement disorders, stroke, neuromuscular medicine, headache medicine, or neuroimmunology. Neurologists are experts in the anatomy, physiology, and pathology of the central nervous system (brain and spinal cord), peripheral nervous system (nerves outside the brain and spinal cord), and the muscular system."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Their core expertise lies in localization: determining precisely where in the nervous system a lesion or dysfunction lies based on a detailed history and physical examination. Conditions they treat include:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Epilepsy, migraine, and chronic headache disorders",
-              "Multiple sclerosis, Parkinson's disease, and Alzheimer's disease",
-              "Stroke, neuropathy, and myasthenia gravis",
-              "Amyotrophic lateral sclerosis and sleep disorders"
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Treatment is primarily medical, involving prescription medications, botulinum toxin injections, lifestyle modifications, physical and occupational therapy referrals, and long-term disease monitoring. Neurologists also perform diagnostic procedures such as electroencephalography (EEG), nerve conduction studies, electromyography (EMG), and lumbar puncture."
-            ]
-          },
-          {
-            "type": "highlight",
-            "text": "At Neurovision Clinic, Dr. Yuvraj Lahre embodies this diagnostic and medical management role with training from AIIMS Bhubaneswar, one of India's premier medical institutions."
-          }
-        ],
-        "icon": "Stethoscope"
-      },
-      {
-        "heading": "What Is a Neurosurgeon: Surgical Treatment",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "A neurosurgeon is a medical doctor who has completed medical school followed by a rigorous neurosurgery residency lasting six to seven years, often with additional fellowship training in spine surgery, cerebrovascular neurosurgery, skull base surgery, pediatric neurosurgery, functional neurosurgery, or neuro-oncology. Neurosurgeons specialize in the surgical treatment of conditions affecting the nervous system."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Their surgical scope includes:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Brain tumor resection (benign and malignant), using awake craniotomy techniques for tumors near eloquent cortex when appropriate",
-              "Clipping and coiling of cerebral aneurysms, evacuation of intracranial hemorrhages and hematomas",
-              "Decompressive craniectomy for severe traumatic brain injury",
-              "Spinal surgery: discectomy, laminectomy, spinal fusion, and spinal tumor removal",
-              "Surgical treatment of epilepsy (e.g., temporal lobectomy) and deep brain stimulation for Parkinson's disease and essential tremor",
-              "Peripheral nerve surgery: carpal tunnel release and ulnar nerve transposition",
-              "CSF shunting procedures for hydrocephalus"
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Neurosurgeons work closely with neurologists, who provide the initial diagnosis and medical management, perform preoperative evaluations, and manage the patient postoperatively. The vast majority of patients with neurological symptoms will not require surgery, which is why the initial consultation is almost always with a neurologist."
-            ]
-          }
-        ],
-        "icon": "Scalpel"
-      },
-      {
-        "heading": "Key Differences in Training and Approach",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "The training pathways and clinical approaches of neurologists and neurosurgeons differ substantially."
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Neurologists complete a 3-year residency focused exclusively on neurology after a 1-year internal medicine internship. Neurosurgeons complete a 6–7 year surgical residency that includes general surgery training in the first year followed by progressively specialized neurosurgical training.",
-              "The neurologist's diagnostic approach emphasizes detailed history-taking, lesion localization through clinical examination, and selection of neuroimaging and neurophysiological tests. Their primary tools are medications, patient education, and multidisciplinary care coordination.",
-              "The neurosurgeon's approach is fundamentally surgical, centered on the technical execution of operations with meticulous attention to neuroanatomy and microsurgical technique.",
-              "Patient relationship: neurologists often manage chronic conditions over many years, building long-term therapeutic relationships. Neurosurgeons typically have episodic care centered around the perioperative period, though they may follow patients intermittently over years to monitor for recurrence."
-            ]
-          },
-          {
-            "type": "highlight",
-            "title": "Key Insight",
-            "text": "Both specialties require exceptional understanding of neuroanatomy, but the neurologist applies it to diagnosis and localization, while the neurosurgeon applies it to safe surgical access."
-          }
-        ],
-        "icon": "GraduationCap"
-      },
-      {
-        "heading": "Which One Should You See First",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "For the vast majority of neurological symptoms and concerns, a neurologist is the appropriate first point of contact. If you have headaches, seizures, dizziness, numbness, tingling, memory concerns, tremors, difficulty walking, muscle weakness, or any other non-emergency neurological symptom, start with a neurologist. The neurologist will perform a comprehensive evaluation, order and interpret diagnostic tests, and initiate medical treatment. If a surgical condition is identified — such as a brain tumor, aneurysm, compressive spinal lesion, or drug-resistant epilepsy — the neurologist will refer you to a neurosurgeon with detailed clinical notes and relevant imaging, ensuring a seamless transition of care."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "Directly consulting a neurosurgeon for non-surgical conditions often results in the patient being redirected to a neurologist, which delays appropriate treatment. The exceptions are clear neurosurgical emergencies:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Severe traumatic brain injury",
-              "Acute spinal cord compression with rapidly progressive weakness",
-              "A diagnosed brain tumor requiring surgical planning",
-              "A large intracranial hemorrhage"
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "In these acute scenarios, patients typically enter care through the emergency department, where the appropriate specialist is activated. For outpatient concerns, starting with a neurologist ensures you receive the least invasive, most appropriate care first, reserving surgery for when it is genuinely indicated."
-            ]
-          },
-          {
-            "type": "highlight",
-            "text": "At Neurovision Clinic, Dr. Yuvraj Lahre provides essential first-line neurological evaluation and coordinates with neurosurgical colleagues when needed."
-          }
-        ],
-        "icon": "GitBranch"
-      },
-      {
-        "heading": "How Neurologists and Neurosurgeons Work Together",
-        "content": [
-          {
-            "type": "paragraphs",
-            "items": [
-              "The care of patients with complex neurological conditions is fundamentally collaborative. Here are three examples of how these specialists coordinate care:"
-            ]
-          },
-          {
-            "type": "bullets",
-            "items": [
-              "Brain tumor care: the neurologist makes the initial diagnosis based on symptoms such as new-onset seizures or progressive focal deficits, orders and interprets the MRI, and initiates anti-seizure medications. The patient is then referred to a neurosurgeon for biopsy or resection. Postoperatively, the patient returns to the neurologist for long-term seizure management, cognitive rehabilitation, and monitoring for recurrence.",
-              "Movement disorders: a neurologist manages Parkinson's disease medically, adjusting dopaminergic medications. When motor complications become refractory to medication, the neurologist refers to a functional neurosurgeon for deep brain stimulation (DBS) evaluation and implantation. After surgery, the neurologist manages DBS programming in collaboration with the neurosurgeon.",
-              "Stroke care: the neurologist leads acute management including thrombolysis and secondary prevention, while the neurosurgeon performs decompressive craniectomy for malignant edema or carotid endarterectomy for symptomatic stenosis."
-            ]
-          },
-          {
-            "type": "paragraphs",
-            "items": [
-              "This collaborative model ensures patients receive comprehensive care that addresses both the medical and surgical dimensions of their condition."
-            ]
-          },
-          {
-            "type": "highlight",
-            "text": "At Neurovision Clinic, Dr. Yuvraj Lahre maintains strong professional relationships with leading neurosurgeons to facilitate this integrated approach to patient care."
-          }
-        ],
-        "icon": "Users"
-      }
-    ],
-    "faqs": [
-      {
-        "question": "If I have a brain tumor, should I see a neurologist or a neurosurgeon first?",
-        "answer": "If a brain tumor has already been diagnosed on imaging ordered by another physician, you will ultimately need a neurosurgeon for surgical planning. However, a neurologist plays a vital role in managing the symptoms caused by the tumor, such as seizures, headaches, and cognitive changes, and in coordinating the overall care plan. At Neurovision Clinic, Dr. Yuvraj Lahre can guide you through the entire process, from confirming the diagnosis to arranging a neurosurgical consultation with a trusted colleague and managing your long-term medical care after surgery. If the tumor is an incidental finding without symptoms, starting with the neurologist for a thorough evaluation is appropriate."
-      },
-      {
-        "question": "Can a neurologist perform surgery?",
-        "answer": "No, neurologists do not perform surgery. Their training and practice are focused on the medical diagnosis and non-surgical management of neurological conditions. However, neurologists do perform certain invasive diagnostic procedures such as lumbar punctures and, in some cases, administer injections such as botulinum toxin for dystonia, spasticity, and chronic migraine. If you require surgery for a neurological condition, your neurologist will refer you to a neurosurgeon and will often continue to manage the medical aspects of your care before and after surgery."
-      },
-      {
-        "question": "Can a neurosurgeon manage conditions like migraines or epilepsy without surgery?",
-        "answer": "Neurosurgeons are trained in the fundamentals of neurological diagnosis and can manage some medical neurological conditions, but this is not their primary focus or area of deepest expertise. A neurosurgeon's practice is centered on surgical cases, and their clinics are structured around preoperative evaluation and postoperative follow-up. For optimal management of chronic conditions like migraines or epilepsy, a neurologist is the more appropriate specialist. In cases of drug-resistant epilepsy, a neurologist will conduct a comprehensive presurgical evaluation and, if the patient is a surgical candidate, refer to a neurosurgeon for resection. The neurologist typically continues to manage anti-seizure medications postoperatively."
-      },
-      {
-        "question": "How much training does a neurologist have compared to a neurosurgeon?",
-        "answer": "In India, both neurologists and neurosurgeons complete five and a half years of MBBS followed by postgraduate specialization. A neurologist completes a three-year DM in Neurology after MD in General Medicine (three years), totaling approximately 12 years of medical training after higher secondary education. A neurosurgeon completes a six-year MCh in Neurosurgery after MS in General Surgery (three years), totaling approximately 15 years. Both pathways are rigorous and produce highly specialized physicians. The key difference is not the duration but the nature of the training: neurology residencies emphasize diagnostic reasoning, medical management, and neurophysiology, while neurosurgery residencies emphasize operative technique, surgical anatomy, and perioperative critical care. Dr. Yuvraj Lahre at Neurovision Clinic completed his DM Neurology at AIIMS Bhubaneswar, one of India's premier institutions for neurology training, and earned a Gold Medal for academic excellence."
-      }
-    ],
-    "relatedPages": [
-      "when-to-see-a-neurologist",
-      "signs-of-neurological-problems",
-      "dr-yuvraj-lahre-neurologist-ranchi",
-      "neurologist-in-ranchi",
-      "nerve-conduction-study-in-ranchi"
-    ],
-    "clinician": "dr-lahre",
-    "jsonLdType": "MedicalClinic",
-    "callToAction": "Start your neurological care journey with the right specialist."
   }
 ]

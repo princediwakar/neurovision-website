@@ -1,0 +1,395 @@
+[
+  {
+    "slug": "neurologist-in-ranchi",
+    "category": "specialist",
+    "title": "Neurologist in Ranchi",
+    "metaTitle": "Best Neurologist in Ranchi | Dr. Yuvraj Lahre | Neurovision Clinic",
+    "metaDescription": "Looking for the best neurologist in Ranchi? Dr. Yuvraj Lahre (DM Neurology, AIIMS Bhubaneswar) at Neurovision Clinic provides expert care for migraines, epilepsy, stroke, Parkinson's, and all neurological conditions. Book your consultation today.",
+    "keywords": [
+      "neurologist in Ranchi",
+      "best neurologist Ranchi",
+      "neurology doctor Ranchi",
+      "brain doctor Ranchi",
+      "neurologist near me Ranchi",
+      "top neurologist Jharkhand",
+      "neurology clinic Ranchi"
+    ],
+    "hero": {
+      "label": "Neurology Care",
+      "title": "Best Neurologist in Ranchi",
+      "subtitle": "Expert diagnosis and treatment of brain, nerve, and spine conditions by Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, at Neurovision Clinic."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best neurologist in Ranchi?",
+        "answer": "Dr. Yuvraj Lahre at Neurovision Clinic is one of the most qualified neurologists in Ranchi, with DM Neurology from AIIMS Bhubaneswar and a Gold Medal in MD Medicine from RIMS Ranchi. He specializes in migraines, epilepsy, stroke, Parkinson's disease, and nerve disorders."
+      },
+      {
+        "question": "When should I see a neurologist in Ranchi?",
+        "answer": "You should consult a neurologist if you experience frequent headaches or migraines, seizures, dizziness, numbness or tingling in limbs, memory problems, tremors, muscle weakness, or persistent back pain with nerve involvement. Early consultation leads to better outcomes."
+      },
+      {
+        "question": "How much does a neurologist consultation cost in Ranchi?",
+        "answer": "At Neurovision Clinic, the consultation fee for Dr. Yuvraj Lahre is Rs. 500. Follow-up consultations are priced affordably. We believe quality neurological care should be accessible to everyone in Jharkhand and nearby states."
+      },
+      {
+        "question": "Does Neurovision Clinic offer EEG and other neurological tests in Ranchi?",
+        "answer": "Yes, Neurovision Clinic provides diagnostic services including EEG (electroencephalogram) for seizure disorders and coordination for MRI and CT scans when needed for comprehensive neurological evaluation."
+      },
+      {
+        "question": "How do I book an appointment with a neurologist in Ranchi?",
+        "answer": "You can book an appointment with Dr. Yuvraj Lahre at Neurovision Clinic by calling +91 99557 07207 or clicking the WhatsApp button on our website. We are open Monday to Saturday, 9 AM to 8 PM."
+      }
+    ],
+    "relatedPages": [
+      "best-neurologist-in-ranchi",
+      "brain-doctor-in-ranchi",
+      "nerve-specialist-in-ranchi",
+      "migraine-treatment-in-ranchi",
+      "epilepsy-treatment-in-ranchi",
+      "stroke-rehabilitation-in-ranchi",
+      "parkinsons-disease-treatment-in-ranchi",
+      "dr-yuvraj-lahre-neurologist-ranchi"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "Physician",
+    "specialistType": "Neurologist",
+    "doctorName": "Dr. Yuvraj Lahre",
+    "doctorImage": "/_static/illustrations/yuvraj.jpeg",
+    "doctorQualifications": [
+      "MBBS from GMC Nagpur",
+      "MD Medicine from RIMS Ranchi (Gold Medalist)",
+      "DM Neurology from AIIMS Bhubaneswar"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Migraine & Headaches",
+        "description": "Comprehensive migraine management including preventive therapy, acute treatment, and lifestyle modification guidance.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Epilepsy & Seizures",
+        "description": "Expert diagnosis and management of epilepsy with medication optimization and EEG monitoring for seizure control.",
+        "slug": "epilepsy-treatment-in-ranchi"
+      },
+      {
+        "name": "Stroke Rehabilitation",
+        "description": "Post-stroke care focusing on recovery, prevention of recurrence, and management of stroke risk factors.",
+        "slug": "stroke-rehabilitation-in-ranchi"
+      },
+      {
+        "name": "Parkinson's Disease",
+        "description": "Specialized care for Parkinson's disease including medication management and quality-of-life improvement strategies.",
+        "slug": "parkinsons-disease-treatment-in-ranchi"
+      },
+      {
+        "name": "Neuropathy & Nerve Disorders",
+        "description": "Diagnosis and treatment of peripheral neuropathy, carpal tunnel syndrome, and other nerve-related conditions.",
+        "slug": "neuropathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Spine & Back Pain",
+        "description": "Evaluation and management of spine-related neurological issues including herniated discs and sciatica.",
+        "slug": "spine-treatment-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Neurological Consultation",
+        "description": "Thorough clinical evaluation of neurological symptoms with detailed history-taking and physical examination.",
+        "icon": "Brain"
+      },
+      {
+        "name": "EEG (Electroencephalogram)",
+        "description": "Recording of brain electrical activity to diagnose epilepsy, sleep disorders, and other brain conditions.",
+        "icon": "Activity"
+      },
+      {
+        "name": "Nerve Conduction Studies",
+        "description": "Testing to evaluate nerve function in cases of numbness, tingling, weakness, or suspected neuropathy.",
+        "icon": "Zap"
+      },
+      {
+        "name": "Stroke Prevention",
+        "description": "Risk assessment and management for stroke prevention including blood pressure, diabetes, and cholesterol control.",
+        "icon": "Heart"
+      },
+      {
+        "name": "Migraine Management",
+        "description": "Personalized treatment plans combining medication, trigger identification, and lifestyle strategies.",
+        "icon": "Brain"
+      },
+      {
+        "name": "Parkinson's Disease Care",
+        "description": "Comprehensive management of Parkinson's disease with medication optimization and supportive care.",
+        "icon": "Hand"
+      }
+    ],
+    "specialistIntro": "A neurologist is a medical doctor who specializes in diagnosing and treating disorders of the brain, spinal cord, and nerves throughout the body. At Neurovision Clinic in Ranchi, Dr. Yuvraj Lahre brings the highest level of neurological training — a DM in Neurology from AIIMS Bhubaneswar, one of India's premier medical institutions. Whether you are experiencing chronic headaches, unexplained dizziness, seizures, or nerve pain, a qualified neurologist can identify the root cause and develop an effective treatment plan tailored to your needs.",
+    "whyChooseUs": [
+      "AIIMS-trained neurologist with DM Neurology — the highest qualification in the field",
+      "Gold Medalist in MD Medicine from RIMS Ranchi, demonstrating academic excellence",
+      "Comprehensive diagnostic capabilities including EEG and coordinated imaging services",
+      "Personalized treatment plans that consider your unique medical history and lifestyle",
+      "Affordable consultation fees making quality neurological care accessible",
+      "Conveniently located in Ranchi with patients visiting from across Jharkhand, Bihar, West Bengal, and Chhattisgarh"
+    ]
+  },
+  {
+    "slug": "best-neurologist-in-ranchi",
+    "category": "specialist",
+    "title": "Best Neurologist in Ranchi",
+    "metaTitle": "Best Neurologist in Ranchi — Dr. Yuvraj Lahre, DM Neurology AIIMS | Neurovision Clinic",
+    "metaDescription": "Searching for the best neurologist in Ranchi? Dr. Yuvraj Lahre (DM Neurology, AIIMS Bhubaneswar, Gold Medalist) at Neurovision Clinic is widely regarded as one of Ranchi's top neurology specialists. Advanced care for brain, nerve, and spine conditions.",
+    "keywords": [
+      "best neurologist in Ranchi",
+      "top neurologist Ranchi",
+      "best neurology doctor Ranchi",
+      "best brain specialist Ranchi",
+      "top rated neurologist Jharkhand",
+      "AIIMS neurologist Ranchi"
+    ],
+    "hero": {
+      "label": "Top Neurology Care",
+      "title": "Best Neurologist in Ranchi",
+      "subtitle": "Dr. Yuvraj Lahre — AIIMS-trained, Gold Medalist neurologist providing world-class brain and nerve care at Neurovision Clinic, Ranchi."
+    },
+    "faqs": [
+      {
+        "question": "What makes Dr. Yuvraj Lahre the best neurologist in Ranchi?",
+        "answer": "Dr. Yuvraj Lahre is one of the most highly qualified neurologists in Ranchi, having completed DM Neurology from AIIMS Bhubaneswar — India's premier medical institute. He also earned a Gold Medal in MD Medicine from RIMS Ranchi. His combination of elite training, extensive clinical experience, and patient-centered approach sets him apart."
+      },
+      {
+        "question": "What conditions does the best neurologist in Ranchi treat?",
+        "answer": "Dr. Yuvraj Lahre at Neurovision Clinic treats all major neurological conditions including migraines, epilepsy, stroke, Parkinson's disease, neuropathy, spinal disorders, dementia, movement disorders, and neuromuscular conditions."
+      },
+      {
+        "question": "How do I choose the best neurologist for my condition?",
+        "answer": "Look for qualifications (DM Neurology is the highest degree), experience with your specific condition, patient reviews, and accessibility. Dr. Yuvraj Lahre checks all these boxes — AIIMS-trained, Gold Medalist, and practicing at the conveniently located Neurovision Clinic in Ranchi."
+      },
+      {
+        "question": "Is online consultation available with the best neurologist in Ranchi?",
+        "answer": "Yes, Neurovision Clinic offers teleconsultation for follow-up patients and those traveling from other cities. Call +91 99557 07207 to inquire about virtual appointment options."
+      }
+    ],
+    "relatedPages": [
+      "neurologist-in-ranchi",
+      "brain-doctor-in-ranchi",
+      "neurology-hospital-in-ranchi",
+      "dr-yuvraj-lahre-neurologist-ranchi",
+      "migraine-treatment-in-ranchi",
+      "epilepsy-treatment-in-ranchi",
+      "when-to-see-a-neurologist"
+    ],
+    "clinician": "dr-lahre",
+    "jsonLdType": "Physician",
+    "specialistType": "Neurologist",
+    "doctorName": "Dr. Yuvraj Lahre",
+    "doctorImage": "/_static/illustrations/yuvraj.jpeg",
+    "doctorQualifications": [
+      "MBBS from GMC Nagpur",
+      "MD Medicine from RIMS Ranchi (Gold Medalist)",
+      "DM Neurology from AIIMS Bhubaneswar"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Migraine & Headaches",
+        "description": "Advanced migraine care with preventive strategies, acute treatment, and trigger management for lasting relief.",
+        "slug": "migraine-treatment-in-ranchi"
+      },
+      {
+        "name": "Epilepsy & Seizures",
+        "description": "Comprehensive epilepsy management including medication optimization and EEG monitoring.",
+        "slug": "epilepsy-treatment-in-ranchi"
+      },
+      {
+        "name": "Stroke Rehabilitation",
+        "description": "Expert post-stroke care to maximize recovery and prevent future strokes.",
+        "slug": "stroke-rehabilitation-in-ranchi"
+      },
+      {
+        "name": "Parkinson's Disease",
+        "description": "Dedicated Parkinson's care with individualized medication plans and supportive therapies.",
+        "slug": "parkinsons-disease-treatment-in-ranchi"
+      },
+      {
+        "name": "Neuropathy",
+        "description": "Thorough evaluation and treatment of nerve pain, numbness, and peripheral neuropathy.",
+        "slug": "neuropathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Spine Disorders",
+        "description": "Medical management of spine conditions causing nerve compression, pain, and weakness.",
+        "slug": "spine-treatment-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Advanced Diagnostics",
+        "description": "EEG, nerve conduction studies, and coordinated MRI/CT imaging for precise diagnosis.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Medication Management",
+        "description": "Expert pharmacological treatment plans tailored to your specific neurological condition.",
+        "icon": "Pill"
+      },
+      {
+        "name": "Preventive Neurology",
+        "description": "Stroke risk assessment, lifestyle counseling, and preventive strategies for neurological health.",
+        "icon": "Shield"
+      },
+      {
+        "name": "Rehabilitation Guidance",
+        "description": "Post-stroke and neurological rehabilitation planning for optimal recovery.",
+        "icon": "Activity"
+      }
+    ],
+    "specialistIntro": "Finding the best neurologist is about more than just qualifications — it's about finding a doctor who listens, diagnoses accurately, and creates a treatment plan that works for your life. Dr. Yuvraj Lahre at Neurovision Clinic combines the highest level of neurological training (DM Neurology from AIIMS Bhubaneswar) with a compassionate, patient-first approach. As a Gold Medalist from RIMS Ranchi, his academic excellence translates into precise diagnoses and effective treatments for even the most complex neurological conditions.",
+    "whyChooseUs": [
+      "DM Neurology from AIIMS Bhubaneswar — the gold standard in neurological training in India",
+      "Gold Medalist in MD Medicine — recognized for academic and clinical excellence",
+      "Extensive experience managing complex neurological cases across Jharkhand and neighboring states",
+      "Patient-centered approach with detailed explanations and shared decision-making",
+      "State-of-the-art diagnostic facilities including EEG and coordinated advanced imaging",
+      "Affordable care with consultation fees at just Rs. 500, making top-tier neurology accessible"
+    ]
+  },
+  {
+    "slug": "eye-doctor-in-ranchi",
+    "category": "specialist",
+    "title": "Eye Doctor in Ranchi",
+    "metaTitle": "Best Eye Doctor in Ranchi | Dr. Dibya Prabha | Neurovision Clinic",
+    "metaDescription": "Looking for the best eye doctor in Ranchi? Dr. Dibya Prabha (MS Ophthalmology, RIMS; FICO; Retina Fellow, LVP Eye Institute) at Neurovision Clinic provides expert eye care including cataract surgery, retinal treatments, and comprehensive ophthalmology services.",
+    "keywords": [
+      "eye doctor in Ranchi",
+      "best eye doctor Ranchi",
+      "ophthalmologist Ranchi",
+      "eye specialist Ranchi",
+      "eye doctor near me Ranchi",
+      "best eye specialist Jharkhand",
+      "eye clinic Ranchi"
+    ],
+    "hero": {
+      "label": "Eye Care",
+      "title": "Best Eye Doctor in Ranchi",
+      "subtitle": "Advanced eye care by Dr. Dibya Prabha — Retina Specialist and Ophthalmologist with fellowship training from LVP Eye Institute, Hyderabad, at Neurovision Clinic Ranchi."
+    },
+    "faqs": [
+      {
+        "question": "Who is the best eye doctor in Ranchi?",
+        "answer": "Dr. Dibya Prabha at Neurovision Clinic is one of the most qualified eye doctors in Ranchi. She holds an MS in Ophthalmology from RIMS Ranchi, is a Fellow of the International Council of Ophthalmology (FICO), and completed advanced Retina & Vitreous fellowship training at LVP Eye Institute, Hyderabad."
+      },
+      {
+        "question": "When should I see an eye doctor?",
+        "answer": "You should see an eye doctor for routine eye exams, vision changes, eye pain, redness, floaters, flashes of light, blurry vision, double vision, or if you have diabetes, hypertension, or a family history of eye disease. Annual eye exams are recommended for everyone."
+      },
+      {
+        "question": "How much does an eye doctor consultation cost in Ranchi?",
+        "answer": "At Neurovision Clinic, the consultation fee for Dr. Dibya Prabha is Rs. 500. We also offer comprehensive eye check-up packages. Call +91 99557 07207 for details."
+      },
+      {
+        "question": "Does Neurovision Clinic perform cataract surgery in Ranchi?",
+        "answer": "Yes, Dr. Dibya Prabha performs advanced cataract surgery with premium intraocular lens options at Neurovision Clinic. Pre-operative evaluation, surgery planning, and post-operative care are all provided under one roof."
+      },
+      {
+        "question": "Is retinal treatment available in Ranchi at Neurovision Clinic?",
+        "answer": "Yes, Dr. Dibya Prabha is a fellowship-trained retina specialist. She provides advanced retinal care including retinal injections, laser treatment, and complex retinal surgeries for conditions like diabetic retinopathy, retinal detachment, and macular degeneration."
+      }
+    ],
+    "relatedPages": [
+      "best-eye-doctor-in-ranchi",
+      "ophthalmologist-in-ranchi",
+      "retina-specialist-in-ranchi",
+      "eye-hospital-in-ranchi",
+      "cataract-surgery-in-ranchi",
+      "glaucoma-treatment-in-ranchi",
+      "diabetic-retinopathy-treatment-in-ranchi",
+      "dr-dibya-prabha-ophthalmologist-ranchi"
+    ],
+    "clinician": "dr-prabha",
+    "jsonLdType": "Physician",
+    "specialistType": "Eye Doctor / Ophthalmologist",
+    "doctorName": "Dr. Dibya Prabha",
+    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorQualifications": [
+      "MBBS from MGM Jamshedpur",
+      "MS Ophthalmology from RIMS Ranchi",
+      "FICO (Fellow of International Council of Ophthalmology)",
+      "Fellow — Retina & Vitreous, LVP Eye Institute, Hyderabad"
+    ],
+    "conditionsTreated": [
+      {
+        "name": "Cataract",
+        "description": "Advanced cataract surgery with premium lens implants for clear, sharp vision restoration.",
+        "slug": "cataract-surgery-in-ranchi"
+      },
+      {
+        "name": "Glaucoma",
+        "description": "Comprehensive glaucoma screening, monitoring, and treatment to prevent vision loss from optic nerve damage.",
+        "slug": "glaucoma-treatment-in-ranchi"
+      },
+      {
+        "name": "Diabetic Retinopathy",
+        "description": "Specialized retinal care for diabetes-related eye disease including laser treatment and injections.",
+        "slug": "diabetic-retinopathy-treatment-in-ranchi"
+      },
+      {
+        "name": "Retinal Detachment",
+        "description": "Emergency and elective retinal detachment repair using advanced surgical techniques.",
+        "slug": "retinal-detachment-surgery-in-ranchi"
+      },
+      {
+        "name": "Macular Degeneration",
+        "description": "Management of age-related macular degeneration (ARMD) with anti-VEGF injections and monitoring.",
+        "slug": "macular-degeneration-treatment-in-ranchi"
+      },
+      {
+        "name": "Ocular Oncology",
+        "description": "Diagnosis and management of eye tumors and cancers with compassionate, expert care.",
+        "slug": "ocular-oncology-in-ranchi"
+      }
+    ],
+    "servicesOffered": [
+      {
+        "name": "Comprehensive Eye Exam",
+        "description": "Complete eye health evaluation including vision testing, refraction, slit-lamp exam, and retinal examination.",
+        "icon": "Eye"
+      },
+      {
+        "name": "Cataract Surgery",
+        "description": "Modern phacoemulsification cataract surgery with premium IOL options for best visual outcomes.",
+        "icon": "Scalpel"
+      },
+      {
+        "name": "Retinal Treatments",
+        "description": "Intravitreal injections, retinal laser photocoagulation, and vitreoretinal surgical procedures.",
+        "icon": "Target"
+      },
+      {
+        "name": "Glaucoma Management",
+        "description": "Intraocular pressure monitoring, medication management, and laser treatment for glaucoma.",
+        "icon": "Eye"
+      },
+      {
+        "name": "OCT & OCTA Imaging",
+        "description": "High-resolution retinal imaging for precise diagnosis of macular and retinal conditions.",
+        "icon": "Scan"
+      },
+      {
+        "name": "Fundus Photography",
+        "description": "Detailed retinal photography for documentation and monitoring of eye diseases over time.",
+        "icon": "Camera"
+      }
+    ],
+    "specialistIntro": "An ophthalmologist is a medical doctor who specializes in the diagnosis, treatment, and surgery of eye disorders. At Neurovision Clinic in Ranchi, Dr. Dibya Prabha brings exceptional training — MS Ophthalmology from RIMS Ranchi, international certification (FICO), and advanced fellowship training in Retina & Vitreous from LVP Eye Institute, Hyderabad. Whether you need a routine eye check-up, cataract surgery, or complex retinal treatment, you receive care that matches the standards of India's best eye institutes.",
+    "whyChooseUs": [
+      "Fellowship-trained Retina Specialist — one of the few in Ranchi with advanced vitreoretinal training from LVP Eye Institute",
+      "FICO certified — internationally recognized ophthalmology qualification",
+      "Comprehensive eye care under one roof — from glasses prescription to complex retinal surgery",
+      "Advanced diagnostic technology including OCT, OCTA, and Fundus Photography",
+      "Patient-first approach with thorough explanations and personalized treatment plans",
+      "Affordable consultation fees making specialized eye care accessible to all in Jharkhand"
+    ]
+  }
+]
