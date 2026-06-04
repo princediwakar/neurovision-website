@@ -38,7 +38,7 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
               href={CLINIC.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-green-400 dark:text-green-300 hover:underline"
+              className="text-green-700 dark:text-green-500 hover:underline"
             >
               {t("chatWithUs")}
             </a>

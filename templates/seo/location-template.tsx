@@ -91,7 +91,7 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
             <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">
               {t("callToBook", { phone: "+91 99557 07207" })}
             </a>
-            <a href="https://wa.me/919955707207" className="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 dark:bg-green-600 dark:hover:bg-green-500 transition-colors">
+            <a href="https://wa.me/919955707207" className="bg-green-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-800 dark:bg-green-800 dark:hover:bg-green-700 transition-colors">
               {t("whatsappUs")}
             </a>
           </div>

@@ -78,16 +78,7 @@ const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
             title={t("conditionsTitle")}
             subtitle={t("conditionsSubtitle")}
           />
-          {/* Section visual */}
-          <div className="mt-10 relative h-40 sm:h-48 lg:h-56 rounded-2xl overflow-hidden bg-secondary/50">
-            <Image
-              src="/_static/illustrations/care.jpg"
-              alt=""
-              fill
-              className="object-cover opacity-60"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px"
-            />
-          </div>
+
           <div className="mt-12 space-y-10">
             {[
               { dept: "neurology" as const, labelKey: "neuroHeading" },
