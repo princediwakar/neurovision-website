@@ -1,6 +1,7 @@
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { PageHeader } from "@/components/shared/page-header";
 import Image from "next/image";
+import Link from "next/link";
 import CTA from "@/components/sections/cta";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
@@ -53,6 +54,7 @@ export default async function DoctorsPage({ params }: PageProps) {
               src="/_static/illustrations/care.jpg"
               alt="Neurovision Clinic Exterior"
               fill
+              sizes="(max-width: 640px) 100vw, 50vw"
               className="object-cover"
             />
           </div>
@@ -65,6 +67,7 @@ export default async function DoctorsPage({ params }: PageProps) {
                 src="/_static/illustrations/yuvraj.jpeg"
                 alt="Dr. Yuvraj Lahre"
                 fill
+                sizes="(max-width: 640px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
@@ -111,12 +114,12 @@ export default async function DoctorsPage({ params }: PageProps) {
               <p className="text-muted-foreground leading-relaxed">
                 {t("lahreBio")}
               </p>
-              <a
+              <Link
                 href={lang === "hi" ? `/hi/${resolveSlug("dr-yuvraj-lahre-neurologist-ranchi", "hi")}` : `/dr-yuvraj-lahre-neurologist-ranchi`}
                 className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
               >
                 {t("viewFullProfile")}
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -128,6 +131,7 @@ export default async function DoctorsPage({ params }: PageProps) {
                 src="/_static/illustrations/dibya.png"
                 alt="Dr. Dibya Prabha"
                 fill
+                sizes="(max-width: 640px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
@@ -168,12 +172,12 @@ export default async function DoctorsPage({ params }: PageProps) {
               <p className="text-muted-foreground leading-relaxed">
                 {t("prabhaBio")}
               </p>
-              <a
+              <Link
                 href={lang === "hi" ? `/hi/${resolveSlug("dr-dibya-prabha-ophthalmologist-ranchi", "hi")}` : `/dr-dibya-prabha-ophthalmologist-ranchi`}
                 className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
               >
                 {t("viewFullProfile")}
-              </a>
+              </Link>
             </div>
           </div>
         </div>

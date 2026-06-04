@@ -12,14 +12,14 @@ function getInitials(name: string) {
 
 function avatarColor(name: string) {
   const colors = [
-    "bg-blue-500",
-    "bg-emerald-500",
-    "bg-violet-500",
-    "bg-amber-500",
-    "bg-rose-500",
-    "bg-cyan-500",
-    "bg-fuchsia-500",
-    "bg-orange-500",
+    "bg-blue-700",
+    "bg-emerald-700",
+    "bg-violet-700",
+    "bg-amber-700",
+    "bg-rose-700",
+    "bg-cyan-700",
+    "bg-fuchsia-700",
+    "bg-orange-700",
   ];
   let hash = 0;
   for (let i = 0; i < name.length; i++) hash = name.charCodeAt(i) + ((hash << 5) - hash);

@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { PageHeader } from "@/components/shared/page-header";
@@ -215,12 +217,12 @@ export default async function OphthalmologyPage({ params }: PageProps) {
                             </ul>
                           </div>
                           {href && (
-                            <a
+                            <Link
                               href={href}
                               className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
                             >
                               {t("learnMore")}
-                            </a>
+                            </Link>
                           )}
                         </div>
                       );
@@ -304,15 +306,17 @@ export default async function OphthalmologyPage({ params }: PageProps) {
             {featuredSpecialists.map((specialist) => {
               const href = lang === "hi" ? `/hi/${specialist.slug}` : `/${specialist.slug}`;
               return (
-                <a
+                <Link
                   key={specialist.slug}
                   href={href}
                   className="block p-6 bg-card border border-border rounded-xl hover:border-primary/40 hover:shadow-md transition-all group"
                 >
                   {specialist.image && (
-                    <img
+                    <Image
                       src={specialist.image}
                       alt={specialist.name}
+                      width={80}
+                      height={80}
                       className="w-20 h-20 rounded-full object-cover mx-auto mb-4 border-2 border-primary/20"
                     />
                   )}
@@ -332,7 +336,7 @@ export default async function OphthalmologyPage({ params }: PageProps) {
                   <span className="inline-flex items-center gap-1 mt-3 text-sm font-medium text-primary group-hover:text-primary/80 transition-colors justify-center w-full">
                     {t("learnMore")}
                   </span>
-                </a>
+                </Link>
               );
             })}
           </div>

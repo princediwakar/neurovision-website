@@ -8,14 +8,14 @@ export const HeaderSection = ({ label, title, subtitle }: HeaderSectionProps) =>
   return (
     <div className="text-center space-y-4">
       {/* Label */}
-      <span className="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
+      <span className="inline-block bg-primary text-primary-foreground px-4 py-2 rounded-full text-sm font-medium">
         {label}
       </span>
 
       {/* Title */}
-      <h1 className="text-4xl sm:text-5xl font-bold text-foreground mt-4">
+      <h2 className="text-4xl sm:text-5xl font-bold text-foreground mt-4">
         {title}
-      </h1>
+      </h2>
 
       {/* Subtitle */}
       <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">

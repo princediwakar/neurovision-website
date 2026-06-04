@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 interface ConditionCardProps {
   condition: { name: string; description: string; slug: string };
   lang: string;
@@ -8,7 +10,7 @@ export default function ConditionCard({ condition, lang, resolvedSlug }: Conditi
   const slug = resolvedSlug ?? condition.slug;
   const href = lang === "hi" ? `/hi/${slug}` : `/${slug}`;
   return (
-    <a
+    <Link
       href={href}
       className="block p-5 bg-card border border-border rounded-lg hover:border-primary/40 hover:shadow-md transition-all group"
     >
@@ -16,6 +18,6 @@ export default function ConditionCard({ condition, lang, resolvedSlug }: Conditi
         {condition.name}
       </h3>
       <p className="text-muted-foreground text-sm leading-relaxed line-clamp-2">{condition.description}</p>
-    </a>
+    </Link>
   );
 }

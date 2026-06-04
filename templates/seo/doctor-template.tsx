@@ -52,7 +52,7 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
               const EduIcon = getEducationIcon(edu.degree);
               return (
               <div key={i} className="flex items-center gap-4 bg-card p-4 rounded-lg border border-border">
-                <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold shrink-0">
+                <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-primary-foreground shrink-0">
                   <EduIcon className="size-5" />
                 </div>
                 <div>

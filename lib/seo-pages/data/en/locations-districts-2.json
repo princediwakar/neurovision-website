@@ -18,7 +18,7 @@
     "hero": {
       "label": "Neurology Care Near Hazaribagh",
       "title": "Expert Neurology Care Near Hazaribagh",
-      "subtitle": "Access advanced neurological care about ~90 km from Hazaribagh. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, provides comprehensive brain, nerve, and spine care at Neurovision Clinic, Ranchi."
+      "subtitle": "Access advanced neurological care about ~100 km from Hazaribagh — the scenic wildlife haven of Jharkhand. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, provides comprehensive brain, nerve, and spine care at Neurovision Clinic, Ranchi — a short 2-hour journey away."
     },
     "faqs": [
       {
@@ -50,7 +50,7 @@
     "targetCity": "Hazaribagh",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~90 km",
-    "travelInfo": "Hazaribagh is approximately 90 km north of Ranchi, about 2 hours by road via NH33. Regular buses and trains (Hazaribagh Road station on the Koderma-Ranchi line) connect to Ranchi. Neurovision Clinic is located at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217.",
+    "travelInfo": "Hazaribagh is approximately 100 km north of Ranchi, about 2 hours by road via NH33. Regular buses from Hazaribagh bus stand and trains from Hazaribagh Road station (Koderma-Ranchi line) connect to Ranchi. For residents of Hazaribagh, Barkatha, Barhi, and surrounding areas, Neurovision Clinic is the closest center for AIIMS-standard neurological care. Clinic address: 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217.",
     "servicesOffered": [
       "Neurology consultation",
       "Migraine and headache management",
@@ -69,7 +69,8 @@
       "Katkamsandi",
       "Churchu",
       "Bishnugarh"
-    ]
+    ],
+    "cityHighlight": "Hazaribagh, known for its wildlife sanctuary and scenic beauty, is just 100 km from Ranchi. As a growing district headquarters with limited neurology facilities, residents increasingly turn to Neurovision Clinic for expert brain, nerve, and spine care — a short 2-hour journey away."
   },
   {
     "slug": "eye-care-near-hazaribagh",
@@ -90,7 +91,7 @@
     "hero": {
       "label": "Eye Care Near Hazaribagh",
       "title": "Expert Eye Care Near Hazaribagh",
-      "subtitle": "Advanced retinal and ophthalmic care about ~90 km from Hazaribagh. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care at Neurovision Clinic, Ranchi."
+      "subtitle": "Advanced retinal and ophthalmic care about ~100 km from Hazaribagh — the gateway to North Chotanagpur. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care at Neurovision Clinic, Ranchi — a convenient 2-hour journey."
     },
     "faqs": [
       {
@@ -122,7 +123,7 @@
     "targetCity": "Hazaribagh",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~90 km",
-    "travelInfo": "Hazaribagh is about 90 km north of Ranchi, roughly 2 hours via NH33. Trains from Hazaribagh Road station and buses connect to Ranchi. Neurovision Clinic is at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217.",
+    "travelInfo": "Hazaribagh is about 100 km north of Ranchi, roughly 2 hours via NH33. Trains from Hazaribagh Road station (Koderma-Ranchi line) and buses connect to Ranchi. For patients from Hazaribagh, Barhi, Barkatha, and North Chotanagpur, Neurovision Clinic offers the nearest access to advanced retinal diagnostics including OCT, OCT-A, and fundus photography. Clinic address: 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217.",
     "servicesOffered": [
       "Comprehensive eye examination",
       "Cataract evaluation and surgery",
@@ -140,7 +141,8 @@
       "Ichak",
       "Katkamsandi",
       "Churchu"
-    ]
+    ],
+    "cityHighlight": "Hazaribagh, known for its wildlife sanctuary and scenic beauty, is just 100 km from Ranchi. As a growing district headquarters with limited ophthalmology facilities, residents increasingly turn to Neurovision Clinic for expert eye care — from routine examinations to advanced retinal surgery — a short 2-hour journey away."
   },
   {
     "slug": "neurology-care-near-gumla",

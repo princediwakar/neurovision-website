@@ -115,6 +115,7 @@ export interface LocationSeoPage extends SeoPageBase {
   travelInfo: string;
   servicesOffered: string[];
   servingRegions: string[];
+  cityHighlight?: string;
 }
 
 export type InfoContentBlock =

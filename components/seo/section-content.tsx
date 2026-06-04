@@ -81,12 +81,12 @@ export default function SectionContent({ content, className }: { content: string
                     >
                       <div className="flex items-start gap-3">
                         {CardIcon ? (
-                          <div className="size-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                            <CardIcon className="size-5 text-primary" />
+                          <div className="size-10 rounded-full bg-primary flex items-center justify-center shrink-0">
+                            <CardIcon className="size-5 text-primary-foreground" />
                           </div>
                         ) : (
-                          <div className="size-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                            <span className="text-sm font-bold text-primary">{card.title.charAt(0)}</span>
+                          <div className="size-10 rounded-full bg-primary flex items-center justify-center shrink-0">
+                            <span className="text-sm font-bold text-primary-foreground">{card.title.charAt(0)}</span>
                           </div>
                         )}
                         <div className="min-w-0">

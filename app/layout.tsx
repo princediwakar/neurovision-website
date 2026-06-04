@@ -1,8 +1,11 @@
 import { ThemeProvider } from "@/components/theme-provider";
 import { cookies } from "next/headers";
 import Script from "next/script";
+import { inter } from "@/app/fonts";
 
 import "./globals.css";
+
+export { metadata } from "@/app/metadata";
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-T6K2PGHS";
 
@@ -15,11 +18,11 @@ export default async function RootLayout({
   const lang = cookieStore.get("NEXT_LOCALE")?.value || "en";
 
   return (
-    <html lang={lang} suppressHydrationWarning>
+    <html lang={lang} className={inter.variable} suppressHydrationWarning>
       <head>
         <Script
           id="gtm-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

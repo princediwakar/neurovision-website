@@ -18,7 +18,7 @@
     "hero": {
       "label": "Neurology Care Near Jamshedpur",
       "title": "Expert Neurology Care Near Jamshedpur",
-      "subtitle": "Access advanced neurological care just ~130 km from Jamshedpur. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, provides comprehensive brain, nerve, and spine care at Neurovision Clinic, Ranchi."
+      "subtitle": "Access advanced neurological care just ~130 km from Jamshedpur — India's first planned industrial city and home to Tata Steel. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, provides comprehensive brain, nerve, and spine care at Neurovision Clinic, Ranchi."
     },
     "faqs": [
       {
@@ -49,7 +49,7 @@
     "targetCity": "Jamshedpur",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~130 km",
-    "travelInfo": "Jamshedpur is approximately 130 km from Ranchi, about 2.5–3 hours by road via NH33. Regular buses and trains connect the two cities. Many patients from Jamshedpur and the surrounding Kolhan region visit Neurovision Clinic in Ranchi for specialized neurological care.",
+    "travelInfo": "Jamshedpur is approximately 130 km from Ranchi, about 2.5–3 hours by road via NH33. Regular buses and trains connect the two cities, with Tatanagar Junction being one of Jharkhand's busiest railway stations. Many patients from Jamshedpur, Adityapur, Gamharia, and the surrounding Kolhan region visit Neurovision Clinic in Ranchi for specialized neurological care that is not readily available in their home city.",
     "servicesOffered": [
       "Neurology consultation",
       "Migraine and headache management",
@@ -67,7 +67,8 @@
       "Seraikela",
       "Chaibasa",
       "Ghatshila"
-    ]
+    ],
+    "cityHighlight": "Jamshedpur, India's first planned industrial city and home to Tata Steel, has a population of over 1.3 million. Despite being Jharkhand's largest industrial hub, the city has limited super-specialty neurology services, leading many residents to seek care from Dr. Yuvraj Lahre at Neurovision Clinic in Ranchi."
   },
   {
     "slug": "neurologist-in-dhanbad",
@@ -88,7 +89,7 @@
     "hero": {
       "label": "Neurology Care Near Dhanbad",
       "title": "Expert Neurology Care Near Dhanbad",
-      "subtitle": "Get access to advanced neurology care just ~160 km from Dhanbad. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), provides world-class diagnosis and treatment for all brain, nerve, and spine conditions at Neurovision Clinic, Ranchi."
+      "subtitle": "Get access to advanced neurology care just ~160 km from Dhanbad — the 'Coal Capital of India.' Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), provides world-class diagnosis and treatment for all brain, nerve, and spine conditions, with specialized expertise in neurological issues prevalent among mining communities, at Neurovision Clinic, Ranchi."
     },
     "faqs": [
       {
@@ -120,7 +121,7 @@
     "targetCity": "Dhanbad",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~160 km",
-    "travelInfo": "Dhanbad is approximately 160 km from Ranchi, about 3.5–4 hours by road via NH19. Well-connected by trains including Shatabdi and Intercity Express. Patients from Dhanbad, Bokaro, and the coal belt region regularly visit Neurovision Clinic for advanced neurology care.",
+    "travelInfo": "Dhanbad is approximately 160 km from Ranchi, about 3.5–4 hours by road via NH19. Well-connected by trains including Shatabdi and Intercity Express from Dhanbad Junction. Patients from Dhanbad, Jharia, Sindri, and the coal belt region regularly visit Neurovision Clinic for advanced neurology care not available locally, particularly for chronic headaches, nerve injuries, and stroke management.",
     "servicesOffered": [
       "Neurology consultation",
       "Seizure and epilepsy management",
@@ -138,7 +139,8 @@
       "Katras",
       "Chas",
       "Bokaro"
-    ]
+    ],
+    "cityHighlight": "Dhanbad, known as the 'Coal Capital of India,' has a population of over 1.2 million and a large mining workforce. The region's industrial profile means higher rates of neurological conditions like chronic headaches, nerve injuries, and stroke. Neurovision Clinic provides specialized care for Dhanbad's mining communities and urban residents alike."
   },
   {
     "slug": "neurologist-in-bokaro",
@@ -159,7 +161,7 @@
     "hero": {
       "label": "Neurology Care Near Bokaro",
       "title": "Expert Neurology Care Near Bokaro",
-      "subtitle": "Compassionate and advanced neurological care just ~110 km from Bokaro Steel City. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), delivers precise diagnosis and treatment for all neurological conditions at Neurovision Clinic, Ranchi."
+      "subtitle": "Compassionate and advanced neurological care just ~110 km from Bokaro Steel City — home to one of India's largest SAIL steel plants. Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), delivers precise diagnosis and treatment for all neurological conditions at Neurovision Clinic, Ranchi."
     },
     "faqs": [
       {
@@ -191,7 +193,7 @@
     "targetCity": "Bokaro",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~110 km",
-    "travelInfo": "Bokaro Steel City is approximately 110 km from Ranchi, about 2–2.5 hours by road via NH23. Regular bus services and trains connect Bokaro to Ranchi. Neurovision Clinic serves many patients from Bokaro seeking specialized neurological consultation and treatment.",
+    "travelInfo": "Bokaro Steel City is approximately 110 km from Ranchi, about 2–2.5 hours by road via NH23. Regular bus services and trains from Bokaro Thermal Railway Station connect to Ranchi. Neurovision Clinic serves many patients from Bokaro — including steel plant workers and their families — seeking specialized neurological consultation for conditions like stroke, neuropathy, and chronic headaches.",
     "servicesOffered": [
       "Neurology consultation",
       "Headache and migraine management",
@@ -209,7 +211,8 @@
       "Gomia",
       "Tenughat",
       "Phusro"
-    ]
+    ],
+    "cityHighlight": "Bokaro Steel City, home to one of India's largest steel plants (SAIL), has a population of over 500,000. The city's industrial workforce faces unique neurological health challenges, including higher rates of stroke and neuropathy. Dr. Yuvraj Lahre at Neurovision Clinic provides expert neurological care just 110 km away in Ranchi."
   },
   {
     "slug": "eye-doctor-in-jamshedpur",
@@ -230,7 +233,7 @@
     "hero": {
       "label": "Eye Care Near Jamshedpur",
       "title": "Expert Eye Care Near Jamshedpur",
-      "subtitle": "Advanced retinal and ophthalmic care just ~130 km from Jamshedpur. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care at Neurovision Clinic, Ranchi."
+      "subtitle": "Advanced retinal and ophthalmic care just ~130 km from Jamshedpur — Jharkhand's industrial powerhouse. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care with specialized attention to retinal conditions common among industrial workers, at Neurovision Clinic, Ranchi."
     },
     "faqs": [
       {
@@ -262,7 +265,7 @@
     "targetCity": "Jamshedpur",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~130 km",
-    "travelInfo": "Jamshedpur to Ranchi is about 130 km via NH33, approximately 2.5–3 hours by road. Trains and buses run frequently between the two cities. Patients from Jamshedpur, Adityapur, Gamharia, and the Singhbhum region come to Neurovision Clinic for advanced retinal and eye care.",
+    "travelInfo": "Jamshedpur to Ranchi is about 130 km via NH33, approximately 2.5–3 hours by road. Tatanagar Junction connects the two cities by rail with frequent services. Patients from Jamshedpur, Adityapur, Gamharia, and the Singhbhum region come to Neurovision Clinic for advanced retinal and eye care, including specialized treatment for industrial eye injuries and diabetic retinopathy prevalent in the region.",
     "servicesOffered": [
       "Comprehensive eye examination",
       "Cataract evaluation and surgery",
@@ -281,7 +284,8 @@
       "Chaibasa",
       "Ghatshila",
       "Mango"
-    ]
+    ],
+    "cityHighlight": "Jamshedpur, India's first planned industrial city and home to Tata Steel, has a population of over 1.3 million. Despite being Jharkhand's largest industrial hub, the city has limited super-specialty ophthalmology services — particularly for retinal conditions common among industrial workers. Residents seek advanced eye care from Dr. Dibya Prabha at Neurovision Clinic in Ranchi, just a short journey away."
   },
   {
     "slug": "eye-doctor-in-dhanbad",
@@ -302,7 +306,7 @@
     "hero": {
       "label": "Eye Care Near Dhanbad",
       "title": "Expert Eye Care Near Dhanbad",
-      "subtitle": "Receive advanced retinal and ophthalmic care just ~160 km from Dhanbad. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), delivers comprehensive eye care at Neurovision Clinic, Ranchi."
+      "subtitle": "Receive advanced retinal and ophthalmic care just ~160 km from Dhanbad — India's coal capital. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), delivers comprehensive eye care with expertise in ocular trauma and retinal conditions prevalent in mining communities, at Neurovision Clinic, Ranchi."
     },
     "faqs": [
       {
@@ -334,7 +338,7 @@
     "targetCity": "Dhanbad",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~160 km",
-    "travelInfo": "Dhanbad to Ranchi is about 160 km, roughly 3.5–4 hours via NH19. The route is well-served by trains. Patients from Dhanbad, Jharia, and nearby coal belt areas visit Neurovision Clinic for specialized ophthalmology and retinal care.",
+    "travelInfo": "Dhanbad to Ranchi is about 160 km, roughly 3.5–4 hours via NH19. The route is well-served by trains from Dhanbad Junction. Patients from Dhanbad, Jharia, Sindri, and nearby coal belt areas visit Neurovision Clinic for specialized ophthalmology and retinal care, particularly for ocular trauma, diabetic retinopathy, and industrial eye conditions common in the mining workforce.",
     "servicesOffered": [
       "Comprehensive eye examination",
       "Retinal evaluation with OCT and OCT-A",
@@ -352,7 +356,8 @@
       "Katras",
       "Giridih",
       "Chas"
-    ]
+    ],
+    "cityHighlight": "Dhanbad, known as the 'Coal Capital of India,' has a population of over 1.2 million and a large mining workforce. The region's industrial profile brings unique eye health challenges, including higher rates of ocular trauma and retinal conditions. Neurovision Clinic provides specialized ophthalmology care for Dhanbad's mining communities and urban residents alike."
   },
   {
     "slug": "neurologist-in-patna",

@@ -18,7 +18,7 @@
     "hero": {
       "label": "Regional Neurology Hub",
       "title": "Premier Neurology Clinic in Jharkhand",
-      "subtitle": "Neurovision Clinic, led by Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, is the trusted destination for specialized neurological care across Jharkhand. Centrally located in Ranchi with comprehensive diagnostic and treatment facilities."
+      "subtitle": "Neurovision Clinic, led by Dr. Yuvraj Lahre, DM Neurology (AIIMS Bhubaneswar), Gold Medalist, is Ranchi's premier neurology center and the trusted destination for specialized neurological care across Jharkhand. Centrally located in the state capital with comprehensive diagnostic and treatment facilities."
     },
     "faqs": [
       {
@@ -50,7 +50,7 @@
     "targetCity": "Ranchi",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "Located in Ranchi",
-    "travelInfo": "Neurovision Clinic is centrally located in Ranchi, the capital of Jharkhand, at Vikas Sadar, Neori. Well-connected by road, rail (Ranchi Junction), and air (Birsa Munda Airport). The clinic serves as a regional neurology hub for the entire state of Jharkhand and neighboring states.",
+    "travelInfo": "Neurovision Clinic is centrally located in Ranchi, the capital of Jharkhand, at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. Ranchi is well-connected by road, rail (Ranchi Junction), and air (Birsa Munda Airport). The clinic's central location in Vikas Sadar, Neori, makes it easily accessible from all parts of the city — including Hinoo, Dhurwa, Kanke, Morabadi, and Bariatu — and serves as a regional neurology hub for the entire state.",
     "servicesOffered": [
       "Neurology consultation",
       "Migraine and headache management",
@@ -96,7 +96,8 @@
       "Simdega",
       "Koderma",
       "Palamu"
-    ]
+    ],
+    "cityHighlight": "Ranchi, the capital of Jharkhand, is home to Neurovision Clinic — the region's premier neurology and ophthalmology center. Located in the heart of the city at Vikas Sadar, Neori, we serve patients from across Ranchi's urban and rural areas, providing accessible world-class care without the need to travel to Delhi or Mumbai."
   },
   {
     "slug": "eye-hospital-in-jharkhand",
@@ -117,7 +118,7 @@
     "hero": {
       "label": "Regional Eye Care Center",
       "title": "Premier Eye Hospital in Jharkhand",
-      "subtitle": "Neurovision Clinic, led by Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), is a trusted destination for advanced retinal care and comprehensive eye treatment serving all of Jharkhand and neighboring states."
+      "subtitle": "Neurovision Clinic, led by Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), is Ranchi's trusted destination for advanced retinal care and comprehensive eye treatment, serving all of Jharkhand and neighboring states."
     },
     "faqs": [
       {
@@ -149,7 +150,7 @@
     "targetCity": "Ranchi",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "Located in Ranchi",
-    "travelInfo": "Neurovision Clinic is situated in Ranchi, the well-connected capital of Jharkhand. Accessible via Ranchi Junction railway station and Birsa Munda Airport. The clinic serves as a regional eye care center with advanced retinal and cataract surgical facilities for patients from across Jharkhand, Bihar, West Bengal, and Chhattisgarh.",
+    "travelInfo": "Neurovision Clinic is situated in Ranchi, the well-connected capital of Jharkhand, at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217. Accessible via Ranchi Junction railway station and Birsa Munda Airport, with easy road access from all parts of the city. The clinic serves as a regional eye care center with advanced retinal and cataract surgical facilities for patients from across Jharkhand, Bihar, West Bengal, and Chhattisgarh.",
     "servicesOffered": [
       "Comprehensive eye examination",
       "Cataract evaluation and surgery",
@@ -195,6 +196,7 @@
       "Chatra",
       "Koderma",
       "Palamu"
-    ]
+    ],
+    "cityHighlight": "Ranchi, the capital of Jharkhand, is home to Neurovision Clinic — the region's premier ophthalmology center. Located in the heart of the city at Vikas Sadar, Neori, we provide advanced retinal care, cataract surgery, and comprehensive eye treatments to patients from across Ranchi and beyond, eliminating the need to travel to distant metro cities."
   }
 ]

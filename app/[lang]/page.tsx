@@ -2,19 +2,62 @@ import HeroSection from '@/components/sections/hero-section'
 import StatsBar from '@/components/sections/stats-bar'
 import Services from '@/components/sections/services'
 import Doctors from '@/components/sections/doctors'
-import Testimonials from '@/components/sections/testimonials'
-import CTA from '@/components/sections/cta'
-import Benefits from '@/components/sections/benefits'
-import FAQSection from '@/components/sections/faq'
-import GalleryCarousel from '@/components/sections/GalleryCarousel'
 import { getGalleryImages } from '@/utils/getGalleryImages'
-import MapAddress from '@/components/sections/map-location'
 import MaxWidthWrapper from '@/components/shared/max-width-wrapper'
 import { HeaderSection } from '@/components/shared/header-section'
 import { getFeaturedHomepageConditions } from '@/lib/seo-pages/featured-pages'
 import ConditionGlowCard from '@/components/seo/condition-glow-card'
 import { getTranslations } from 'next-intl/server'
 import Image from 'next/image'
+import dynamic from "next/dynamic";
+import type { Metadata } from "next";
+
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || "https://www.neurovisionhospital.com";
+
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params;
+  const t = await getTranslations({ locale: lang, namespace: "homepage" });
+  const isHi = lang === "hi";
+  const enUrl = BASE_URL;
+  const hiUrl = `${BASE_URL}/hi`;
+
+  return {
+    metadataBase: new URL(BASE_URL),
+    title: { absolute: t("metaTitle") },
+    description: t("metaDescription"),
+    keywords: t("metaKeywords").split(",").map((k: string) => k.trim()),
+    alternates: {
+      canonical: isHi ? hiUrl : enUrl,
+      languages: {
+        en: enUrl,
+        hi: hiUrl,
+        "x-default": enUrl,
+      },
+    },
+    openGraph: {
+      title: t("metaTitle"),
+      description: t("metaDescription"),
+      url: isHi ? hiUrl : enUrl,
+      siteName: "Neurovision Clinic",
+      images: [{ url: `${BASE_URL}/_static/illustrations/hero1.jpg`, width: 1200, height: 630 }],
+      locale: isHi ? "hi_IN" : "en_IN",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("metaTitle"),
+      description: t("metaDescription"),
+      images: [`${BASE_URL}/_static/illustrations/hero1.jpg`],
+    },
+  };
+}
+
+const Testimonials = dynamic(() => import('@/components/sections/testimonials'), { ssr: true });
+const CTA = dynamic(() => import('@/components/sections/cta'), { ssr: true });
+const Benefits = dynamic(() => import('@/components/sections/benefits'), { ssr: true });
+const FAQSection = dynamic(() => import('@/components/sections/faq'), { ssr: true });
+const GalleryCarousel = dynamic(() => import('@/components/sections/GalleryCarousel'), { ssr: true });
+const MapAddress = dynamic(() => import('@/components/sections/map-location'), { ssr: true });
 
 const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
   const { lang } = await params;

@@ -4,7 +4,9 @@ import sharp from "sharp";
 
 export async function getGalleryImages() {
   const galleryDir = path.join(process.cwd(), "public/_static/gallery");
-  const files = fs.readdirSync(galleryDir);
+  const files = fs.readdirSync(galleryDir).filter((f) =>
+    /\.(jpe?g|png|webp|avif)$/i.test(f)
+  );
 
   const images = await Promise.all(
     files.map(async (file) => {

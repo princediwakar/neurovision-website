@@ -15,6 +15,7 @@ export const PageHeader = ({ label, title, subtitle }: PageHeaderProps) => {
         src="/_static/illustrations/clinic.jpg"
         alt="Neurovision Clinic"
         fill
+        sizes="100vw"
         className="object-cover"
       />
 
@@ -24,7 +25,7 @@ export const PageHeader = ({ label, title, subtitle }: PageHeaderProps) => {
       {/* Content */}
       <div className="relative z-10 space-y-2 px-4"> {/* Reduced space-y for tighter spacing */}
         {/* Label */}
-        <span className="inline-block bg-primary/10 text-primary px-3 py-1 rounded-full text-xs sm:text-sm font-medium"> {/* Adjusted padding and font size */}
+        <span className="inline-block bg-primary text-primary-foreground px-3 py-1 rounded-full text-xs sm:text-sm font-medium"> {/* Adjusted padding and font size */}
           {label}
         </span>
 

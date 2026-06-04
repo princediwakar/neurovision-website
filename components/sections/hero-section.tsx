@@ -14,6 +14,11 @@ export default function HeroLanding({ lang }: { lang?: string }) {
   ];
 
   const [api, setApi] = useState<CarouselApi>();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     if (!api) return;
@@ -54,34 +59,52 @@ export default function HeroLanding({ lang }: { lang?: string }) {
           </div>
         </div>
         <div className="w-full max-w-md lg:w-1/2 lg:max-w-none">
-          <Carousel
-            setApi={setApi}
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            className="w-full"
-          >
-            <CarouselContent>
-              {images.map((src, index) => (
-                <CarouselItem key={index}>
-                  <div className="relative">
-                    <Image
-                      src={src}
-                      alt={`Neurovision Clinic ${index + 1}`}
-                      width={500}
-                      height={500}
-                      className="rounded-xl shadow-lg aspect-square object-cover"
-                      priority
-                    />
-                    <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-center py-2 rounded-b-xl">
-                      {slideLabels[index]}
+          {mounted ? (
+            <Carousel
+              setApi={setApi}
+              opts={{
+                align: "start",
+                loop: true,
+              }}
+              className="w-full"
+            >
+              <CarouselContent>
+                {images.map((src, index) => (
+                  <CarouselItem key={index}>
+                    <div className="relative">
+                      <Image
+                        src={src}
+                        alt={`Neurovision Clinic ${index + 1}`}
+                        width={500}
+                        height={500}
+                        className="rounded-xl shadow-lg aspect-square object-cover"
+                        priority={index === 0}
+                        sizes="(max-width: 1023px) 100vw, 50vw"
+                      />
+                      <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-center py-2 rounded-b-xl">
+                        {slideLabels[index]}
+                      </div>
                     </div>
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-          </Carousel>
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+            </Carousel>
+          ) : (
+            <div className="relative">
+              <Image
+                src={images[0]}
+                alt="Neurovision Clinic 1"
+                width={500}
+                height={500}
+                className="rounded-xl shadow-lg aspect-square object-cover"
+                priority
+                sizes="(max-width: 1023px) 100vw, 50vw"
+              />
+              <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-center py-2 rounded-b-xl">
+                {slideLabels[0]}
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </section>

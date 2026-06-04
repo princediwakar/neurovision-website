@@ -18,7 +18,7 @@
     "hero": {
       "label": "Eye Care Near Bokaro",
       "title": "Expert Eye Care Near Bokaro",
-      "subtitle": "Advanced retinal and ophthalmic care just ~110 km from Bokaro Steel City. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care at Neurovision Clinic, Ranchi."
+      "subtitle": "Advanced retinal and ophthalmic care just ~110 km from Bokaro Steel City — SAIL's flagship steel township. Dr. Dibya Prabha, MS Ophthalmology (RIMS), FICO, Retina Fellow (LVP Eye Institute Hyderabad), provides comprehensive eye care at Neurovision Clinic, Ranchi."
     },
     "faqs": [
       {
@@ -50,7 +50,7 @@
     "targetCity": "Bokaro",
     "targetState": "Jharkhand",
     "distanceFromRanchi": "~110 km",
-    "travelInfo": "Bokaro Steel City is about 110 km east of Ranchi, roughly 2–2.5 hours via NH23. Regular trains and buses connect Bokaro to Ranchi. Neurovision Clinic is at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217.",
+    "travelInfo": "Bokaro Steel City is about 110 km east of Ranchi, roughly 2–2.5 hours via NH23. Regular trains from Bokaro Thermal Railway Station and buses connect to Ranchi. Neurovision Clinic serves patients from Bokaro's industrial workforce, providing specialized eye care including retinal evaluation and cataract surgery at 1st Floor Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217.",
     "servicesOffered": [
       "Comprehensive eye examination",
       "Cataract evaluation and surgery",
@@ -68,7 +68,8 @@
       "Gomia",
       "Tenughat",
       "Phusro"
-    ]
+    ],
+    "cityHighlight": "Bokaro Steel City, home to one of India's largest steel plants (SAIL), has a population of over 500,000. The city's industrial workforce faces unique eye health challenges, including higher rates of ocular surface disorders and retinal conditions. Dr. Dibya Prabha at Neurovision Clinic provides expert ophthalmology care just 110 km away in Ranchi."
   },
   {
     "slug": "neurology-care-near-seraikela",

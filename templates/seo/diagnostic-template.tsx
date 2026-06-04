@@ -96,7 +96,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
               const href = lang === "hi" ? `/hi/${resolved}` : `/${resolved}`;
               return (
                 <li key={slug}>
-                  <a href={href} className="inline-block px-3 py-1.5 bg-primary/5 text-primary rounded-full text-sm hover:bg-primary/10 transition-colors border border-primary/20">
+                  <a href={href} className="inline-block px-3 py-1.5 bg-primary text-primary-foreground rounded-full text-sm hover:bg-primary/90 transition-colors">
                     {displayName}
                   </a>
                 </li>
