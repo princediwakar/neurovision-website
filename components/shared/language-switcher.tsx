@@ -33,36 +33,25 @@ export default function LanguageSwitcher({ currentLang, enHref, hiHref }: Langua
   const alternateLabel = t("switchTo");
 
   let alternateHref: string;
-  let targetLocale: string;
   if (currentLang === "en" && hiHref) {
     alternateHref = `/hi/${hiHref}`;
-    targetLocale = "hi";
   } else if (currentLang === "hi" && enHref) {
     alternateHref = `/${enHref}`;
-    targetLocale = "en";
   } else {
     const target = currentLang === "en" ? "hi" : "en";
     const resolved = resolveSeoSlug(pathname, currentLang, target);
     if (resolved) {
       alternateHref = resolved;
-      targetLocale = target;
     } else if (currentLang === "en") {
       alternateHref = `/hi${pathname}`;
-      targetLocale = "hi";
     } else {
       alternateHref = pathname.replace(/^\/hi/, "") || "/";
-      targetLocale = "en";
     }
   }
-
-  const handleClick = () => {
-    document.cookie = `NEXT_LOCALE=${targetLocale}; path=/; max-age=31536000`;
-  };
 
   return (
     <Link
       href={alternateHref}
-      onClick={handleClick}
       className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors px-3 py-1.5 rounded-md border border-border hover:border-primary/40"
       aria-label={`Switch to ${alternateLabel}`}
     >
