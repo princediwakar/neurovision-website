@@ -6,6 +6,15 @@ import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 
+// Destination pages for each service card title
+const SERVICE_SLUGS = [
+  "neurology",                    // Brain Care
+  "ophthalmology",                // Eye Care
+  "nerve-specialist-in-ranchi",   // Nerve Care
+  "retina-specialist-in-ranchi",  // Retina Care
+  "spine-doctor-in-ranchi",       // Spine Care
+];
+
 const CONDITION_SLUGS: string[][] = [
   // Brain Care
   ["migraine-treatment-in-ranchi", "epilepsy-treatment-in-ranchi", "stroke-rehabilitation-in-ranchi", "parkinsons-disease-treatment-in-ranchi"],
@@ -35,6 +44,14 @@ export default function Services({ lang }: { lang?: string }) {
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((service, i) => {
             const Icon = Icons[icons[i] as keyof typeof Icons] || Icons.arrowRight;
+            // neurology/ophthalmology are standalone pages (not SEO dynamic slugs)
+            const isStandalonePage = i === 0 || i === 1;
+            const serviceSlug = isStandalonePage
+              ? SERVICE_SLUGS[i]
+              : resolveSlug(SERVICE_SLUGS[i], lang ?? "en");
+            const serviceHref = lang === "hi"
+              ? `/hi/${serviceSlug}`
+              : `/${serviceSlug}`;
             return (
               <div
                 className="group relative overflow-hidden rounded-2xl border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/70"
@@ -48,7 +65,14 @@ export default function Services({ lang }: { lang?: string }) {
                   <div className="relative flex size-14 rounded-xl border border-border shadow-sm transition-all group-hover:rotate-6">
                     <Icon className="relative m-auto size-7 text-primary" />
                   </div>
-                  <h3 className="mt-6 text-xl font-semibold text-foreground">{service.title}</h3>
+                  <h3 className="mt-6 text-xl font-semibold">
+                    <Link
+                      href={serviceHref}
+                      className="text-foreground hover:text-primary transition-colors"
+                    >
+                      {service.title}
+                    </Link>
+                  </h3>
                   <p className="mt-2 text-muted-foreground leading-relaxed">{service.description}</p>
                   <div className="mt-4">
                     <h4 className="text-sm font-semibold text-foreground">{t("conditionsWeTreat")}</h4>
