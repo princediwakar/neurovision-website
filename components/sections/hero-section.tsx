@@ -1,12 +1,8 @@
 "use client"
 import Image from "next/image";
-import dynamic from "next/dynamic";
 import BookAppointmentBtn from "../BookAppointmentBtn";
-import type { CarouselApi } from "@/components/ui/carousel";
-import { useEffect, useState } from "react";
+import HeroCarousel from "./hero-carousel";
 import { useTranslations } from "next-intl";
-
-const HeroCarousel = dynamic(() => import("./hero-carousel"), { ssr: false });
 
 export default function HeroLanding({ lang }: { lang?: string }) {
   const t = useTranslations("sections.hero");
@@ -15,24 +11,6 @@ export default function HeroLanding({ lang }: { lang?: string }) {
     "/_static/illustrations/hero2.jpg",
     "/_static/illustrations/hero3.jpg",
   ];
-
-  const [api, setApi] = useState<CarouselApi>();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    const raf = requestAnimationFrame(() => {
-      setMounted(true);
-    });
-    return () => cancelAnimationFrame(raf);
-  }, []);
-
-  useEffect(() => {
-    if (!api) return;
-    const interval = setInterval(() => {
-      api.scrollNext();
-    }, 4500);
-    return () => clearInterval(interval);
-  }, [api]);
 
   const heading = t.rich("heading", {
     highlight: (chunks) => <span className="text-primary">{chunks}</span>
@@ -65,24 +43,7 @@ export default function HeroLanding({ lang }: { lang?: string }) {
           </div>
         </div>
         <div className="w-full max-w-md lg:w-1/2 lg:max-w-none">
-          {mounted ? (
-            <HeroCarousel images={images} slideLabels={slideLabels} onApiReady={setApi} />
-          ) : (
-            <div className="relative">
-              <Image
-                src={images[0]}
-                alt="Neurovision Clinic 1"
-                width={500}
-                height={500}
-                className="rounded-xl shadow-lg aspect-square object-cover"
-                priority
-                sizes="(max-width: 1023px) 100vw, 50vw"
-              />
-              <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-center py-2 rounded-b-xl">
-                {slideLabels[0]}
-              </div>
-            </div>
-          )}
+          <HeroCarousel images={images} slideLabels={slideLabels} />
         </div>
       </div>
     </section>
