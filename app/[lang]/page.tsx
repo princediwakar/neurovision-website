@@ -1,4 +1,5 @@
 import HeroSection from '@/components/sections/hero-section'
+import StatsBar from '@/components/sections/stats-bar'
 import { getGalleryImages } from '@/utils/getGalleryImages'
 import MaxWidthWrapper from '@/components/shared/max-width-wrapper'
 import { HeaderSection } from '@/components/shared/header-section'
@@ -49,7 +50,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   };
 }
 
-const StatsBar = dynamic(() => import('@/components/sections/stats-bar'), { ssr: true });
 const Services = dynamic(() => import('@/components/sections/services'), { ssr: true });
 const Doctors = dynamic(() => import('@/components/sections/doctors'), { ssr: true });
 const Testimonials = dynamic(() => import('@/components/sections/testimonials'), { ssr: true });
@@ -68,9 +68,7 @@ const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
   return (
     <div>
       <HeroSection lang={lang} />
-      <div className="min-h-[13rem] sm:min-h-[8rem]">
-        <StatsBar lang={lang} />
-      </div>
+      <StatsBar lang={lang} />
       <Services lang={lang} />
       <Doctors lang={lang} />
       <section className="py-12 sm:py-16 lg:py-20">
