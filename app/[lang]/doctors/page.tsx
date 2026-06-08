@@ -54,7 +54,7 @@ export default async function DoctorsPage({ params }: PageProps) {
               src="/_static/illustrations/care.jpg"
               alt="Neurovision Clinic Exterior"
               fill
-              sizes="(max-width: 640px) 100vw, 50vw"
+              sizes="(max-width: 640px) calc(100vw - 48px), 50vw"
               className="object-cover"
             />
           </div>
@@ -67,7 +67,7 @@ export default async function DoctorsPage({ params }: PageProps) {
                 src="/_static/illustrations/yuvraj.jpeg"
                 alt={t("lahreName")}
                 fill
-                sizes="(max-width: 640px) 100vw, 50vw"
+                sizes="(max-width: 640px) calc(100vw - 48px), 50vw"
                 className="object-cover"
               />
             </div>
@@ -131,7 +131,7 @@ export default async function DoctorsPage({ params }: PageProps) {
                 src="/_static/illustrations/dibya.png"
                 alt={t("prabhaName")}
                 fill
-                sizes="(max-width: 640px) 100vw, 50vw"
+                sizes="(max-width: 640px) calc(100vw - 48px), 50vw"
                 className="object-cover"
               />
             </div>

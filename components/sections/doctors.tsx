@@ -45,7 +45,7 @@ export default function MeetTheDoctors({ lang }: { lang?: string }) {
                   src={doctor.image}
                   alt={doctor.name}
                   fill
-                  sizes="(max-width: 639px) 100vw, 50vw"
+                  sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) 50vw, 33vw"
                   className="object-cover object-top"
                 />
               </div>

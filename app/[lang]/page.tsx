@@ -49,15 +49,42 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   };
 }
 
-const StatsBar = dynamic(() => import('@/components/sections/stats-bar'), { ssr: true });
-const Services = dynamic(() => import('@/components/sections/services'), { ssr: true });
-const Doctors = dynamic(() => import('@/components/sections/doctors'), { ssr: true });
-const Testimonials = dynamic(() => import('@/components/sections/testimonials'), { ssr: true });
-const CTA = dynamic(() => import('@/components/sections/cta'), { ssr: true });
-const Benefits = dynamic(() => import('@/components/sections/benefits'), { ssr: true });
-const FAQSection = dynamic(() => import('@/components/sections/faq'), { ssr: true });
-const GalleryCarousel = dynamic(() => import('@/components/sections/GalleryCarousel'), { ssr: true });
-const MapAddress = dynamic(() => import('@/components/sections/map-location'), { ssr: true });
+const StatsBar = dynamic(() => import('@/components/sections/stats-bar'), {
+  ssr: true,
+  loading: () => <div className="h-20 border-y border-border bg-muted/30" />,
+});
+const Services = dynamic(() => import('@/components/sections/services'), {
+  ssr: true,
+  loading: () => <div className="min-h-[28rem]" />,
+});
+const Doctors = dynamic(() => import('@/components/sections/doctors'), {
+  ssr: true,
+  loading: () => <div className="min-h-[32rem]" />,
+});
+const Testimonials = dynamic(() => import('@/components/sections/testimonials'), {
+  ssr: true,
+  loading: () => <div className="min-h-[20rem]" />,
+});
+const Benefits = dynamic(() => import('@/components/sections/benefits'), {
+  ssr: true,
+  loading: () => <div className="min-h-[20rem]" />,
+});
+const FAQSection = dynamic(() => import('@/components/sections/faq'), {
+  ssr: true,
+  loading: () => <div className="min-h-[16rem]" />,
+});
+const GalleryCarousel = dynamic(() => import('@/components/sections/GalleryCarousel'), {
+  ssr: true,
+  loading: () => <div className="min-h-[24rem]" />,
+});
+const MapAddress = dynamic(() => import('@/components/sections/map-location'), {
+  ssr: true,
+  loading: () => <div className="min-h-[20rem]" />,
+});
+const CTA = dynamic(() => import('@/components/sections/cta'), {
+  ssr: true,
+  loading: () => <div className="min-h-[12rem]" />,
+});
 
 const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
   const { lang } = await params;
