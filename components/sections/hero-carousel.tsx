@@ -36,6 +36,7 @@ export default function HeroCarousel({ images, slideLabels }: HeroCarouselProps)
             height={500}
             className="rounded-xl shadow-lg aspect-square object-cover"
             priority={index === 0}
+            fetchPriority={index === 0 ? "high" : undefined}
             sizes="(max-width: 1023px) 100vw, 50vw"
           />
           <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-center py-2 rounded-b-xl">
