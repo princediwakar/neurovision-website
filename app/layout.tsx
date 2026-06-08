@@ -1,11 +1,23 @@
+import type { Viewport } from "next";
 import { ThemeProvider } from "@/components/theme-provider";
 import { cookies } from "next/headers";
 import Script from "next/script";
 import { notoSans } from "@/app/fonts";
+import { SWUpdateToast } from "@/components/shared/sw-update-toast";
 
 import "./globals.css";
 
 export { metadata } from "@/app/metadata";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+  ],
+};
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-T6K2PGHS";
 
@@ -50,6 +62,7 @@ export default async function RootLayout({
           disableTransitionOnChange
         >
           {children}
+          <SWUpdateToast />
         </ThemeProvider>
       </body>
     </html>

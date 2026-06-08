@@ -39,7 +39,7 @@ export default function GalleryCarousel({ images, lang }: GalleryPageProps) {
     <section className="py-12 sm:py-16 lg:py-20 ">
       <div className="mx-auto w-full max-w-5xl">
         <div className="text-center mb-12">
-          <h2 className="text-5xl font-bold text-foreground">{t("title")}</h2>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">{t("title")}</h2>
           <p className="mt-4 text-lg text-muted-foreground">
             {t("subtitle")}
           </p>
@@ -55,14 +55,15 @@ export default function GalleryCarousel({ images, lang }: GalleryPageProps) {
           <CarouselContent>
             {sortedImages.map((image, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                <div className="relative h-[400px]">
+                <div className="relative h-[250px] sm:h-[350px] lg:h-[400px]">
                   <Image
                     src={image.src}
                     alt={image.alt}
                     width={800}
                     height={400}
                     className="rounded-xl shadow-lg object-cover w-full h-full"
-                    priority
+                    priority={index < 2}
+                    sizes="(max-width: 767px) 100vw, 50vw"
                   />
                 </div>
               </CarouselItem>

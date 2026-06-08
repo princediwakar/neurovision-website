@@ -5,8 +5,8 @@ import { useTranslations } from "next-intl";
 export default function CTA({ lang }: { lang?: string }) {
   const t = useTranslations("sections.cta");
   return (
-    <section className="py-20 w-full relative mt-16">
-      <div className="absolute inset-0 -mx-[calc((100vw-100%)/2)] bg-gradient-to-br from-blue-500 to-teal-400 dark:bg-gradient-to-br dark:from-blue-700 dark:to-teal-500" />
+    <section className="py-20 w-full relative mt-16 overflow-hidden">
+      <div className="absolute inset-0 w-screen left-1/2 -translate-x-1/2 bg-gradient-to-br from-blue-500 to-teal-400 dark:bg-gradient-to-br dark:from-blue-700 dark:to-teal-500" />
       <div className="relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center space-y-8">

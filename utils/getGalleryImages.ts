@@ -15,7 +15,7 @@ export async function getGalleryImages() {
       const stats = fs.statSync(imagePath); // Get file creation date
 
       return {
-        src: `/_static/gallery/${file}`,
+        src: `/_static/gallery/${encodeURIComponent(file)}`,
         alt: `Gallery Image - ${file.split(".")[0]}`,
         width: metadata.width || 400, // Use actual width or default
         height: metadata.height || 600, // Use actual height or default

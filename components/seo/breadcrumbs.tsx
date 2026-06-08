@@ -8,7 +8,7 @@ export default function Breadcrumbs({ slug, title, lang }: { slug: string; title
           <a href={homeHref} className="hover:text-primary transition-colors">{homeLabel}</a>
         </li>
         <li className="text-muted-foreground/50">/</li>
-        <li className="text-foreground font-medium truncate max-w-[300px]" aria-current="page">
+        <li className="text-foreground font-medium truncate max-w-[200px] sm:max-w-[300px] md:max-w-[400px]" aria-current="page">
           {title}
         </li>
       </ol>

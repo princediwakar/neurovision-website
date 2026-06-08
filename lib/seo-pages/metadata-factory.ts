@@ -42,6 +42,8 @@ interface MedicalClinicLd extends JsonLdBase {
   areaServed: { "@type": "Place"; name: string }[];
   image: { "@type": "ImageObject"; url: string; caption: string };
   sameAs: string[];
+  hasMap: { "@type": "Map"; url: string };
+  identifier: { "@type": "PropertyValue"; propertyID: string; value: string };
   author: { "@type": "Person"; name: string; url: string };
 }
 
@@ -128,7 +130,11 @@ function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
       ? (page as DoctorSeoPage).specializations
       : [(page as SpecialistSeoPage).specialistType];
 
-  const sameAs: string[] = [CLINIC.social.facebook, CLINIC.social.instagram, CLINIC.mapsUrl];
+  const mapsLink =
+    doctor === DOCTORS.lahre ? CLINIC.maps.lahre
+    : doctor === DOCTORS.prabha ? CLINIC.maps.prabha
+    : CLINIC.mapsUrl;
+  const sameAs: string[] = [CLINIC.social.facebook, CLINIC.social.instagram, mapsLink];
   for (const m of CLINIC.pressMentions) {
     if (doctor && m.doctor === (doctor === DOCTORS.lahre ? "lahre" : "prabha")) {
       sameAs.push(m.url);
@@ -235,6 +241,11 @@ function getMedicalProcedureLd(page: SeoPage, lang: string) {
 }
 
 function getClinicLd(clinician?: Clinician): MedicalClinicLd {
+  const mapsSameAs =
+    clinician === "dr-lahre" ? CLINIC.maps.lahre
+    : clinician === "dr-prabha" ? CLINIC.maps.prabha
+    : CLINIC.mapsUrl;
+
   const clinicLd: MedicalClinicLd = {
     "@context": "https://schema.org",
     "@type": "MedicalClinic",
@@ -273,7 +284,16 @@ function getClinicLd(clinician?: Clinician): MedicalClinicLd {
       url: CLINIC.logo,
       caption: `${CLINIC.name} Logo`,
     },
-    sameAs: [CLINIC.social.facebook, CLINIC.social.instagram, CLINIC.mapsUrl],
+    sameAs: [CLINIC.social.facebook, CLINIC.social.instagram, mapsSameAs],
+    hasMap: {
+      "@type": "Map",
+      url: `https://www.google.com/maps/place/?q=place_id:${CLINIC.placeId}`,
+    },
+    identifier: {
+      "@type": "PropertyValue",
+      propertyID: "Google Place ID",
+      value: CLINIC.placeId,
+    },
     author: getClinicianPerson(clinician ?? "both"),
   };
   return clinicLd;

@@ -16,7 +16,7 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
             <h3 className="font-semibold mb-1">{t("address")}</h3>
             <p className="text-muted-foreground text-sm">{t("fullAddress")}</p>
             <a
-              href={CLINIC.mapsUrl}
+              href={`https://www.google.com/maps/search/?api=1&query=Neurovision+Clinic+Ranchi&query_place_id=${CLINIC.placeId}`}
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary/80 text-sm hover:underline mt-1 inline-block"

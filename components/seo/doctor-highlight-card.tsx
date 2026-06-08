@@ -18,7 +18,7 @@ export default function DoctorHighlightCard({ page, lang }: { page: SpecialistSe
           <h3 className="text-xl font-bold text-foreground">{page.doctorName}</h3>
           <div className="flex flex-wrap gap-1.5 mt-2 justify-center md:justify-start">
             {page.doctorQualifications.map((q, i) => (
-              <span key={i} className="text-xs bg-primary text-primary-foreground px-2 py-0.5 rounded-full font-medium">
+              <span key={i} className="text-sm bg-primary text-primary-foreground px-2 py-0.5 rounded-full font-medium">
                 {q}
               </span>
             ))}

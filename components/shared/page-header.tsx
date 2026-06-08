@@ -17,6 +17,7 @@ export const PageHeader = ({ label, title, subtitle }: PageHeaderProps) => {
         fill
         sizes="100vw"
         className="object-cover"
+        priority
       />
 
       {/* Gradient Overlay */}

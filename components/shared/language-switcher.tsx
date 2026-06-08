@@ -62,7 +62,7 @@ export default function LanguageSwitcher({ currentLang, enHref, hiHref }: Langua
     <a
       href={alternateHref}
       onClick={handleClick}
-      className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors px-3 py-1.5 rounded-md border border-border hover:border-primary/40 cursor-pointer"
+      className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors px-4 py-2.5 rounded-md border border-border hover:border-primary/40 cursor-pointer inline-flex items-center"
       aria-label={`Switch to ${alternateLabel}`}
     >
       {alternateLabel}

@@ -19,14 +19,19 @@ export const CLINIC = {
     latitude: 23.3441,
     longitude: 85.3096,
   },
-  mapsUrl: "https://maps.app.goo.gl/PD9U5XX71NtYhjDFA",
+  mapsUrl: "https://maps.app.goo.gl/BU8Ki6cBFhZVH81V7",
+  placeId: "ChIJqUX6OePl9DkR4D6kkVGPmjg",
   maps: {
     lahre: "https://share.google/RKYcHWMq8fWQUB7cV",
     prabha: "https://share.google/vgzSXWnbULqZp7EBT",
-    clinic: "https://maps.app.goo.gl/PD9U5XX71NtYhjDFA",
+    clinic: "https://maps.app.goo.gl/BU8Ki6cBFhZVH81V7",
+    lahrePlaceId: "ChIJV1q_-yvh9DkRimUJu3R20fI",
+    prabhaPlaceId: "ChIJqUX6OePl9DkR4D6kkVGPmjg",
   },
   mapsEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.671533841147!2d85.30730931501328!3d23.34409948480258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e10b6f2b3b6b%3A0x9e6b8b9b9b9b9b9b!2sNeurovision%20Clinic!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin",
+    "https://maps.google.com/maps?q=23.3441,85.3096&z=16&output=embed",
+  reviewUrl:
+    "https://search.google.com/local/writereview?placeid=ChIJqUX6OePl9DkR4D6kkVGPmjg",
   hours: {
     mondayToSaturday: "9:00 AM – 8:00 PM",
     sunday: "Closed",

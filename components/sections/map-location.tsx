@@ -1,6 +1,7 @@
 "use client"
 import { HeaderSection } from "@/components/shared/header-section";
 import { Icons } from "@/components/shared/icons";
+import { CLINIC } from "@/lib/seo-pages/constants";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 
@@ -19,9 +20,9 @@ export default function MapAddress({ lang }: { lang?: string }) {
         <div className="mt-8 flex flex-col items-center gap-6">
           <div className="rounded-lg overflow-hidden shadow-lg w-full max-w-4xl">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3660.502930579721!2d85.4261107544202!3d23.44231659735228!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e5e339fa45a9%3A0x389a8f5191a43ee0!2sDr%20Dibya%20Prabha%20(%20Neurovision)!5e0!3m2!1sen!2sin!4v1747646973353!5m2!1sen!2sin&t=m"
+              src={CLINIC.mapsEmbedUrl}
               width="100%"
-              height="450"
+              className="h-[300px] sm:h-[400px] lg:h-[450px] w-full"
               style={{ border: 0 }}
               allowFullScreen
               loading="lazy"
@@ -30,7 +31,7 @@ export default function MapAddress({ lang }: { lang?: string }) {
             ></iframe>
           </div>
           <Link
-            href="https://maps.app.goo.gl/PD9U5XX71NtYhjDFA"
+            href={CLINIC.mapsUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-full transition-all hover:bg-primary/90"

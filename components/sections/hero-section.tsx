@@ -48,7 +48,7 @@ export default function HeroLanding({ lang }: { lang?: string }) {
       </div>
       <div className="mx-auto w-full max-w-5xl flex flex-col items-center gap-6 lg:flex-row lg:gap-8 lg:items-center px-4 sm:px-6 lg:px-8">
         <div className="space-y-8 lg:w-1/2">
-          <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
+          <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl break-words">
             {heading}
           </h1>
           <p className="max-w-lg text-base text-muted-foreground sm:text-lg">

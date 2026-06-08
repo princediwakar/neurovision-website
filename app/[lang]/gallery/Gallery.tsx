@@ -49,6 +49,7 @@ export default function GalleryPage({ images }: GalleryPageProps) {
                 alt={image.alt}
                 width={600}
                 height={400}
+                sizes="(max-width: 639px) 100vw, 50vw"
                 className="w-full h-full object-cover"
                 priority={index < 3}
               />

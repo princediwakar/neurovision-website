@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { DoctorSeoPage } from "@/lib/seo-pages/types";
 import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
@@ -29,11 +30,14 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
 
       <section className="max-w-4xl mx-auto px-4 py-10">
         <div className="flex flex-col md:flex-row gap-8 items-start">
-          <div className="shrink-0">
-            <img
+          <div className="shrink-0 relative w-48 h-48">
+            <Image
               src={page.doctorImage}
               alt={page.doctorName}
-              className="w-48 h-48 rounded-2xl object-cover shadow-lg"
+              fill
+              sizes="(max-width: 767px) 192px, 192px"
+              className="rounded-2xl object-cover shadow-lg"
+              priority
             />
           </div>
           <div>
