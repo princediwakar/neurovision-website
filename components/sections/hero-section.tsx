@@ -1,9 +1,12 @@
 "use client"
 import Image from "next/image";
+import dynamic from "next/dynamic";
 import BookAppointmentBtn from "../BookAppointmentBtn";
-import { Carousel, CarouselContent, CarouselItem, CarouselApi } from "@/components/ui/carousel";
+import type { CarouselApi } from "@/components/ui/carousel";
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+
+const HeroCarousel = dynamic(() => import("./hero-carousel"), { ssr: false });
 
 export default function HeroLanding({ lang }: { lang?: string }) {
   const t = useTranslations("sections.hero");
@@ -63,35 +66,7 @@ export default function HeroLanding({ lang }: { lang?: string }) {
         </div>
         <div className="w-full max-w-md lg:w-1/2 lg:max-w-none">
           {mounted ? (
-            <Carousel
-              setApi={setApi}
-              opts={{
-                align: "start",
-                loop: true,
-              }}
-              className="w-full"
-            >
-              <CarouselContent>
-                {images.map((src, index) => (
-                  <CarouselItem key={index}>
-                    <div className="relative">
-                      <Image
-                        src={src}
-                        alt={`Neurovision Clinic ${index + 1}`}
-                        width={500}
-                        height={500}
-                        className="rounded-xl shadow-lg aspect-square object-cover"
-                        priority={index === 0}
-                        sizes="(max-width: 1023px) 100vw, 50vw"
-                      />
-                      <div className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-center py-2 rounded-b-xl">
-                        {slideLabels[index]}
-                      </div>
-                    </div>
-                  </CarouselItem>
-                ))}
-              </CarouselContent>
-            </Carousel>
+            <HeroCarousel images={images} slideLabels={slideLabels} onApiReady={setApi} />
           ) : (
             <div className="relative">
               <Image

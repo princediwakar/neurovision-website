@@ -1,7 +1,4 @@
 import HeroSection from '@/components/sections/hero-section'
-import StatsBar from '@/components/sections/stats-bar'
-import Services from '@/components/sections/services'
-import Doctors from '@/components/sections/doctors'
 import { getGalleryImages } from '@/utils/getGalleryImages'
 import MaxWidthWrapper from '@/components/shared/max-width-wrapper'
 import { HeaderSection } from '@/components/shared/header-section'
@@ -52,6 +49,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   };
 }
 
+const StatsBar = dynamic(() => import('@/components/sections/stats-bar'), { ssr: true });
+const Services = dynamic(() => import('@/components/sections/services'), { ssr: true });
+const Doctors = dynamic(() => import('@/components/sections/doctors'), { ssr: true });
 const Testimonials = dynamic(() => import('@/components/sections/testimonials'), { ssr: true });
 const CTA = dynamic(() => import('@/components/sections/cta'), { ssr: true });
 const Benefits = dynamic(() => import('@/components/sections/benefits'), { ssr: true });
