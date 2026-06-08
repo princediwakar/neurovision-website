@@ -77,7 +77,35 @@
     "eyeVideosTitle": "Ophthalmology Videos by Dr. Dibya Prabha",
     "viewAllNeuro": "View All Neurology Videos",
     "viewAllEye": "View All Ophthalmology Videos",
-    "learnMore": "Learn more →"
+    "learnMore": "Learn more →",
+    "neuroVideos": [
+      {
+        "title": "Brain Stroke",
+        "description": "Brain Stroke is a fatal and common neurological problem. This video is helpful to understand mechanism, risk factors, symptoms and treatment of brain stroke."
+      },
+      {
+        "title": "Spinal Tuberculosis",
+        "description": "Learn about spinal TB and treatment options from Dr. Lahre."
+      },
+      {
+        "title": "Nerve Pain Solutions",
+        "description": "Know about the basic anatomy related to brain infection - meningitis and encephalitis."
+      }
+    ],
+    "eyeVideos": [
+      {
+        "title": "Conjunctivitis | Pink Eye",
+        "description": "Conjunctivitis is a type of eye infection caused by virus or bacteria. It is highly contagious in nature. it mainly present as red eye, watering, gritty sensation, crusting, discharge."
+      },
+      {
+        "title": "Cataract Symptoms",
+        "description": "Understand the symptoms of cataract the surgery process."
+      },
+      {
+        "title": "Pterygium/ Nakhuna",
+        "description": "Pterygium is a common eye disease. It affects male and female both . It is mainly caused by sunlight, dust, smoke etc. Treatment is surgery."
+      }
+    ]
   },
   "doctors": {
     "label": "Our Specialists",
@@ -95,7 +123,27 @@
     "prabhaTitle": "Ophthalmologist & Retina Specialist",
     "lahreBio": "Dr. Yuvraj Lahre is passionate about bringing advanced neurology care to Ranchi and surrounding areas. He believes in treating each patient with empathy and understanding, ensuring they receive the best possible care.",
     "prabhaBio": "Dr. Dibya Prabha is dedicated to providing cutting-edge eye care to the people of Ranchi and nearby regions. She is known for her compassionate approach and commitment to patient well-being.",
-    "viewFullProfile": "View full profile →"
+    "viewFullProfile": "View full profile →",
+    "lahreQualifications": "MBBS, MD Medicine, DM Neurology (AIIMS), Gold Medalist",
+    "lahreDegree2": "MD in Medicine",
+    "lahreDegree3": "DM in Neurology",
+    "lahreInstitution1": "GMC Nagpur",
+    "lahreInstitution2": "RIMS Ranchi",
+    "lahreInstitution3": "AIIMS, Bhubaneswar",
+    "lahreAchievement1Title": "Gold Medalist",
+    "lahreAchievement1Desc": "Neurology during DM training",
+    "lahreAchievement2Title": "Research Publications",
+    "lahreAchievement2Desc": "Published over 20 research papers in national and international journals",
+    "lahreAchievement3Title": "Conference Speaker",
+    "lahreAchievement3Desc": "Regular speaker at national neurology conferences",
+    "prabhaQualifications": "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous",
+    "prabhaDegree2": "MD in Ophthalmology",
+    "prabhaDegree3": "Fellowship",
+    "prabhaInstitution1": "MGM Jamshedpur",
+    "prabhaInstitution2": "RIMS Ranchi",
+    "prabhaInstitution3": "LVP Eye Institute, Hyderabad",
+    "prabhaSpecializations": ["Diabetic Retinopathy", "Retinal Detachment", "Endophthalmitis", "Macular Hole", "ARMD (Age-Related Macular Degeneration)", "Ocular Oncology"],
+    "degreeMBBS": "MBBS"
   },
   "clinic": {
     "name": "Neurovision Clinic",
@@ -116,7 +164,10 @@
       "causesAndRiskFactors": "Causes & Risk Factors",
       "diagnosticTests": "Diagnostic Tests",
       "treatmentApproach": "Treatment Approach",
-      "whenToSeeDoctor": "When to See a Doctor"
+      "whenToSeeDoctor": "When to See a Doctor",
+      "clinicalObservations": "Clinical Observations at Neurovision",
+      "standardMedicalLiterature": "Standard medical literature states:",
+      "treatmentOutcomes": "Treatment Outcomes at Neurovision"
     },
     "diagnostic": {
       "whatIs": "What is {test}?",
@@ -124,7 +175,9 @@
       "howItIsPerformed": "How {test} is Performed",
       "howToPrepare": "How to Prepare",
       "relatedConditions": "Related Conditions",
-      "relatedConditionsIntro": "{testName} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each."
+      "relatedConditionsIntro": "{testName} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each.",
+      "clinicalObservations": "Clinical Observations at Neurovision",
+      "standardMedicalLiterature": "Standard medical literature states:"
     },
     "symptom": {
       "whenToWorry": "When to Worry",
@@ -132,13 +185,17 @@
       "whichSpecialistToSee": "Which Specialist Should You See?",
       "diagnosticApproach": "Diagnostic Approach",
       "experiencing": "Experiencing {symptom}?",
-      "ctaDescription": "Don't ignore your symptoms. Get expert evaluation from {doctorName} at Neurovision Clinic, Ranchi."
+      "ctaDescription": "Don't ignore your symptoms. Get expert evaluation from {doctorName} at Neurovision Clinic, Ranchi.",
+      "clinicalObservations": "Clinical Observations at Neurovision",
+      "standardMedicalLiterature": "Standard medical literature states:"
     },
     "specialist": {
       "whatIsA": "What is a {specialist}?",
       "conditionsTreated": "Conditions Treated",
       "servicesOffered": "Services Offered",
-      "whyChoose": "Why Choose {doctor} at {clinic}?"
+      "whyChoose": "Why Choose {doctor} at {clinic}?",
+      "clinicalObservations": "Clinical Observations at Neurovision",
+      "standardMedicalLiterature": "Standard medical literature states:"
     },
     "location": {
       "doctorServing": "{doctorTitle} Serving {city}",
@@ -691,7 +748,11 @@
         "Specializes in ophthalmology, offering advanced care for eye and retina conditions."
       ],
       "consultButton": "Consult with Us",
-      "learnMore": "Learn more →"
+      "learnMore": "Learn more →",
+      "lahreName": "Dr. Yuvraj Lahre",
+      "lahreCredentials": "MBBS, MD Medicine (RIMS Ranchi), DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
+      "prabhaName": "Dr. Dibya Prabha",
+      "prabhaCredentials": "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous (LV Prasad Eye Institute, Hyderabad)"
     },
     "cta": {
       "heading": "Book Your Visit Today",

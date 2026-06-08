@@ -26,17 +26,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-const VIDEO_SLUG_MAP: Record<string, string> = {
-  'Brain Stroke': 'stroke-rehabilitation-in-ranchi',
-  'Spinal Tuberculosis': 'spine-treatment-in-ranchi',
-  'Nerve Pain Solutions': 'neuropathy-treatment-in-ranchi',
-  'Conjunctivitis | Pink Eye': 'conjunctivitis-treatment-in-ranchi',
-  'Cataract Symptoms': 'cataract-surgery-in-ranchi',
-  'Pterygium/ Nakhuna': 'pterygium-treatment-in-ranchi',
-};
+const VIDEO_SLUGS_NEURO = [
+  'stroke-rehabilitation-in-ranchi',
+  'spine-treatment-in-ranchi',
+  'neuropathy-treatment-in-ranchi',
+];
 
-function getHref(title: string, lang: string): string | null {
-  const enSlug = VIDEO_SLUG_MAP[title];
+const VIDEO_SLUGS_EYE = [
+  'conjunctivitis-treatment-in-ranchi',
+  'cataract-surgery-in-ranchi',
+  'pterygium-treatment-in-ranchi',
+];
+
+function getHref(index: number, isNeuro: boolean, lang: string): string | null {
+  const enSlug = isNeuro ? VIDEO_SLUGS_NEURO[index] : VIDEO_SLUGS_EYE[index];
   if (!enSlug) return null;
   const slug = resolveSlug(enSlug, lang);
   return lang === 'hi' ? `/hi/${slug}` : `/${slug}`;
@@ -46,16 +49,19 @@ export default async function VideosPage({ params }: PageProps) {
   const { lang } = await params;
   const t = await getTranslations("videos");
 
+  const neuroVideosRaw = t.raw("neuroVideos") as Array<{ title: string; description: string }>;
+  const eyeVideosRaw = t.raw("eyeVideos") as Array<{ title: string; description: string }>;
+
   const neurologyVideos = [
-    { id: 'PHQze2rOGZw', title: 'Brain Stroke', description: 'Brain Stroke is a fatal and common neurological problem. This video is helpful to understand mechanism, risk factors, symptoms and treatment of brain stroke.' },
-    { id: 'IGuz5F72I_w', title: 'Spinal Tuberculosis', description: 'Learn about spinal TB and treatment options from Dr. Lahre.' },
-    { id: '5gXXiVRGIFQ', title: 'Nerve Pain Solutions', description: 'Know about the basic anatomy related to brain infection - meningitis and encephalitis.' },
+    { id: 'PHQze2rOGZw', ...neuroVideosRaw[0] },
+    { id: 'IGuz5F72I_w', ...neuroVideosRaw[1] },
+    { id: '5gXXiVRGIFQ', ...neuroVideosRaw[2] },
   ];
 
   const ophthalmologyVideos = [
-    { id: 'KniyYGHP2g8', title: 'Conjunctivitis | Pink Eye', description: 'Conjunctivitis is a type of eye infection caused by virus or bacteria. It is highly contagious in nature. it mainly present as red eye, watering, gritty sensation, crusting, discharge.' },
-    { id: 'TAsI7loKaeg', title: 'Cataract Symptoms', description: 'Understand the symptoms of cataract the surgery process.' },
-    { id: 'nHxAgFrICsw', title: 'Pterygium/ Nakhuna', description: 'Pterygium is a common eye disease. It affects male and female both . It is mainly caused by sunlight, dust, smoke etc. Treatment is surgery.' },
+    { id: 'KniyYGHP2g8', ...eyeVideosRaw[0] },
+    { id: 'TAsI7loKaeg', ...eyeVideosRaw[1] },
+    { id: 'nHxAgFrICsw', ...eyeVideosRaw[2] },
   ];
 
   return (
@@ -71,7 +77,7 @@ export default async function VideosPage({ params }: PageProps) {
           <div className="max-w-7xl mx-auto">
             <h2 className="text-3xl font-bold mb-8">{t("neuroVideosTitle")}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {neurologyVideos.map((video) => (
+              {neurologyVideos.map((video, i) => (
                 <div
                   key={video.id}
                   className="bg-card rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105"
@@ -89,7 +95,7 @@ export default async function VideosPage({ params }: PageProps) {
                     <h3 className="text-xl font-semibold mb-2">{video.title}</h3>
                     <p className="text-muted-foreground">{video.description}</p>
                     {(() => {
-                      const href = getHref(video.title, lang);
+                      const href = getHref(i, true, lang);
                       return href ? (
                         <Link
                           href={href}
@@ -120,7 +126,7 @@ export default async function VideosPage({ params }: PageProps) {
           <div className="max-w-7xl mx-auto">
             <h2 className="text-3xl font-bold mb-8">{t("eyeVideosTitle")}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {ophthalmologyVideos.map((video) => (
+              {ophthalmologyVideos.map((video, i) => (
                 <div
                   key={video.id}
                   className="bg-card rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:scale-105"
@@ -138,7 +144,7 @@ export default async function VideosPage({ params }: PageProps) {
                     <h3 className="text-xl font-semibold mb-2">{video.title}</h3>
                     <p className="text-muted-foreground">{video.description}</p>
                     {(() => {
-                      const href = getHref(video.title, lang);
+                      const href = getHref(i, false, lang);
                       return href ? (
                         <Link
                           href={href}

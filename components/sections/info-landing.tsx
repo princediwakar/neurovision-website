@@ -11,7 +11,7 @@ export default function WhyNeurovisionExcels() {
   return (
     <section className=" py-12 sm:py-16 lg:py-20">
       <MaxWidthWrapper>
-        <h2 className="text-center font-heading text-2xl text-foreground md:text-4xl lg:text-[40px] mb-12">
+        <h2 className="text-center font-heading text-2xl text-foreground md:text-4xl lg:text-5xl mb-12">
           {t("heading")}
         </h2>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">

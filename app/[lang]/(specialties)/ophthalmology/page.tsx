@@ -95,17 +95,17 @@ export default async function OphthalmologyPage({ params }: PageProps) {
   const t = await getTranslations({ locale: lang, namespace: "pages.ophthalmology" });
   const departments = t.raw("departments") as unknown as Department[];
 
-  const allConditions = getPagesByCategory("condition") as ConditionSeoPage[];
+  const allConditions = getPagesByCategory("condition", lang) as ConditionSeoPage[];
   const ophthalmologyConditions = allConditions.filter(
     (c) => c.parentDepartment === "ophthalmology"
   );
 
-  const allDiagnostics = getPagesByCategory("diagnostic") as DiagnosticSeoPage[];
+  const allDiagnostics = getPagesByCategory("diagnostic", lang) as DiagnosticSeoPage[];
   const ophthalmologyDiagnostics = allDiagnostics.filter(
     (d) => d.parentDepartment === "ophthalmology" || d.parentDepartment === "both"
   );
 
-  const allSymptoms = getPagesByCategory("symptom") as SymptomSeoPage[];
+  const allSymptoms = getPagesByCategory("symptom", lang) as SymptomSeoPage[];
   const ophthalmologySymptoms = allSymptoms.filter(
     (s) => s.clinician === "dr-prabha"
   );

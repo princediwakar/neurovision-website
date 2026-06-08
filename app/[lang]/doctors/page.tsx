@@ -65,34 +65,34 @@ export default async function DoctorsPage({ params }: PageProps) {
             <div className="relative h-full rounded-lg overflow-hidden">
               <Image
                 src="/_static/illustrations/yuvraj.jpeg"
-                alt="Dr. Yuvraj Lahre"
+                alt={t("lahreName")}
                 fill
                 sizes="(max-width: 640px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
             <div className="space-y-6">
-              <h2 className="text-3xl font-bold text-foreground">Dr. Yuvraj Lahre</h2>
-              <p className="text-muted-foreground">MBBS, MD Medicine, DM Neurology (AIIMS), Gold Medalist</p>
+              <h2 className="text-3xl font-bold text-foreground">{t("lahreName")}</h2>
+              <p className="text-muted-foreground">{t("lahreQualifications")}</p>
 
               <div className="space-y-4">
                 <h4 className="text-xl font-semibold text-foreground">{t("educationAndTraining")}</h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">MBBS</h5>
-                    <p className="text-sm text-muted-foreground">GMC Nagpur</p>
+                    <h5 className="font-medium text-foreground">{t("degreeMBBS")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("lahreInstitution1")}</p>
                   </div>
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">MD in Medicine</h5>
-                    <p className="text-sm text-muted-foreground">RIMS Ranchi</p>
+                    <h5 className="font-medium text-foreground">{t("lahreDegree2")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("lahreInstitution2")}</p>
                   </div>
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">DM in Neurology</h5>
-                    <p className="text-sm text-muted-foreground">AIIMS, Bhubaneswar</p>
+                    <h5 className="font-medium text-foreground">{t("lahreDegree3")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("lahreInstitution3")}</p>
                   </div>
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">Gold Medalist</h5>
-                    <p className="text-sm text-muted-foreground">Neurology during DM training</p>
+                    <h5 className="font-medium text-foreground">{t("lahreAchievement1Title")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("lahreAchievement1Desc")}</p>
                   </div>
                 </div>
               </div>
@@ -101,12 +101,12 @@ export default async function DoctorsPage({ params }: PageProps) {
                 <h4 className="text-xl font-semibold text-foreground">{t("achievements")}</h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">Research Publications</h5>
-                    <p className="text-sm text-muted-foreground">Published over 20 research papers in national and international journals</p>
+                    <h5 className="font-medium text-foreground">{t("lahreAchievement2Title")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("lahreAchievement2Desc")}</p>
                   </div>
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">Conference Speaker</h5>
-                    <p className="text-sm text-muted-foreground">Regular speaker at national neurology conferences</p>
+                    <h5 className="font-medium text-foreground">{t("lahreAchievement3Title")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("lahreAchievement3Desc")}</p>
                   </div>
                 </div>
               </div>
@@ -129,30 +129,30 @@ export default async function DoctorsPage({ params }: PageProps) {
             <div className="relative h-full rounded-lg overflow-hidden">
               <Image
                 src="/_static/illustrations/dibya.png"
-                alt="Dr. Dibya Prabha"
+                alt={t("prabhaName")}
                 fill
                 sizes="(max-width: 640px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
             <div className="space-y-6">
-              <h2 className="text-3xl font-bold text-foreground">Dr. Dibya Prabha</h2>
-              <p className="text-muted-foreground">MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous</p>
+              <h2 className="text-3xl font-bold text-foreground">{t("prabhaName")}</h2>
+              <p className="text-muted-foreground">{t("prabhaQualifications")}</p>
 
               <div className="space-y-4">
                 <h4 className="text-xl font-semibold text-foreground">{t("educationAndTraining")}</h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">MBBS</h5>
-                    <p className="text-sm text-muted-foreground">MGM Jamshedpur</p>
+                    <h5 className="font-medium text-foreground">{t("degreeMBBS")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("prabhaInstitution1")}</p>
                   </div>
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">MD in Ophthalmology</h5>
-                    <p className="text-sm text-muted-foreground">RIMS Ranchi</p>
+                    <h5 className="font-medium text-foreground">{t("prabhaDegree2")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("prabhaInstitution2")}</p>
                   </div>
                   <div className="p-4 bg-card rounded-lg border border-border">
-                    <h5 className="font-medium text-foreground">Fellowship</h5>
-                    <p className="text-sm text-muted-foreground">LVP Eye Institute, Hyderabad</p>
+                    <h5 className="font-medium text-foreground">{t("prabhaDegree3")}</h5>
+                    <p className="text-sm text-muted-foreground">{t("prabhaInstitution3")}</p>
                   </div>
                 </div>
               </div>
@@ -160,12 +160,9 @@ export default async function DoctorsPage({ params }: PageProps) {
               <div className="space-y-4">
                 <h4 className="text-xl font-semibold text-foreground">{t("specializations")}</h4>
                 <ul className="list-disc list-inside text-muted-foreground">
-                  <li>Diabetic Retinopathy</li>
-                  <li>Retinal Detachment</li>
-                  <li>Endophthalmitis</li>
-                  <li>Macular Hole</li>
-                  <li>ARMD (Age-Related Macular Degeneration)</li>
-                  <li>Ocular Oncology</li>
+                  {(t.raw("prabhaSpecializations") as string[]).map((s, i) => (
+                    <li key={i}>{s}</li>
+                  ))}
                 </ul>
               </div>
 

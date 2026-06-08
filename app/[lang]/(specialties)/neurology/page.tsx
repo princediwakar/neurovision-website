@@ -87,12 +87,12 @@ export default async function NeurologyPage({ params }: PageProps) {
   const t = await getTranslations({ locale: lang, namespace: "pages.neurology" });
   const departments = t.raw("departments") as unknown as Department[];
 
-  const allConditions = getPagesByCategory("condition") as ConditionSeoPage[];
+  const allConditions = getPagesByCategory("condition", lang) as ConditionSeoPage[];
   const neurologyConditions = allConditions.filter(
     (c) => c.parentDepartment === "neurology"
   );
 
-  const allDiagnostics = getPagesByCategory("diagnostic") as DiagnosticSeoPage[];
+  const allDiagnostics = getPagesByCategory("diagnostic", lang) as DiagnosticSeoPage[];
   const neurologyDiagnostics = allDiagnostics.filter(
     (d) => d.parentDepartment === "neurology" || d.parentDepartment === "both"
   );

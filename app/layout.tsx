@@ -1,7 +1,7 @@
 import { ThemeProvider } from "@/components/theme-provider";
 import { cookies } from "next/headers";
 import Script from "next/script";
-import { inter } from "@/app/fonts";
+import { notoSans } from "@/app/fonts";
 
 import "./globals.css";
 
@@ -18,7 +18,7 @@ export default async function RootLayout({
   const lang = cookieStore.get("NEXT_LOCALE")?.value || "en";
 
   return (
-    <html lang={lang} className={inter.variable} suppressHydrationWarning>
+    <html lang={lang} className={notoSans.variable} suppressHydrationWarning>
       <head>
         <Script
           id="gtm-script"

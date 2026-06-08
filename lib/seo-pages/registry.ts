@@ -81,8 +81,9 @@ export function getAllSlugs(lang?: string): string[] {
   return allEnPages.map((p) => p.slug);
 }
 
-export function getPagesByCategory(category: SeoPageCategory): SeoPage[] {
-  return allEnPages.filter((p) => p.category === category);
+export function getPagesByCategory(category: SeoPageCategory, lang: string = "en"): SeoPage[] {
+  const pages = lang === "hi" ? allHiPages : allEnPages;
+  return pages.filter((p) => p.category === category);
 }
 
 export function getRelatedPages(

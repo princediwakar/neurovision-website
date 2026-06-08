@@ -11,15 +11,15 @@ export default function MeetTheDoctors({ lang }: { lang?: string }) {
   const descriptions = t.raw("descriptions") as string[];
   const doctors = [
     {
-      name: "Dr. Yuvraj Lahre",
-      credentials: "MBBS, MD Medicine (RIMS Ranchi), DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
+      name: t("lahreName"),
+      credentials: t("lahreCredentials"),
       image: "/_static/illustrations/yuvraj.jpeg",
       description: descriptions[0],
       slug: "dr-yuvraj-lahre-neurologist-ranchi",
     },
     {
-      name: "Dr. Dibya Prabha",
-      credentials: "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous (LV Prasad Eye Institute, Hyderabad)",
+      name: t("prabhaName"),
+      credentials: t("prabhaCredentials"),
       image: "/_static/illustrations/dibya.png",
       description: descriptions[1],
       slug: "dr-dibya-prabha-ophthalmologist-ranchi",

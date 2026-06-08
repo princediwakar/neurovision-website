@@ -5,10 +5,10 @@ import RelatedPages from "@/components/seo/related-pages";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
 
-function getClinicianName(clinician: Clinician): string {
-  if (clinician === "dr-lahre") return DOCTORS.lahre.name;
-  if (clinician === "dr-prabha") return DOCTORS.prabha.name;
-  return CLINIC.name;
+function getClinicianName(clinician: Clinician, lang: string): string {
+  if (clinician === "dr-lahre") return lang === "hi" ? "डॉ. युवराज लाहरे" : DOCTORS.lahre.name;
+  if (clinician === "dr-prabha") return lang === "hi" ? "डॉ. दिब्या प्रभा" : DOCTORS.prabha.name;
+  return lang === "hi" ? "न्यूरोविज़न क्लिनिक" : CLINIC.name;
 }
 
 export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; lang: string }) {
@@ -55,16 +55,16 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
 
       {page.clinicalObservations && page.clinicalObservations.length > 0 && (
         <section className="max-w-4xl mx-auto px-4 py-10">
-          <h2 className="text-2xl font-bold mb-6">Clinical Observations at Neurovision</h2>
+          <h2 className="text-2xl font-bold mb-6">{t("clinicalObservations")}</h2>
           <div className="space-y-6">
             {page.clinicalObservations.map((obs, i) => (
               <div key={i} className="border border-border rounded-lg p-6 bg-card">
                 <h3 className="font-semibold text-foreground mb-3">{obs.neurovisionObservation}</h3>
-                <p className="text-sm text-muted-foreground mb-3">Standard medical literature states:</p>
+                <p className="text-sm text-muted-foreground mb-3">{t("standardMedicalLiterature")}</p>
                 <p className="text-muted-foreground mb-4">{obs.standardView}</p>
                 <p className="text-foreground">{obs.treatmentModification}</p>
                 <p className="text-sm text-muted-foreground mt-4">
-                  &mdash; <strong>{getClinicianName(obs.clinician)}</strong>
+                  &mdash; <strong>{getClinicianName(obs.clinician, lang)}</strong>
                 </p>
               </div>
             ))}
