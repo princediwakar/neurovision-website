@@ -32,12 +32,6 @@ export default async function RootLayout({
   return (
     <html lang={lang} className={notoSans.variable} suppressHydrationWarning>
       <head>
-        <link
-          rel="preload"
-          as="image"
-          href="/_static/illustrations/hero1.jpg"
-          fetchPriority="high"
-        />
         <Script
           id="gtm-script"
           strategy="lazyOnload"
