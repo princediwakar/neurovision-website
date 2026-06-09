@@ -128,7 +128,7 @@ export default async function DoctorsPage({ params }: PageProps) {
           <div className="grid gap-8 sm:grid-cols-2">
             <div className="relative h-full rounded-lg overflow-hidden">
               <Image
-                src="/_static/illustrations/dibya.png"
+                src="/_static/illustrations/dibya.jpeg"
                 alt={t("prabhaName")}
                 fill
                 sizes="(max-width: 640px) calc(100vw - 48px), 50vw"

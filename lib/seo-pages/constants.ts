@@ -89,7 +89,7 @@ export const DOCTORS = {
     name: "Dr. Dibya Prabha",
     slug: "dr-dibya-prabha-ophthalmologist-ranchi",
     title: "Ophthalmologist & Retina Specialist",
-    image: "/_static/illustrations/dibya.png",
+    image: "/_static/illustrations/dibya.jpeg",
     qualifications:
       "MBBS, MS Ophthalmology (RIMS Ranchi), FICO, Fellow - Retina & Vitreous (LVP Eye Institute, Hyderabad)",
     shortBio:

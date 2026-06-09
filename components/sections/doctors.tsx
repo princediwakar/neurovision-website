@@ -19,7 +19,7 @@ export default async function MeetTheDoctors({ lang }: { lang?: string }) {
     {
       name: t("prabhaName"),
       credentials: t("prabhaCredentials"),
-      image: "/_static/illustrations/dibya.png",
+      image: "/_static/illustrations/dibya.jpeg",
       description: descriptions[1],
       slug: "dr-dibya-prabha-ophthalmologist-ranchi",
     },

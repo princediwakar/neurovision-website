@@ -51,7 +51,7 @@
     "jsonLdType": "MedicalClinic",
     "specialistType": "आई हॉस्पिटल",
     "doctorName": "डॉ. दिब्या प्रभा",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "एमबीबीएस, एमजीएम जमशेदपुर से",
       "एमएस ऑप्थल्मोलॉजी, रिम्स रांची से",
@@ -320,7 +320,7 @@
     "jsonLdType": "Physician",
     "specialistType": "आई स्पेशलिस्ट",
     "doctorName": "डॉ. दिब्या प्रभा",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "एमबीबीएस, एमजीएम जमशेदपुर से",
       "एमएस ऑप्थल्मोलॉजी, रिम्स रांची से",

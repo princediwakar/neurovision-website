@@ -55,7 +55,7 @@
     "jsonLdType": "Physician",
     "specialistType": "Cataract Surgeon",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "MBBS from MGM Jamshedpur",
       "MS Ophthalmology from RIMS Ranchi",
@@ -186,7 +186,7 @@
     "jsonLdType": "Physician",
     "specialistType": "Eye Surgeon / Surgical Ophthalmologist",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "MBBS from MGM Jamshedpur",
       "MS Ophthalmology from RIMS Ranchi",
@@ -322,7 +322,7 @@
     "jsonLdType": "Physician",
     "specialistType": "Ophthalmologist",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "MBBS from MGM Jamshedpur",
       "MS Ophthalmology from RIMS Ranchi",

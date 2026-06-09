@@ -49,7 +49,7 @@
     "jsonLdType": "Physician",
     "specialistType": "Ophthalmologist / Eye Doctor",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "MBBS from MGM Jamshedpur",
       "MS Ophthalmology from RIMS Ranchi",
@@ -166,7 +166,7 @@
     "jsonLdType": "Physician",
     "specialistType": "Ophthalmologist",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "MBBS from MGM Jamshedpur",
       "MS Ophthalmology from RIMS Ranchi",
@@ -294,7 +294,7 @@
     "jsonLdType": "Physician",
     "specialistType": "Retina Specialist",
     "doctorName": "Dr. Dibya Prabha",
-    "doctorImage": "/_static/illustrations/dibya.png",
+    "doctorImage": "/_static/illustrations/dibya.jpeg",
     "doctorQualifications": [
       "MBBS from MGM Jamshedpur",
       "MS Ophthalmology from RIMS Ranchi",
