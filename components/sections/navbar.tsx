@@ -59,7 +59,7 @@ export const Navbar = ({
           isOpen ? "bg-background border-border/10" : "bg-background/80 backdrop-blur-lg"
         }`}
       >
-        <nav className="max-w-5xl mx-auto px-4 sm:px-6 md:px-12 xl:px-6">
+        <nav className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 xl:px-6">
           <div className="flex items-center justify-between h-[72px]">
             
             {/* Logo - Force layout protection with flex-shrink-0 */}
