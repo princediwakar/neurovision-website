@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { useTranslations } from "next-intl";
 
 interface ImageType {
@@ -37,7 +38,7 @@ export default function GalleryCarousel({ images, lang }: GalleryPageProps) {
 
   return (
     <section className="py-12 sm:py-16 lg:py-20 ">
-      <div className="mx-auto w-full max-w-5xl">
+      <MaxWidthWrapper>
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">{t("title")}</h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -79,7 +80,7 @@ export default function GalleryCarousel({ images, lang }: GalleryPageProps) {
             </Button>
           </Link>
         </div>
-      </div>
+      </MaxWidthWrapper>
     </section>
   );
 }

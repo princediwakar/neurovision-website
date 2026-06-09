@@ -29,7 +29,7 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
 
       <WarningSigns items={page.whenToWorry} title={t("whenToWorry")} />
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("possibleCauses")}</h2>
         <div className="space-y-4">
           {page.possibleCauses.map((c, i) => (
@@ -42,19 +42,19 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
       </section>
 
       <section className="bg-primary/5 py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("whichSpecialistToSee")}</h2>
           <p className="text-foreground text-lg">{page.whichSpecialistToSee}</p>
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("diagnosticApproach")}</h2>
         <p className="text-foreground leading-relaxed text-lg">{page.diagnosticApproach}</p>
       </section>
 
       {page.clinicalObservations && page.clinicalObservations.length > 0 && (
-        <section className="max-w-4xl mx-auto px-4 py-10">
+        <section className="max-w-5xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-6">{t("clinicalObservations")}</h2>
           <div className="space-y-6">
             {page.clinicalObservations.map((obs, i) => (

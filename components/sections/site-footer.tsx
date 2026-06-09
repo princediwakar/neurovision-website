@@ -2,6 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "../ThemeToggle";
+import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
 
@@ -83,7 +84,7 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
         className
       )}
     >
-      <div className="container max-w-6xl mx-auto px-4 grid grid-cols-2 gap-8 py-14 sm:grid-cols-3 lg:grid-cols-6">
+      <MaxWidthWrapper className="grid grid-cols-2 gap-8 py-14 sm:grid-cols-3 lg:grid-cols-6">
         {footerLinks.map((section) => (
           <div key={section.title}>
             <span className="text-sm font-semibold text-foreground">
@@ -126,17 +127,17 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
             </a>
           </div>
         </div>
-      </div>
+      </MaxWidthWrapper>
 
       <div className="py-6 border-t border-border">
-        <div className="container max-w-5xl mx-auto px-4 flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
+        <MaxWidthWrapper className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
           <p className="text-sm text-center text-muted-foreground sm:text-left">
             &copy; {new Date().getFullYear()} {tcommon("copyright")}
           </p>
           <div className="flex items-center gap-4">
             <ThemeToggle />
           </div>
-        </div>
+        </MaxWidthWrapper>
       </div>
     </footer>
   );

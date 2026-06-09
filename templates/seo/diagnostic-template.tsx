@@ -26,13 +26,13 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("whatIs", { test: testName })}</h2>
         <SectionContent content={page.whatIsIt} />
       </section>
 
       <section className="bg-muted py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("whyItIsDone", { test: testName })}</h2>
           <ul className="space-y-2">
             {page.whyItIsDone.map((reason, i) => (
@@ -51,7 +51,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
       />
 
       <section className="bg-muted py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("howToPrepare")}</h2>
           <ul className="space-y-2">
             {page.preparation.map((p, i) => (
@@ -65,7 +65,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
       </section>
 
       {page.clinicalObservations && page.clinicalObservations.length > 0 && (
-        <section className="max-w-4xl mx-auto px-4 py-10">
+        <section className="max-w-5xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-6">{t("clinicalObservations")}</h2>
           <div className="space-y-6">
             {page.clinicalObservations.map((obs, i) => (
@@ -84,7 +84,7 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
       )}
 
       {page.relatedConditions.length > 0 && (
-        <section className="max-w-4xl mx-auto px-4 py-10">
+        <section className="max-w-5xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-4">{t("relatedConditions")}</h2>
           <p className="text-foreground mb-4">{t("relatedConditionsIntro", { testName: page.testName })}</p>
           <ul className="flex flex-wrap gap-2 list-none p-0">

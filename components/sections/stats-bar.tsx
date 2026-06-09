@@ -1,3 +1,4 @@
+import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { getTranslations } from "next-intl/server";
 
 export default async function StatsBar({ lang }: { lang?: string }) {
@@ -12,7 +13,7 @@ export default async function StatsBar({ lang }: { lang?: string }) {
 
   return (
     <section className="py-8 border-y border-border bg-muted/30">
-      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <MaxWidthWrapper>
         <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
@@ -25,7 +26,7 @@ export default async function StatsBar({ lang }: { lang?: string }) {
             </div>
           ))}
         </div>
-      </div>
+      </MaxWidthWrapper>
     </section>
   );
 }

@@ -33,7 +33,7 @@ export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeo
         <DoctorHighlightCard page={page} lang={lang} />
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-8">
+      <section className="max-w-5xl mx-auto px-4 py-8">
         <h2 className="text-2xl font-bold mb-4">{t("whatIsA", { specialist: page.specialistType })}</h2>
         <p className="text-foreground leading-relaxed text-lg">{page.specialistIntro}</p>
       </section>
@@ -62,7 +62,7 @@ export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeo
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-12">
+      <section className="max-w-5xl mx-auto px-4 py-12">
         <h2 className="text-2xl font-bold mb-4">{t("whyChoose", { doctor: doctorName, clinic: tcl("name") })}</h2>
         <ul className="space-y-3 list-none p-0">
           {page.whyChooseUs.map((reason, i) => (
@@ -75,7 +75,7 @@ export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeo
       </section>
 
       {page.clinicalObservations && page.clinicalObservations.length > 0 && (
-        <section className="max-w-4xl mx-auto px-4 py-10">
+        <section className="max-w-5xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-6">{t("clinicalObservations")}</h2>
           <div className="space-y-6">
             {page.clinicalObservations.map((obs, i) => (

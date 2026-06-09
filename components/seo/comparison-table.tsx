@@ -7,7 +7,7 @@ interface ComparisonTableProps {
 
 export default function ComparisonTable({ caption, headers, rows, rowHeaders }: ComparisonTableProps) {
   return (
-    <div className="max-w-4xl mx-auto px-4 py-10 overflow-x-auto">
+    <div className="max-w-5xl mx-auto px-4 py-10 overflow-x-auto">
       <table className="w-full border-collapse text-sm">
         {caption && <caption className="text-lg font-semibold mb-4 text-left">{caption}</caption>}
         <thead>

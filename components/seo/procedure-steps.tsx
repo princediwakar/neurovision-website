@@ -9,7 +9,7 @@ export default function ProcedureSteps({
   title: string;
 }) {
   return (
-    <section className="max-w-4xl mx-auto px-4 py-10">
+    <section className="max-w-5xl mx-auto px-4 py-10">
       <h2 className="text-2xl font-bold mb-8 text-center">{title}</h2>
       <ol className="space-y-6 list-none p-0">
         {steps.map((s) => (

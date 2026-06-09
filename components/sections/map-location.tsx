@@ -1,6 +1,7 @@
 "use client";
 
 import { HeaderSection } from "@/components/shared/header-section";
+import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { MapPin } from "lucide-react";
 import { CLINIC } from "@/lib/seo-pages/constants";
 import Link from "next/link";
@@ -33,7 +34,7 @@ export default function MapAddress({ lang }: { lang?: string }) {
     <section
       className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50/20 to-teal-50/10"
     >
-      <div className="container max-w-7xl mx-auto">
+      <MaxWidthWrapper>
         <HeaderSection
           label={t("label")}
           title={t("title")}
@@ -65,7 +66,7 @@ export default function MapAddress({ lang }: { lang?: string }) {
             <span>{common("getDirections")}</span>
           </Link>
         </div>
-      </div>
+      </MaxWidthWrapper>
     </section>
   );
 }

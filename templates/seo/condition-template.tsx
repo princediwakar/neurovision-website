@@ -27,13 +27,13 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("whatIs", { condition: conditionName })}</h2>
         <SectionContent content={page.whatIsIt} />
       </section>
 
       <section className="bg-muted py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("symptomsOf", { condition: conditionName })}</h2>
           <ul className="space-y-2">
             {page.symptoms.map((s, i) => (
@@ -47,7 +47,7 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
       </section>
 
       {page.clinicalObservations && page.clinicalObservations.length > 0 && (
-        <section className="max-w-4xl mx-auto px-4 py-10">
+        <section className="max-w-5xl mx-auto px-4 py-10">
           <h2 className="text-2xl font-bold mb-6">{t("clinicalObservations")}</h2>
           <div className="space-y-6">
             {page.clinicalObservations.map((obs, i) => (
@@ -67,7 +67,7 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
 
       {page.clinicStats && page.clinicStats.length > 0 && (
         <section className="bg-primary/5 py-10">
-          <div className="max-w-4xl mx-auto px-4">
+          <div className="max-w-5xl mx-auto px-4">
             <h2 className="text-2xl font-bold mb-6 text-center">{t("treatmentOutcomes")}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {page.clinicStats.map((stat, i) => (
@@ -87,7 +87,7 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
         </section>
       )}
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("causesAndRiskFactors")}</h2>
         <ul className="space-y-2">
           {page.causes.map((c, i) => (
@@ -100,7 +100,7 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
       </section>
 
       <section className="bg-muted py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("diagnosticTests")}</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {page.diagnosticTests.map((test) => (
@@ -110,7 +110,7 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("treatmentApproach")}</h2>
         <p className="text-foreground mb-6">{page.treatmentApproach.intro}</p>
         <dl className="space-y-4">

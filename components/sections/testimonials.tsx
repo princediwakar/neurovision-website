@@ -1,4 +1,5 @@
 import { HeaderSection } from "@/components/shared/header-section";
+import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { patientTestimonials } from "@/config/landing";
 import { getTranslations } from "next-intl/server";
 
@@ -29,7 +30,7 @@ export default async function Testimonials({ lang }: { lang?: string }) {
   const t = await getTranslations("sections.testimonials");
   return (
     <section className="py-12 sm:py-16 lg:py-20">
-      <div className="mx-auto w-full max-w-6xl flex flex-col gap-10 px-4 sm:px-6 lg:px-8">
+      <MaxWidthWrapper className="flex flex-col gap-10">
         <HeaderSection
           label={t("label")}
           title={t("title")}
@@ -62,7 +63,7 @@ export default async function Testimonials({ lang }: { lang?: string }) {
             </div>
           ))}
         </div>
-      </div>
+      </MaxWidthWrapper>
     </section>
   );
 }

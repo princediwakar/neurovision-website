@@ -23,14 +23,14 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
       </section>
 
       {page.cityHighlight && (
-        <section className="max-w-4xl mx-auto px-4 py-6">
+        <section className="max-w-5xl mx-auto px-4 py-6">
           <div className="bg-card border border-border rounded-xl p-6">
             <p className="text-foreground leading-relaxed">{page.cityHighlight}</p>
           </div>
         </section>
       )}
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("doctorServing", { doctorTitle, city })}</h2>
         <p className="text-foreground text-lg mb-4">
           {t("clinicDescription", {
@@ -45,7 +45,7 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
       </section>
 
       <section className="bg-muted py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("travelInfo", { city })}</h2>
           <p className="text-foreground text-lg">{page.travelInfo}</p>
           <a href={page.clinician === "dr-lahre" ? CLINIC.maps.lahre : CLINIC.maps.prabha}
@@ -56,7 +56,7 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-4 py-10">
+      <section className="max-w-5xl mx-auto px-4 py-10">
         <h2 className="text-2xl font-bold mb-4">{t("servicesAvailableFor", { city })}</h2>
         <ul className="space-y-2">
           {page.servicesOffered.map((s, i) => (
@@ -69,7 +69,7 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
       </section>
 
       <section className="bg-muted py-10">
-        <div className="max-w-4xl mx-auto px-4">
+        <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-4">{t("areasWeServe", { city })}</h2>
           <div className="flex flex-wrap gap-2">
             {page.servingRegions.map((region) => (

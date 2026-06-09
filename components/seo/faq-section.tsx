@@ -10,7 +10,7 @@ export default function FaqSection({ faqs }: { faqs: FaqItem[] }) {
   const t = useTranslations("common");
   if (faqs.length === 0) return null;
   return (
-    <section className="max-w-4xl mx-auto px-4 py-12">
+    <section className="max-w-5xl mx-auto px-4 py-12">
       <h2 className="text-2xl font-bold mb-6 text-center">{t("frequentlyAskedQuestions")}</h2>
       <div className="space-y-3">
         {faqs.map((faq, index) => (

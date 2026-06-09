@@ -137,6 +137,14 @@
   100% { opacity: 0; }
 }
 
+/* First slide starts visible — no fade-in delay so LCP fires immediately */
+@keyframes heroFadeFirst {
+  0% { opacity: 1; }
+  28.4% { opacity: 1; }
+  33.3% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
 /* Line 120: Base layer for global styles */
 @layer base {
   * {

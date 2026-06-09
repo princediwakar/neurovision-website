@@ -40,7 +40,7 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
         </div>
       </section>
 
-      <div className="max-w-4xl mx-auto px-4 py-10 space-y-10 overflow-x-hidden">
+      <div className="max-w-5xl mx-auto px-4 py-10 space-y-10 overflow-x-hidden">
         {page.sections.length >= 4 && (
           <nav aria-label={lang === "hi" ? "इस पेज पर" : "On this page"} className="bg-muted/50 border border-border rounded-lg p-5">
             <p className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">
