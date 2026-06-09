@@ -4,7 +4,23 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { PageHeader } from "@/components/shared/page-header";
-import { Icons } from "@/components/shared/icons";
+import { Camera, Check, Clock, Eye, Pill, Search, ShieldCheck, Stethoscope, Syringe, Target, Users, Zap } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+
+const ophthalmologyIconMap: Record<string, LucideIcon> = {
+  users: Users,
+  clock: Clock,
+  check: Check,
+  eye: Eye,
+  search: Search,
+  syringe: Syringe,
+  target: Target,
+  zap: Zap,
+  camera: Camera,
+  shieldCheck: ShieldCheck,
+  pill: Pill,
+  stethoscope: Stethoscope,
+};
 import CTA from "@/components/sections/cta";
 import ConditionCard from "@/components/seo/condition-card";
 import { getPlainText } from "@/components/seo/section-content";
@@ -152,13 +168,13 @@ export default async function OphthalmologyPage({ params }: PageProps) {
             { icon: "clock" as const, value: t("stats.experience"), label: t("stats.experienceLabel") },
             { icon: "check" as const, value: t("stats.successRate"), label: t("stats.successRateLabel") },
           ].map((stat, i) => {
-            const Icon = Icons[stat.icon];
+            const StatIcon = ophthalmologyIconMap[stat.icon] || Eye;
             return (
               <div
                 key={i}
                 className="text-center p-6 bg-card border border-border rounded-xl"
               >
-                <Icon className="h-8 w-8 text-primary mx-auto mb-3" />
+                <StatIcon className="h-8 w-8 text-primary mx-auto mb-3" />
                 <div className="text-2xl sm:text-3xl font-bold text-foreground">
                   {stat.value}
                 </div>
@@ -171,8 +187,8 @@ export default async function OphthalmologyPage({ params }: PageProps) {
         {/* Departments & Services */}
         <div className="space-y-12">
           {departments.map((dept, index) => {
-            const deptIcons = ["eye", "search"];
-            const Icon = Icons[deptIcons[index] as keyof typeof Icons];
+            const deptIcons = ["eye", "search"] as const;
+            const Icon = ophthalmologyIconMap[deptIcons[index]] || Eye;
             return (
               <div key={index} className="relative">
                 <div className="absolute left-5 top-0 h-full w-0.5 bg-border" aria-hidden="true" />
@@ -189,7 +205,7 @@ export default async function OphthalmologyPage({ params }: PageProps) {
                         "eye", "eye", "shieldCheck", "eye", "pill", "stethoscope",
                         "eye", "eye",
                       ];
-                      const SubIcon = Icons[subIcons[subIndex] as keyof typeof Icons] || Icons.eye;
+                      const SubIcon = ophthalmologyIconMap[subIcons[subIndex]] || Eye;
                       const slug = OPHTHALMOLOGY_SERVICE_SLUGS[index]?.[subIndex];
                       const resolvedSlug = slug ? resolveSlug(slug, lang) : null;
                       const href = resolvedSlug

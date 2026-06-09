@@ -128,6 +128,15 @@
   --sidebar-ring: oklch(0.65 0.22 260); /* Sharper blue for dark mode sidebar focus rings */
 }
 
+/* Hero carousel crossfade — CSS-only, no JS */
+@keyframes heroFade {
+  0% { opacity: 0; }
+  4.94% { opacity: 1; }
+  28.4% { opacity: 1; }
+  33.3% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
 /* Line 120: Base layer for global styles */
 @layer base {
   * {

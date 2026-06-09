@@ -1,8 +1,7 @@
-"use client"
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
-export default function StatsBar({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.stats");
+export default async function StatsBar({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.stats");
 
   const stats = [
     { value: t("patients"), label: t("patientsLabel") },

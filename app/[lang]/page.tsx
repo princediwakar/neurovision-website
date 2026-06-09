@@ -7,8 +7,21 @@ import { getFeaturedHomepageConditions } from '@/lib/seo-pages/featured-pages'
 import ConditionGlowCard from '@/components/seo/condition-glow-card'
 import { getTranslations } from 'next-intl/server'
 import Image from 'next/image'
-import dynamic from "next/dynamic";
 import type { Metadata } from "next";
+
+// Above fold — SSR for SEO-critical medical content
+import Services from '@/components/sections/services';
+import Doctors from '@/components/sections/doctors';
+import Benefits from '@/components/sections/benefits';
+import FAQSection from '@/components/sections/faq';
+
+// Server components — contribute zero JS to client bundle
+import Testimonials from '@/components/sections/testimonials';
+import CTA from '@/components/sections/cta';
+
+// Below fold — lazy client wrappers (interactive, loaded on scroll)
+import GalleryCarousel from '@/components/sections/gallery-lazy';
+import MapAddress from '@/components/sections/map-lazy';
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || "https://www.neurovisionhospital.com";
 
@@ -49,15 +62,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     },
   };
 }
-
-const Services = dynamic(() => import('@/components/sections/services'), { ssr: true });
-const Doctors = dynamic(() => import('@/components/sections/doctors'), { ssr: true });
-const Testimonials = dynamic(() => import('@/components/sections/testimonials'), { ssr: true });
-const Benefits = dynamic(() => import('@/components/sections/benefits'), { ssr: true });
-const FAQSection = dynamic(() => import('@/components/sections/faq'), { ssr: true });
-const GalleryCarousel = dynamic(() => import('@/components/sections/GalleryCarousel'), { ssr: true });
-const MapAddress = dynamic(() => import('@/components/sections/map-location'), { ssr: true });
-const CTA = dynamic(() => import('@/components/sections/cta'), { ssr: true });
 
 const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
   const { lang } = await params;

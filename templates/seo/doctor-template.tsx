@@ -4,13 +4,15 @@ import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
-import { Icons } from "@/components/shared/icons";
+import { BookOpen, Building2, GraduationCap, Microscope, Star } from "lucide-react";
+
+type DoctorIcon = "graduationCap" | "bookOpen" | "microscope" | "building2";
 
 function getEducationIcon(degree: string) {
-  if (degree.includes("MBBS")) return Icons.graduationCap;
-  if (degree.includes("MD") || degree.includes("MS")) return Icons.bookOpen;
-  if (degree.includes("DM") || degree.includes("Fellow")) return Icons.microscope;
-  return Icons.building2;
+  if (degree.includes("MBBS")) return GraduationCap;
+  if (degree.includes("MD") || degree.includes("MS")) return BookOpen;
+  if (degree.includes("DM") || degree.includes("Fellow")) return Microscope;
+  return Building2;
 }
 
 export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; lang: string }) {
@@ -75,7 +77,7 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {page.specializations.map((spec, i) => (
             <div key={i} className="flex items-center gap-3 p-3 bg-primary/5 rounded-lg border border-primary/20">
-              <Icons.star className="size-4 text-primary shrink-0 mt-0.5" />
+              <Star className="size-4 text-primary shrink-0 mt-0.5" />
               <span className="text-foreground">{spec}</span>
             </div>
           ))}

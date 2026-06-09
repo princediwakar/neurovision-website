@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import BookAppointmentBtn from "../BookAppointmentBtn";
 import { ThemeToggle } from "../ThemeToggle";
 import { useState, useEffect } from "react";
-import { Icons } from "../shared/icons";
+import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import LanguageSwitcher from "../shared/language-switcher";
 
@@ -100,9 +100,9 @@ export const Navbar = ({
               aria-label="Toggle menu"
             >
               {isOpen ? (
-                <Icons.x className="h-6 w-6" aria-hidden="true" />
+                <X className="h-6 w-6" aria-hidden="true" />
               ) : (
-                <Icons.menu className="h-6 w-6" aria-hidden="true" />
+                <Menu className="h-6 w-6" aria-hidden="true" />
               )}
             </button>
           </div>

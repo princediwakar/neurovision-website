@@ -1,22 +1,23 @@
-import { Icons } from "@/components/shared/icons";
+import { BarChart, Brain, Camera, Clock, Eye, Handshake, Heart, Microscope, Pill, ShieldCheck, Star, Stethoscope, Syringe, Target, Zap, ClipboardList } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  Brain: Icons.brain,
-  Eye: Icons.eye,
-  Heart: Icons.heart,
-  Activity: Icons.chartBar,
-  Shield: Icons.shieldCheck,
-  Scan: Icons.microscope,
-  Pill: Icons.pill,
-  Hand: Icons.handshake,
-  Zap: Icons.zap,
-  Camera: Icons.camera,
-  Target: Icons.target,
-  Syringe: Icons.syringe,
-  Scalpel: Icons.stethoscope,
-  Clock: Icons.clock,
-  Stethoscope: Icons.stethoscope,
-  Clipboard: Icons.clipboardList,
+const iconMap: Record<string, LucideIcon> = {
+  Brain,
+  Eye,
+  Heart,
+  Activity: BarChart,
+  Shield: ShieldCheck,
+  Scan: Microscope,
+  Pill,
+  Hand: Handshake,
+  Zap,
+  Camera,
+  Target,
+  Syringe,
+  Scalpel: Stethoscope,
+  Clock,
+  Stethoscope,
+  Clipboard: ClipboardList,
 };
 
 export default function ServiceCard({
@@ -26,7 +27,7 @@ export default function ServiceCard({
   service: { name: string; description: string; icon: string };
   lang: string;
 }) {
-  const Icon = iconMap[service.icon] || Icons.star;
+  const Icon = iconMap[service.icon] || Star;
 
   return (
     <div className="p-5 bg-card border border-border rounded-lg hover:shadow-md transition-all">

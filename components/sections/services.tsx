@@ -1,9 +1,9 @@
-"use client"
 import { HeaderSection } from "@/components/shared/header-section";
-import { Icons } from "@/components/shared/icons";
+import { Activity, ArrowRight, Bone, Brain, Eye } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { resolveSlug } from "@/lib/seo-pages/registry";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 
 // Destination pages for each service card title
@@ -28,10 +28,20 @@ const CONDITION_SLUGS: string[][] = [
   ["spine-treatment-in-ranchi", "spine-treatment-in-ranchi", "spine-treatment-in-ranchi", "spine-treatment-in-ranchi"],
 ];
 
-export default function Services({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.services");
+export default async function Services({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.services");
   const items = t.raw("items") as Array<{ title: string; description: string; conditions: string[] }>;
-  const icons = ["brain", "eye", "activity", "eyeOff", "bone"];
+  type ServiceIconKey = "brain" | "eye" | "activity" | "eyeOff" | "bone";
+
+  const iconMap: Record<ServiceIconKey, LucideIcon> = {
+    brain: Brain,
+    eye: Eye,
+    activity: Activity,
+    eyeOff: ArrowRight, // no EyeOff in use — maps to fallback
+    bone: Bone,
+  };
+
+  const icons: ServiceIconKey[] = ["brain", "eye", "activity", "eyeOff", "bone"];
 
   return (
     <section className="py-12 sm:py-16 lg:py-20">
@@ -43,7 +53,7 @@ export default function Services({ lang }: { lang?: string }) {
         />
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((service, i) => {
-            const Icon = Icons[icons[i] as keyof typeof Icons] || Icons.arrowRight;
+            const Icon = iconMap[icons[i]] || ArrowRight;
             // neurology/ophthalmology are standalone pages (not SEO dynamic slugs)
             const isStandalonePage = i === 0 || i === 1;
             const serviceSlug = isStandalonePage

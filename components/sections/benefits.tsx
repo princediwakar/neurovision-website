@@ -1,13 +1,24 @@
-"use client"
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
-import { Icons } from "@/components/shared/icons";
+import { Activity, ArrowRight, Brain, Eye, Heart, Star, Users } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { HeaderSection } from "../shared/header-section";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
-export default function Benefits({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.benefits");
+type BenefitIcon = "star" | "heart" | "activity" | "users" | "eye" | "brain";
+
+const iconMap: Record<BenefitIcon, LucideIcon> = {
+  star: Star,
+  heart: Heart,
+  activity: Activity,
+  users: Users,
+  eye: Eye,
+  brain: Brain,
+};
+
+export default async function Benefits({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.benefits");
   const items = t.raw("items") as Array<{ title: string; description: string }>;
-  const icons = ["star", "heart", "activity", "users", "eye", "brain"];
+  const icons: BenefitIcon[] = ["star", "heart", "activity", "users", "eye", "brain"];
 
   return (
     <section className=" py-12 sm:py-16 lg:py-20">
@@ -19,7 +30,7 @@ export default function Benefits({ lang }: { lang?: string }) {
         />
         <div className="mt-12 relative z-10 grid grid-cols-6 gap-6">
           {items.map((item, index) => {
-            const Icon = Icons[icons[index] as keyof typeof Icons] || Icons.arrowRight;
+            const Icon = iconMap[icons[index]] || ArrowRight;
             return (
               <div
                 key={index}

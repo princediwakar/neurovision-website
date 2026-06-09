@@ -1,7 +1,6 @@
-"use client"
 import { HeaderSection } from "@/components/shared/header-section";
 import { patientTestimonials } from "@/config/landing";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
 function getInitials(name: string) {
   return name
@@ -26,8 +25,8 @@ function avatarColor(name: string) {
   return colors[Math.abs(hash) % colors.length];
 }
 
-export default function Testimonials({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.testimonials");
+export default async function Testimonials({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.testimonials");
   return (
     <section className="py-12 sm:py-16 lg:py-20">
       <div className="mx-auto w-full max-w-6xl flex flex-col gap-10 px-4 sm:px-6 lg:px-8">

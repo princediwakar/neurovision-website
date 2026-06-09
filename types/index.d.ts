@@ -1,5 +1,4 @@
 import { UserRole } from "@prisma/client";
-import { Icons } from "@/components/shared/icons";
 
 export type SiteConfig = {
   name: string;
@@ -20,14 +19,14 @@ export type NavItem = {
   disabled?: boolean;
   external?: boolean;
   authorizeOnly?: UserRole;
-  icon?: keyof typeof Icons;
+  icon?: string;
 };
 
 export type SidebarNavItem = {
   title: string;
   items: NavItem[];
   authorizeOnly?: UserRole;
-  icon?: keyof typeof Icons;
+  icon?: string;
 };
 
 export type MainNavItem = NavItem;
@@ -37,7 +36,7 @@ export type MarketingConfig = {
 };
 
 export type InfoList = {
-  icon: keyof typeof Icons;
+  icon: string;
   title: string;
   description: string;
 };
@@ -53,7 +52,7 @@ export type FeatureLdg = {
   title: string;
   description: string;
   // link: string;
-  icon: keyof typeof Icons;
+  icon: string;
 };
 
 export type TestimonialType = {

@@ -3,25 +3,26 @@ import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
 import SectionContent from "@/components/seo/section-content";
-import { Icons } from "@/components/shared/icons";
+import { BarChart, Brain, Camera, Clock, Eye, Handshake, Heart, Microscope, Pill, ShieldCheck, Stethoscope, Syringe, Target, Zap, ClipboardList } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  Brain: Icons.brain,
-  Eye: Icons.eye,
-  Heart: Icons.heart,
-  Activity: Icons.chartBar,
-  Shield: Icons.shieldCheck,
-  Scan: Icons.microscope,
-  Pill: Icons.pill,
-  Hand: Icons.handshake,
-  Zap: Icons.zap,
-  Camera: Icons.camera,
-  Target: Icons.target,
-  Syringe: Icons.syringe,
-  Scalpel: Icons.stethoscope,
-  Clock: Icons.clock,
-  Stethoscope: Icons.stethoscope,
-  Clipboard: Icons.clipboardList,
+const iconMap: Record<string, LucideIcon> = {
+  Brain,
+  Eye,
+  Heart,
+  Activity: BarChart,
+  Shield: ShieldCheck,
+  Scan: Microscope,
+  Pill,
+  Hand: Handshake,
+  Zap,
+  Camera,
+  Target,
+  Syringe,
+  Scalpel: Stethoscope,
+  Clock,
+  Stethoscope,
+  Clipboard: ClipboardList,
 };
 
 export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: string }) {

@@ -1,7 +1,7 @@
 "use client";
 
 import { HeaderSection } from "@/components/shared/header-section";
-import { Icons } from "@/components/shared/icons";
+import { MapPin } from "lucide-react";
 import { CLINIC } from "@/lib/seo-pages/constants";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -61,7 +61,7 @@ export default function MapAddress({ lang }: { lang?: string }) {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-full transition-all hover:bg-primary/90"
           >
-            <Icons.mapPin className="h-5 w-5" />
+            <MapPin className="h-5 w-5" />
             <span>{common("getDirections")}</span>
           </Link>
         </div>

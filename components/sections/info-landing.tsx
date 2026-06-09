@@ -1,12 +1,22 @@
-import { Icons } from "@/components/shared/icons";
+import { Activity, ArrowRight, Heart, Star, Users } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 
+type InfoLandingIcon = "star" | "heart" | "activity" | "users";
+
+const iconMap: Record<InfoLandingIcon, LucideIcon> = {
+  star: Star,
+  heart: Heart,
+  activity: Activity,
+  users: Users,
+};
+
 export default function WhyNeurovisionExcels() {
   const t = useTranslations("sections.infoLanding");
   const strengths = t.raw("strengths") as Array<{ title: string; description: string }>;
-  const icons = ["star", "heart", "activity", "users"];
+  const icons: InfoLandingIcon[] = ["star", "heart", "activity", "users"];
 
   return (
     <section className=" py-12 sm:py-16 lg:py-20">
@@ -16,7 +26,7 @@ export default function WhyNeurovisionExcels() {
         </h2>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {strengths.map((strength, index) => {
-            const Icon = Icons[icons[index] as keyof typeof Icons] || Icons.arrowRight;
+            const Icon = iconMap[icons[index]] || ArrowRight;
             return (
               <div
                 key={index}
@@ -41,7 +51,7 @@ export default function WhyNeurovisionExcels() {
             className="inline-flex items-center px-6 py-3 bg-primary text-primary-foreground rounded-full transition-all hover:bg-primary/90"
           >
             {t("buttonText")}
-            <Icons.arrowRight className="ml-2 size-4" />
+            <ArrowRight className="ml-2 size-4" />
           </Link>
         </div>
       </MaxWidthWrapper>

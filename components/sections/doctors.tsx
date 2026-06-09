@@ -1,13 +1,12 @@
-"use client"
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import Image from "next/image";
 import Link from "next/link";
 import { HeaderSection } from "../shared/header-section";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 
-export default function MeetTheDoctors({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.doctors");
+export default async function MeetTheDoctors({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.doctors");
   const descriptions = t.raw("descriptions") as string[];
   const doctors = [
     {

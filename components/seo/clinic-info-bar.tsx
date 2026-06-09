@@ -1,6 +1,6 @@
 import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
-import { Icons } from "@/components/shared/icons";
+import { Clock, MapPin, MessagesSquare, Phone } from "lucide-react";
 
 export default function ClinicInfoBar({ lang }: { lang: string }) {
   const t = useTranslations("clinic");
@@ -12,7 +12,7 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
         <h2 className="text-2xl font-bold mb-6 text-center">{t("name")}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="p-4">
-            <Icons.mapPin className="size-6 mx-auto mb-2 text-primary" />
+            <MapPin className="size-6 mx-auto mb-2 text-primary" />
             <h3 className="font-semibold mb-1">{t("address")}</h3>
             <p className="text-muted-foreground text-sm">{t("fullAddress")}</p>
             <a
@@ -25,14 +25,14 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
             </a>
           </div>
           <div className="p-4">
-            <Icons.phone className="size-6 mx-auto mb-2 text-primary" />
+            <Phone className="size-6 mx-auto mb-2 text-primary" />
             <h3 className="font-semibold mb-1">{t("phone")}</h3>
             <a href={`tel:${CLINIC.phone}`} className="text-primary/80 hover:underline">
               {CLINIC.phoneDisplay}
             </a>
           </div>
           <div className="p-4">
-            <Icons.messages className="size-6 mx-auto mb-2 text-primary" />
+            <MessagesSquare className="size-6 mx-auto mb-2 text-primary" />
             <h3 className="font-semibold mb-1">{t("whatsapp")}</h3>
             <a
               href={CLINIC.whatsapp}
@@ -44,7 +44,7 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
             </a>
           </div>
           <div className="p-4">
-            <Icons.clock className="size-6 mx-auto mb-2 text-primary" />
+            <Clock className="size-6 mx-auto mb-2 text-primary" />
             <h3 className="font-semibold mb-1">{t("hours")}</h3>
             <p className="text-muted-foreground text-sm">{CLINIC.hours.full}</p>
           </div>

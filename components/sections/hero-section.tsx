@@ -1,11 +1,9 @@
-"use client"
-import Image from "next/image";
 import BookAppointmentBtn from "../BookAppointmentBtn";
 import HeroCarousel from "./hero-carousel";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
-export default function HeroLanding({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.hero");
+export default async function HeroLanding({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.hero");
   const images = [
     "/_static/illustrations/hero1.jpg",
     "/_static/illustrations/hero2.jpg",

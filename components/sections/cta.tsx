@@ -1,9 +1,8 @@
-"use client"
 import BookAppointmentBtn from "../BookAppointmentBtn";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
-export default function CTA({ lang }: { lang?: string }) {
-  const t = useTranslations("sections.cta");
+export default async function CTA({ lang }: { lang?: string }) {
+  const t = await getTranslations("sections.cta");
   return (
     <section className="py-20 w-full relative mt-16 overflow-hidden">
       <div className="absolute inset-0 w-screen left-1/2 -translate-x-1/2 bg-gradient-to-br from-blue-500 to-teal-400 dark:bg-gradient-to-br dark:from-blue-700 dark:to-teal-500" />

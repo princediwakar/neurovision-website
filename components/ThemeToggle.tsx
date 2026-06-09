@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { Icons } from "./shared/icons";
+import { Moon, SunMedium } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export function ThemeToggle() {
@@ -24,9 +24,9 @@ export function ThemeToggle() {
       aria-label="Toggle theme"
     >
       {theme === "light" ? (
-        <Icons.moon className="h-5 w-5" />
+        <Moon className="h-5 w-5" />
       ) : (
-        <Icons.sun className="h-5 w-5" />
+        <SunMedium className="h-5 w-5" />
       )}
     </button>
   );

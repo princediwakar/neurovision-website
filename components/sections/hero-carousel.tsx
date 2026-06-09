@@ -1,7 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import { useEffect, useState } from "react";
 
 interface HeroCarouselProps {
   images: string[];
@@ -9,25 +6,15 @@ interface HeroCarouselProps {
 }
 
 export default function HeroCarousel({ images, slideLabels }: HeroCarouselProps) {
-  const [current, setCurrent] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % images.length);
-    }, 4500);
-    return () => clearInterval(interval);
-  }, [images.length]);
-
   return (
-    <div className="relative">
+    <div className="relative aspect-square">
       {images.map((src, index) => (
         <div
           key={index}
-          className={
-            index === current
-              ? "relative opacity-100 transition-opacity duration-700"
-              : "absolute inset-0 opacity-0 transition-opacity duration-700 pointer-events-none"
-          }
+          className="absolute inset-0"
+          style={{
+            animation: `heroFade 13.5s infinite ${index * 4.5}s both`,
+          }}
         >
           <Image
             src={src}

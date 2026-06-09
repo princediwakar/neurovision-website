@@ -1,6 +1,6 @@
 import { InfoContentBlock } from "@/lib/seo-pages/types";
-import { Circle } from "lucide-react";
-import { Icons } from "@/components/shared/icons";
+import { Activity, Brain, Camera, Circle, ClipboardList, Clock, Eye, Heart, Microscope, Pill, ShieldCheck, Stethoscope, Syringe, Target, Zap } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 export function getPlainText(content: string | InfoContentBlock[]): string {
   if (typeof content === "string") return content;
@@ -17,21 +17,21 @@ export function getPlainText(content: string | InfoContentBlock[]): string {
     .join(" ");
 }
 
-const cardIconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  Brain: Icons.brain,
-  Eye: Icons.eye,
-  Heart: Icons.heart,
-  Activity: Icons.activity,
-  Shield: Icons.shieldCheck,
-  Pill: Icons.pill,
-  Zap: Icons.zap,
-  Clock: Icons.clock,
-  Stethoscope: Icons.stethoscope,
-  Target: Icons.target,
-  Syringe: Icons.syringe,
-  Microscope: Icons.microscope,
-  Camera: Icons.camera,
-  Clipboard: Icons.clipboardList,
+const cardIconMap: Record<string, LucideIcon> = {
+  Brain,
+  Eye,
+  Heart,
+  Activity,
+  Shield: ShieldCheck,
+  Pill,
+  Zap,
+  Clock,
+  Stethoscope,
+  Target,
+  Syringe,
+  Microscope,
+  Camera,
+  Clipboard: ClipboardList,
 };
 
 export default function SectionContent({ content, className }: { content: string | InfoContentBlock[]; className?: string }) {
