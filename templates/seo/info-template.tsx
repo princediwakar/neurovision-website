@@ -31,7 +31,7 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
   const ta = useTranslations("cta");
   const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : page.clinician === "dr-prabha" ? td("prabhaName") : `Dr. Yuvraj Lahre & Dr. Dibya Prabha`;
   return (
-    <main>
+    <article>
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
@@ -80,6 +80,6 @@ export default function InfoTemplate({ page, lang }: { page: InfoSeoPage; lang: 
       <RelatedPages slugs={page.relatedPages} lang={lang} />
 
       <FaqSection faqs={page.faqs} />
-    </main>
+    </article>
   );
 }

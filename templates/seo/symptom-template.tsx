@@ -1,15 +1,9 @@
-import { SymptomSeoPage, Clinician } from "@/lib/seo-pages/types";
-import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
+import { SymptomSeoPage } from "@/lib/seo-pages/types";
+import { getClinicianName } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
-
-function getClinicianName(clinician: Clinician, lang: string): string {
-  if (clinician === "dr-lahre") return lang === "hi" ? "डॉ. युवराज लाहरे" : DOCTORS.lahre.name;
-  if (clinician === "dr-prabha") return lang === "hi" ? "डॉ. दिब्या प्रभा" : DOCTORS.prabha.name;
-  return lang === "hi" ? "न्यूरोविज़न क्लिनिक" : CLINIC.name;
-}
 
 export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; lang: string }) {
   const t = useTranslations("templates.symptom");

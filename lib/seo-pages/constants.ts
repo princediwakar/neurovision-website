@@ -1,3 +1,5 @@
+import type { Clinician } from "./types";
+
 export const CLINIC = {
   name: "Neurovision Clinic",
   alternateName: "Neurovision Hospital",
@@ -109,3 +111,9 @@ export const DOCTORS = {
     ],
   },
 } as const;
+
+export function getClinicianName(clinician: Clinician, lang: string): string {
+  if (clinician === "dr-lahre") return lang === "hi" ? "डॉ. युवराज लाहरे" : DOCTORS.lahre.name;
+  if (clinician === "dr-prabha") return lang === "hi" ? "डॉ. दिब्या प्रभा" : DOCTORS.prabha.name;
+  return lang === "hi" ? "न्यूरोविज़न क्लिनिक" : CLINIC.name;
+}

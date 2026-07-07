@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getSeoPage, getAllSlugs } from "@/lib/seo-pages/registry";
 import { generateMetadata as seoMetadata } from "@/lib/seo-pages/metadata-factory";
+import { getContentDates } from "@/lib/seo-pages/content-dates";
 
 import Breadcrumbs from "@/components/seo/breadcrumbs";
 import JsonLdScripts from "@/components/seo/json-ld";
@@ -62,11 +63,23 @@ export default async function SeoPage({ params }: PageProps) {
     notFound();
   }
 
+  const dates = getContentDates(page.slug);
+
   return (
     <>
       <JsonLdScripts page={page} lang={lang} />
-      <Breadcrumbs slug={page.slug} title={page.title} lang={lang} />
+      <Breadcrumbs slug={page.slug} title={page.title} lang={lang} category={page.category} />
       {renderTemplate(page, lang)}
+
+      {dates.datePublished && (
+        <div className="max-w-6xl mx-auto px-4 pb-2 text-xs text-muted-foreground">
+          {lang === "hi" ? "प्रकाशित" : "Published"}: {new Date(dates.datePublished).toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { year: "numeric", month: "long", day: "numeric" })}
+          {dates.dateModified && dates.dateModified !== dates.datePublished && (
+            <> &middot; {lang === "hi" ? "अद्यतन" : "Updated"}: {new Date(dates.dateModified).toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { year: "numeric", month: "long", day: "numeric" })}</>
+          )}
+        </div>
+      )}
+
       <ClinicInfoBar lang={lang} />
     </>
   );

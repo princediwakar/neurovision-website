@@ -1,18 +1,12 @@
-import { ConditionSeoPage, Clinician } from "@/lib/seo-pages/types";
+import { ConditionSeoPage } from "@/lib/seo-pages/types";
 import { resolveSlug } from "@/lib/seo-pages/registry";
-import { DOCTORS, CLINIC } from "@/lib/seo-pages/constants";
+import { getClinicianName } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import ConditionCard from "@/components/seo/condition-card";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
 import SectionContent from "@/components/seo/section-content";
-
-function getClinicianName(clinician: Clinician, lang: string): string {
-  if (clinician === "dr-lahre") return lang === "hi" ? "डॉ. युवराज लाहरे" : DOCTORS.lahre.name;
-  if (clinician === "dr-prabha") return lang === "hi" ? "डॉ. दिब्या प्रभा" : DOCTORS.prabha.name;
-  return lang === "hi" ? "न्यूरोविज़न क्लिनिक" : CLINIC.name;
-}
 
 export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPage; lang: string }) {
   const t = useTranslations("templates.condition");

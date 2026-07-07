@@ -21,7 +21,7 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
   const ta = useTranslations("cta");
   const tcl = useTranslations("clinic");
   return (
-    <main>
+    <article itemScope itemType="https://schema.org/Physician">
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
@@ -117,6 +117,6 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
       <RelatedPages slugs={page.relatedPages} lang={lang} />
 
       <FaqSection faqs={page.faqs} />
-    </main>
+    </article>
   );
 }

@@ -13,7 +13,7 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
   const department = page.clinician === "dr-lahre" ? t("neurological") : t("ophthalmologyRetinal");
   const city = page.targetCity;
   return (
-    <main>
+    <article itemScope itemType="https://schema.org/MedicalClinic">
       <section className="bg-card text-foreground py-16 px-4">
         <div className="max-w-6xl mx-auto text-center">
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
@@ -101,6 +101,6 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
       <RelatedPages slugs={page.relatedPages} lang={lang} />
 
       <FaqSection faqs={page.faqs} />
-    </main>
+    </article>
   );
 }

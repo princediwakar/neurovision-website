@@ -13,7 +13,8 @@ export type JsonLdType =
   | "MedicalClinic"
   | "Physician"
   | "MedicalProcedure"
-  | "MedicalCondition";
+  | "MedicalCondition"
+  | "MedicalSignOrSymptom";
 
 interface SeoPageBase {
   slug: string;

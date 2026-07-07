@@ -18,6 +18,7 @@ import { ranchiLocationPages as hiRanchi } from "./data/hi/locations-ranchi";
 import { infoPages as hiInfo } from "./data/hi/info";
 import { doctorPages as hiDoctors } from "./data/hi/doctors";
 
+import slugMaps from "./slug-maps.json";
 import { SeoPage, SeoPageCategory } from "./types";
 
 export const allEnPages: SeoPage[] = [
@@ -52,15 +53,10 @@ const seoPageMapByHi = new Map<string, SeoPage>(
   allHiPages.map((p) => [p.slug, p])
 );
 
-// Cross-reference maps: en slug ↔ hi slug (pages are in matching order)
-export const enToHiSlug = new Map<string, string>();
-export const hiToEnSlug = new Map<string, string>();
-for (let i = 0; i < allEnPages.length; i++) {
-  if (i < allHiPages.length) {
-    enToHiSlug.set(allEnPages[i].slug, allHiPages[i].slug);
-    hiToEnSlug.set(allHiPages[i].slug, allEnPages[i].slug);
-  }
-}
+// Cross-reference maps: en slug ↔ hi slug (explicit mapping from pre-generated maps file)
+const rawMaps = slugMaps as { enToHi: Record<string, string>; hiToEn: Record<string, string> };
+export const enToHiSlug = new Map(Object.entries(rawMaps.enToHi));
+export const hiToEnSlug = new Map(Object.entries(rawMaps.hiToEn));
 
 export function getSeoPage(slug: string, lang: string = "en"): SeoPage | undefined {
   if (lang === "hi") return seoPageMapByHi.get(slug);
@@ -108,16 +104,18 @@ export function getAllKeywords(): string[] {
   return [...new Set(allEnPages.flatMap((p) => p.keywords))];
 }
 
-export function getPageCounts(): Record<SeoPageCategory, number> {
-  const countByCategory = (arr: SeoPage[]) =>
-    arr.filter((p) => p.category === "specialist").length;
+const countByCategory = (arr: SeoPage[], category: SeoPageCategory) =>
+  arr.filter((p) => p.category === category).length;
+
+export function getPageCounts(lang: string = "en"): Record<SeoPageCategory, number> {
+  const pages = lang === "hi" ? allHiPages : allEnPages;
   return {
-    specialist: enSpecialists.length,
-    condition: enConditions.length,
-    diagnostic: enDiagnostics.length,
-    symptom: enSymptoms.length,
-    location: enLocations.length + enDistricts.length + enRanchi.length,
-    info: enInfo.length,
-    doctor: enDoctors.length,
+    specialist: countByCategory(pages, "specialist"),
+    condition: countByCategory(pages, "condition"),
+    diagnostic: countByCategory(pages, "diagnostic"),
+    symptom: countByCategory(pages, "symptom"),
+    location: countByCategory(pages, "location"),
+    info: countByCategory(pages, "info"),
+    doctor: countByCategory(pages, "doctor"),
   };
 }

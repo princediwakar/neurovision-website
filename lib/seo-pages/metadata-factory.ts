@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { SeoPage, SpecialistSeoPage, DoctorSeoPage, Clinician, ConditionSeoPage, DiagnosticSeoPage } from "./types";
+import { SeoPage, SpecialistSeoPage, DoctorSeoPage, Clinician, ConditionSeoPage, DiagnosticSeoPage, SymptomSeoPage } from "./types";
 import { CLINIC, DOCTORS } from "./constants";
 import { enToHiSlug, hiToEnSlug } from "./registry";
 import { getContentDates } from "./content-dates";
@@ -47,10 +47,14 @@ interface MedicalClinicLd extends JsonLdBase {
   author: { "@type": "Person"; name: string; url: string };
 }
 
-function getClinicianPerson(clinician: Clinician): { "@type": "Person"; name: string; url: string } {
+function getClinicianPerson(clinician: Clinician, lang: string = "en"): { "@type": "Person"; name: string; url: string } {
   const doctor = clinician === "dr-lahre" ? DOCTORS.lahre
     : clinician === "dr-prabha" ? DOCTORS.prabha : null;
-  if (doctor) return { "@type": "Person", name: doctor.name, url: `${CLINIC.url}/${doctor.slug}` };
+  if (doctor) {
+    const slug = lang === "hi" ? (enToHiSlug.get(doctor.slug) ?? doctor.slug) : doctor.slug;
+    const prefix = lang === "hi" ? "/hi" : "";
+    return { "@type": "Person", name: doctor.name, url: `${CLINIC.url}${prefix}/${slug}` };
+  }
   return { "@type": "Person", name: CLINIC.name, url: CLINIC.url };
 }
 
@@ -90,8 +94,8 @@ function getBreadcrumbLd(slug: string, title: string) {
   };
 }
 
-function getFaqLd(faqs: { question: string; answer: string }[], clinician: Clinician, slug: string) {
-  const author = getClinicianPerson(clinician);
+function getFaqLd(faqs: { question: string; answer: string }[], clinician: Clinician, slug: string, lang: string = "en") {
+  const author = getClinicianPerson(clinician, lang);
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -135,11 +139,6 @@ function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
     : doctor === DOCTORS.prabha ? CLINIC.maps.prabha
     : CLINIC.mapsUrl;
   const sameAs: string[] = [CLINIC.social.facebook, CLINIC.social.instagram, mapsLink];
-  for (const m of CLINIC.pressMentions) {
-    if (doctor && m.doctor === (doctor === DOCTORS.lahre ? "lahre" : "prabha")) {
-      sameAs.push(m.url);
-    }
-  }
 
   return {
     "@context": "https://schema.org",
@@ -186,7 +185,7 @@ function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
       addressCountry: CLINIC.address.country,
     },
     telephone: CLINIC.phone,
-    author: getClinicianPerson(page.clinician),
+    author: getClinicianPerson(page.clinician, "en"),
   };
 }
 
@@ -213,7 +212,7 @@ function getMedicalConditionLd(page: SeoPage, lang: string) {
     possibleTreatment: (conditionPage.treatmentApproach?.methods || []).map(
       (m) => ({ "@type": "MedicalTherapy", name: m.name }),
     ),
-    author: getClinicianPerson(page.clinician),
+    author: getClinicianPerson(page.clinician, lang),
   };
 }
 
@@ -236,7 +235,26 @@ function getMedicalProcedureLd(page: SeoPage, lang: string) {
       "@type": "MedicalGuideline",
       name: p,
     })),
-    author: getClinicianPerson(page.clinician),
+    author: getClinicianPerson(page.clinician, lang),
+  };
+}
+
+function getMedicalSignOrSymptomLd(page: SeoPage, lang: string) {
+  const name =
+    "symptomName" in page ? (page as SymptomSeoPage).symptomName : page.title;
+  const loc =
+    lang === "hi" ? "में आमतौर पर इलाज किया जाता है" : "Commonly treated at";
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "MedicalSignOrSymptom",
+    "@id": `${CLINIC.url}/${page.slug}`,
+    ...getSchemaDates(page.slug),
+    name,
+    url: `${CLINIC.url}/${page.slug}`,
+    description: page.metaDescription,
+    possibleTreatment: `${loc} ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
+    author: getClinicianPerson(page.clinician, lang),
   };
 }
 
@@ -294,7 +312,7 @@ function getClinicLd(clinician?: Clinician): MedicalClinicLd {
       propertyID: "Google Place ID",
       value: CLINIC.placeId,
     },
-    author: getClinicianPerson(clinician ?? "both"),
+    author: getClinicianPerson(clinician ?? "both", "en"),
   };
   return clinicLd;
 }
@@ -308,19 +326,23 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
   ];
 
   if (page.faqs.length > 0) {
-    blocks.push(getFaqLd(page.faqs, page.clinician, slug));
+    blocks.push(getFaqLd(page.faqs, page.clinician, slug, lang));
   }
 
-  switch (page.jsonLdType) {
-    case "Physician":
-      blocks.push(getPhysicianLd(page as SpecialistSeoPage | DoctorSeoPage));
-      break;
-    case "MedicalCondition":
-      blocks.push(getMedicalConditionLd(page, lang));
-      break;
-    case "MedicalProcedure":
-      blocks.push(getMedicalProcedureLd(page, lang));
-      break;
+  if (page.category === "symptom") {
+    blocks.push(getMedicalSignOrSymptomLd(page, lang));
+  } else {
+    switch (page.jsonLdType) {
+      case "Physician":
+        blocks.push(getPhysicianLd(page as SpecialistSeoPage | DoctorSeoPage));
+        break;
+      case "MedicalCondition":
+        blocks.push(getMedicalConditionLd(page, lang));
+        break;
+      case "MedicalProcedure":
+        blocks.push(getMedicalProcedureLd(page, lang));
+        break;
+    }
   }
 
   return blocks;
@@ -338,6 +360,11 @@ export function generateMetadata(page: SeoPage, lang: string = "en"): Metadata {
 
   const enUrl = `${CLINIC.url}/${enSlug}`;
   const hiUrl = `${CLINIC.url}/hi/${hiSlug}`;
+
+  const contentDates = getContentDates(slug);
+  const otherMeta: Record<string, string> = {};
+  if (contentDates.datePublished) otherMeta["article:published_time"] = contentDates.datePublished;
+  if (contentDates.dateModified) otherMeta["article:modified_time"] = contentDates.dateModified;
 
   return {
     title: {
@@ -370,5 +397,6 @@ export function generateMetadata(page: SeoPage, lang: string = "en"): Metadata {
       index: true,
       follow: true,
     },
+    other: otherMeta,
   };
 }
