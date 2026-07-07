@@ -91,13 +91,13 @@ export const DOCTORS = {
     title: "Ophthalmologist & Retina Specialist",
     image: "/_static/illustrations/dibya.jpeg",
     qualifications:
-      "MBBS, MS Ophthalmology (RIMS Ranchi), FICO, Fellow - Retina & Vitreous (LVP Eye Institute, Hyderabad)",
+      "MBBS, MS Ophthalmology (RIMS Ranchi), FICO, Fellow - Retina & Vitreous (LV Prasad Eye Institute, Hyderabad)",
     shortBio:
-      "Dr. Dibya Prabha is an expert ophthalmologist and retina specialist with fellowship training from the prestigious LVP Eye Institute, Hyderabad. She provides advanced eye care including retinal surgery, cataract surgery, and management of complex retinal diseases.",
+      "Dr. Dibya Prabha is an expert ophthalmologist and retina specialist with fellowship training from the prestigious LV Prasad Eye Institute, Hyderabad. She provides advanced eye care including retinal surgery, cataract surgery, and management of complex retinal diseases.",
     education: [
       { degree: "MBBS", institution: "MGM Jamshedpur" },
       { degree: "MS Ophthalmology", institution: "RIMS Ranchi" },
-      { degree: "Fellow - Retina & Vitreous", institution: "LVP Eye Institute, Hyderabad" },
+      { degree: "Fellow - Retina & Vitreous", institution: "LV Prasad Eye Institute, Hyderabad" },
     ],
     specializations: [
       "Retinal Detachment Surgery",

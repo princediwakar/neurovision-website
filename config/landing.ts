@@ -32,7 +32,7 @@ export const infos: InfoLdg[] = [
     list: [
       {
         title: "Board-Certified Specialists",
-        description: "Our doctors are trained at AIIMS and LVP Eye Institute.",
+        description: "Our doctors are trained at AIIMS and LV Prasad Eye Institute.",
         icon: "shieldCheck",
       },
       {

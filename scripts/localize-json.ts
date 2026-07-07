@@ -230,7 +230,7 @@ const dict: Record<string, string> = {
   "AIIMS": "AIIMS",
   "RIMS": "RIMS",
   "FICO": "FICO",
-  "LVP Eye Institute": "LVP आई इंस्टीट्यूट",
+  "LV Prasad Eye Institute": "LV Prasad आई इंस्टीट्यूट",
   "Hyderabad": "हैदराबाद",
   "Bhubaneswar": "भुवनेश्वर",
 };
