@@ -7,6 +7,7 @@ import { getContentDates } from "@/lib/seo-pages/content-dates";
 import Breadcrumbs from "@/components/seo/breadcrumbs";
 import JsonLdScripts from "@/components/seo/json-ld";
 import ClinicInfoBar from "@/components/seo/clinic-info-bar";
+import CTA from "@/components/sections/cta";
 
 import SpecialistTemplate from "@/templates/seo/specialist-template";
 import ConditionTemplate from "@/templates/seo/condition-template";
@@ -81,6 +82,7 @@ export default async function SeoPage({ params }: PageProps) {
       )}
 
       <ClinicInfoBar lang={lang} />
+      <CTA lang={lang} />
     </>
   );
 }

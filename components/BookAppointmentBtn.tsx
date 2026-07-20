@@ -15,7 +15,7 @@ const WhatsAppIcon = ({ ...props }: LucideProps) => (
   </svg>
 );
 
-const BookAppointmentBtn = ({ buttonText = "Book on WhatsApp", className = "" }: { buttonText?: string; className?: string }) => {
+const BookAppointmentBtn = ({ buttonText = "Book an Appointment", className = "" }: { buttonText?: string; className?: string }) => {
   return (
     <Link
       href="https://wa.me/919955707207"

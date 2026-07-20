@@ -4,6 +4,7 @@ import Link from "next/link";
 import { HeaderSection } from "../shared/header-section";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
+import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 
 export default async function MeetTheDoctors({ lang }: { lang?: string }) {
   const t = await getTranslations("sections.doctors");
@@ -52,12 +53,15 @@ export default async function MeetTheDoctors({ lang }: { lang?: string }) {
                 <h3 className="text-2xl font-bold text-foreground">{doctor.name}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{doctor.credentials}</p>
                 <p className="mt-4 text-base text-muted-foreground leading-relaxed">{doctor.description}</p>
-                <Link
-                  href={lang === "hi" ? `/hi/${resolveSlug(doctor.slug, "hi")}` : `/${doctor.slug}`}
-                  className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
-                >
-                  {t("learnMore")}
-                </Link>
+                <div className="mt-5 flex items-center justify-between">
+                  <BookAppointmentBtn buttonText={t("consultButton")} className="!px-3 !py-1.5 !text-xs" />
+                  <Link
+                    href={lang === "hi" ? `/hi/${resolveSlug(doctor.slug, "hi")}` : `/${doctor.slug}`}
+                    className="text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                  >
+                    {t("learnMore")}
+                  </Link>
+                </div>
               </div>
             </div>
           ))}

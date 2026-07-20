@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
 import { BookOpen, Building2, GraduationCap, Microscope, Star } from "lucide-react";
+import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 
 type DoctorIcon = "graduationCap" | "bookOpen" | "microscope" | "building2";
 
@@ -27,6 +28,9 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
           <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6">{page.hero.title}</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
+          <div className="mt-8">
+            <BookAppointmentBtn />
+          </div>
         </div>
       </section>
 

@@ -3,6 +3,7 @@ import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
+import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 
 export default function LocationTemplate({ page, lang }: { page: LocationSeoPage; lang: string }) {
   const t = useTranslations("templates.location");
@@ -19,6 +20,9 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
           <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6 break-words">{page.hero.title}</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
+          <div className="mt-8">
+            <BookAppointmentBtn />
+          </div>
         </div>
       </section>
 

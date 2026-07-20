@@ -675,7 +675,7 @@
       "heading": "Expert Care for <highlight>Brain, Eyes & Spine</highlight> in Ranchi",
       "description": "Neurovision's trusted specialists deliver world-class neurology and ophthalmology care in Ranchi, Jharkhand, serving patients from Jharkhand, Bihar, West Bengal, and Chhattisgarh. Book instantly on WhatsApp.",
       "trustBadge": "Trusted Across the Region | Board-Certified Specialists",
-      "bookButton": "Book on WhatsApp",
+      "bookButton": "Book an Appointment",
       "slideLabels": [
         "Brain Care",
         "Eye Care",
@@ -747,7 +747,7 @@
         "Specializes in neurology, providing expert care for brain, spine, and nerve conditions.",
         "Specializes in ophthalmology, offering advanced care for eye and retina conditions."
       ],
-      "consultButton": "Consult with Us",
+      "consultButton": "Book Now",
       "learnMore": "Learn more →",
       "lahreName": "Dr. Yuvraj Lahre",
       "lahreCredentials": "MBBS, MD Medicine (RIMS Ranchi), DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
@@ -757,7 +757,7 @@
     "cta": {
       "heading": "Book Your Visit Today",
       "description": "Get expert care for brain, eye, and spine conditions in Ranchi. Serving Jharkhand, Bihar, West Bengal, and Chhattisgarh. Book now on WhatsApp—we're here to help.",
-      "buttonText": "Book on WhatsApp"
+      "buttonText": "Book an Appointment"
     },
     "benefits": {
       "label": "Why Choose Us",
@@ -801,7 +801,7 @@
         },
         {
           "question": "How do I book an appointment?",
-          "answer": "You can book an appointment by clicking the 'Book on WhatsApp' button on our website or calling us directly at +91 99557 07207. We also offer online scheduling for your convenience."
+          "answer": "You can book an appointment by clicking the 'Book an Appointment' button on our website or calling us directly at +91 99557 07207. We also offer online scheduling for your convenience."
         },
         {
           "question": "Do you offer video consultations?",
@@ -843,7 +843,7 @@
     },
     "infoLanding": {
       "heading": "Why Neurovision Excels",
-      "buttonText": "Book on WhatsApp",
+      "buttonText": "Book an Appointment",
       "strengths": [
         {
           "title": "Unmatched Expertise",
