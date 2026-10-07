@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import BookAppointmentBtn from "../BookAppointmentBtn";
 import { ThemeToggle } from "../ThemeToggle";
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import Image from "next/image";
 import LanguageSwitcher from "../shared/language-switcher";
 
@@ -87,9 +87,17 @@ export const Navbar = ({
                   </Link>
                 ))}
               </div>
-              <LanguageSwitcher currentLang={lang} enHref={enHref} hiHref={hiHref} />
-              <ThemeToggle />
-              <BookAppointmentBtn buttonText={cta("contactUs")} />
+              <div className="flex items-center gap-4">
+                <LanguageSwitcher currentLang={lang} enHref={enHref} hiHref={hiHref} />
+                <ThemeToggle />
+                <a 
+                  href="tel:+919955707207" 
+                  className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 bg-primary/10 text-primary hover:bg-primary hover:text-primary-foreground text-sm font-semibold rounded-full transition-all duration-300 shadow-sm"
+                >
+                  <Phone className="h-4 w-4" />
+                  <span>99557 07207</span>
+                </a>
+              </div>
             </div>
 
             {/* Hamburger Icon - Force layout protection with flex-shrink-0 */}

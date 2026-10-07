@@ -14,7 +14,7 @@ declare global {
   }
 }
 
-declare const self: ServiceWorkerGlobalScope;
+declare const self: WorkerGlobalScope;
 
 // fetch() rejects requests with mode "navigate", so convert it before
 // the SW re-fetches a navigation request internally

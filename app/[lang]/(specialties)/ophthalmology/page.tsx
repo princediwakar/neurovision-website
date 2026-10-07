@@ -132,7 +132,7 @@ export default async function OphthalmologyPage({ params }: PageProps) {
     if (!page) return null;
     return {
       slug: resolveSlug(slug, lang),
-      name: "doctorName" in page ? page.doctorName : page.title,
+      name: page.doctorName,
       image: "doctorImage" in page ? page.doctorImage : undefined,
       qualifications:
         "doctorQualifications" in page
