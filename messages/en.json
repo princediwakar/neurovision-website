@@ -55,12 +55,12 @@
     "copyright": "Neurovision Clinic, Ranchi."
   },
   "homepage": {
-    "conditionsTitle": "Conditions We Treat",
+    "conditionsTitle": "Find Relief for Your Symptoms",
     "metaTitle": "Neurovision Clinic - Best Neurologist in Ranchi | Dr. Yuvraj Lahre | Epilepsy & Migraine Care",
     "metaDescription": "Neurovision Clinic offers expert neurology and ophthalmology care in Ranchi. Specializing in epilepsy, migraine, and neurological disorders. Book your appointment with Dr. Yuvraj Lahre, top neurologist in Ranchi.",
     "metaKeywords": "neurologist Ranchi, eye specialist Jharkhand, retina care Bihar, spine doctor West Bengal, brain specialist Chhattisgarh, neurology clinic, ophthalmology clinic, Neurovision Clinic",
-    "conditionsLabel": "We Can Help",
-    "conditionsSubtitle": "From migraines to retinal disorders, our specialists provide expert care for a wide range of neurological and ophthalmological conditions.",
+    "conditionsLabel": "How We Can Help",
+    "conditionsSubtitle": "From migraines to retinal issues, our specialists provide expert care designed to help you regain your health and comfort.",
     "neuroHeading": "Brain & Nerve Conditions",
     "eyeHeading": "Eye Conditions"
   },
@@ -108,12 +108,12 @@
     ]
   },
   "doctors": {
-    "label": "Our Specialists",
-    "title": "Meet the Doctors",
-    "subtitle": "Our specialists provide advanced care for brain, eye, spine, and nerve conditions, helping patients across Jharkhand, Bihar, West Bengal, and Chhattisgarh live healthier.",
-    "missionTitle": "Our Mission",
-    "missionText1": "At Neurovision Clinic, we are committed to providing world-class care for brain, eye, spine, and nerve conditions. Our mission is to improve the quality of life for our patients through advanced diagnostics, personalized treatment plans, and compassionate care.",
-    "missionText2": "We serve patients from Ranchi, Jharkhand, Bihar, West Bengal, and Chhattisgarh, ensuring accessible and inclusive healthcare for all.",
+    "label": "Compassionate Experts",
+    "title": "Meet Your Doctors",
+    "subtitle": "Board-certified specialists bringing world-class care to Ranchi, dedicated to listening to your concerns and guiding your recovery.",
+    "missionTitle": "Our Commitment to You",
+    "missionText1": "At Neurovision Clinic, we focus on your well-being. Our goal is to improve your quality of life through accurate diagnosis, personalized treatments, and care that always puts you first.",
+    "missionText2": "We proudly serve patients from Ranchi, Jharkhand, Bihar, West Bengal, and Chhattisgarh, ensuring you have access to the expert care you deserve.",
     "educationAndTraining": "Education & Training",
     "achievements": "Achievements",
     "specializations": "Specializations",
@@ -121,8 +121,8 @@
     "prabhaName": "Dr. Dibya Prabha",
     "lahreTitle": "Neurologist",
     "prabhaTitle": "Ophthalmologist & Retina Specialist",
-    "lahreBio": "Dr. Yuvraj Lahre is passionate about bringing advanced neurology care to Ranchi and surrounding areas. He believes in treating each patient with empathy and understanding, ensuring they receive the best possible care.",
-    "prabhaBio": "Dr. Dibya Prabha is dedicated to providing cutting-edge eye care to the people of Ranchi and nearby regions. She is known for her compassionate approach and commitment to patient well-being.",
+    "lahreBio": "\"I understand how nerve pain or migraines can disrupt your life. My priority is to listen to your concerns, find the root cause, and help you get your quality of life back.\"",
+    "prabhaBio": "\"Vision issues can be frightening. I am dedicated to providing you with clear explanations, compassionate care, and the most advanced treatments to protect and restore your sight.\"",
     "viewFullProfile": "View full profile →",
     "lahreQualifications": "MBBS, MD Medicine, DM Neurology (AIIMS), Gold Medalist",
     "lahreDegree2": "MD in Medicine",
@@ -159,25 +159,25 @@
   },
   "templates": {
     "condition": {
-      "whatIs": "What is {condition}?",
+      "whatIs": "Understanding {condition}",
       "symptomsOf": "Symptoms of {condition}",
       "causesAndRiskFactors": "Causes & Risk Factors",
       "diagnosticTests": "Diagnostic Tests",
       "treatmentApproach": "Treatment Approach",
       "whenToSeeDoctor": "When to See a Doctor",
-      "clinicalObservations": "Clinical Observations at Neurovision",
-      "standardMedicalLiterature": "Standard medical literature states:",
-      "treatmentOutcomes": "Treatment Outcomes at Neurovision"
+      "clinicalObservations": "How We Treat This at Our Clinic",
+      "standardMedicalLiterature": "What the Research Says",
+      "treatmentOutcomes": "Patient Outcomes at Neurovision"
     },
     "diagnostic": {
-      "whatIs": "What is {test}?",
+      "whatIs": "Understanding {test}",
       "whyItIsDone": "Why is {test} Done?",
       "howItIsPerformed": "How {test} is Performed",
       "howToPrepare": "How to Prepare",
       "relatedConditions": "Related Conditions",
       "relatedConditionsIntro": "{testName} helps diagnose and monitor these conditions. Explore our condition pages for more detailed information about each.",
-      "clinicalObservations": "Clinical Observations at Neurovision",
-      "standardMedicalLiterature": "Standard medical literature states:"
+      "clinicalObservations": "What We Look For",
+      "standardMedicalLiterature": "What the Research Says"
     },
     "symptom": {
       "whenToWorry": "When to Worry",
@@ -185,17 +185,17 @@
       "whichSpecialistToSee": "Which Specialist Should You See?",
       "diagnosticApproach": "Diagnostic Approach",
       "experiencing": "Experiencing {symptom}?",
-      "ctaDescription": "Don't ignore your symptoms. Get expert evaluation from {doctorName} at Neurovision Clinic, Ranchi.",
-      "clinicalObservations": "Clinical Observations at Neurovision",
-      "standardMedicalLiterature": "Standard medical literature states:"
+      "ctaDescription": "Don't ignore your symptoms. Get an expert evaluation from {doctorName} at Neurovision Clinic, Ranchi.",
+      "clinicalObservations": "How We Treat This at Our Clinic",
+      "standardMedicalLiterature": "Understanding the Symptom"
     },
     "specialist": {
-      "whatIsA": "What is a {specialist}?",
+      "whatIsA": "Understanding the Role of a {specialist}",
       "conditionsTreated": "Conditions Treated",
       "servicesOffered": "Services Offered",
       "whyChoose": "Why Choose {doctor} at {clinic}?",
-      "clinicalObservations": "Clinical Observations at Neurovision",
-      "standardMedicalLiterature": "Standard medical literature states:"
+      "clinicalObservations": "How We Care For You",
+      "standardMedicalLiterature": "What the Research Says"
     },
     "location": {
       "doctorServing": "{doctorTitle} Serving {city}",
@@ -230,13 +230,13 @@
     "neurology": {
       "metaTitle": "Neurology Department - Neurovision Clinic",
       "metaDescription": "Explore our advanced neurology services at Neurovision Clinic, offering expert care for brain, spine, and nerve conditions in Ranchi, Jharkhand.",
-      "headerLabel": "Neurology Services",
-      "headerTitle": "Expert Care for Brain, Spine, and Nerve Conditions",
-      "headerSubtitle": "At Neurovision Clinic, we provide advanced neurology services to diagnose and treat a wide range of neurological disorders, serving patients from Ranchi, Jharkhand, and beyond.",
+      "headerLabel": "Neurology Care",
+      "headerTitle": "Expert Care for Your Brain, Spine, and Nerves",
+      "headerSubtitle": "If you are experiencing neurological symptoms, you are not alone. We provide advanced care to help you find relief and improve your quality of life.",
       "departments": [
         {
           "title": "Neurology",
-          "description": "The Neurology Department at Neurovision Clinic is dedicated to providing comprehensive care for a wide range of neurological conditions. Our team of highly skilled neurologists and specialists, led by Dr. Yuvraj Lahre, utilize state-of-the-art diagnostic tools and cutting-edge treatments to address disorders of the brain, spine, and nervous system. From managing chronic conditions like migraines and epilepsy to offering advanced rehabilitation for stroke patients, we are committed to improving the quality of life for our patients. Located in Ranchi, Jharkhand, we serve as a leading center for neurology care in the region. Our services include:",
+          "description": "Living with a neurological condition can be overwhelming. At Neurovision Clinic, our dedicated team led by Dr. Yuvraj Lahre is here to support you. We use advanced diagnostic tools and personalized treatments to help manage and treat conditions of the brain, spine, and nervous system. Whether you need help with chronic migraines, epilepsy, or stroke recovery, our priority is your well-being. Our services include:",
           "services": [
             {
               "name": "Migraine Management",
@@ -327,16 +327,16 @@
     "ophthalmology": {
       "metaTitle": "Ophthalmology Department - Neurovision Clinic",
       "metaDescription": "Explore our advanced ophthalmology services at Neurovision Clinic, offering expert care for eye conditions in Ranchi, Jharkhand.",
-      "headerLabel": "Ophthalmology Services",
-      "headerTitle": "Expert Care for Eye Conditions",
-      "headerSubtitle": "At Neurovision Clinic, we provide advanced ophthalmology services to diagnose and treat a wide range of eye disorders, serving patients from Ranchi, Jharkhand, and beyond.",
+      "headerLabel": "Eye Care",
+      "headerTitle": "Expert Care for Your Vision",
+      "headerSubtitle": "Your sight is precious. We provide advanced ophthalmology services to protect, preserve, and restore your vision with compassionate care.",
       "departments": [
         {
-          "title": "Ophthalmology Department",
-          "description": "The Ophthalmology Department at Neurovision Clinic is at the forefront of eye care, offering advanced diagnostics and personalized treatment plans for a wide range of conditions. Our team of experienced ophthalmologists, led by Dr. Dibya Prabha, specializes in managing complex disorders such as retinal diseases, cataracts, glaucoma, and ocular tumors. With a patient-centered approach, we aim to provide the highest standard of care, ensuring improved outcomes and enhanced quality of life for our patients. Serving Ranchi, Jharkhand, and beyond, we are committed to delivering excellence in ophthalmology. Our services include:",
+          "title": "Comprehensive Eye Care",
+          "description": "Vision problems can be intimidating, but our team, led by Dr. Dibya Prabha, is here to help. We offer advanced diagnostics and personalized treatments for a wide range of eye conditions, prioritizing your comfort and understanding at every step. From routine care to complex retinal treatments, we are dedicated to your eye health. Our services include:",
           "services": [
             {
-              "name": "Retinal Injection",
+              "name": "Targeted Retinal Therapy (Injections)",
               "details": "Administering medications directly into the retina to treat conditions like macular degeneration and diabetic retinopathy.",
               "benefits": [
                 "Effective treatment for retinal diseases",
@@ -345,7 +345,7 @@
               ]
             },
             {
-              "name": "Retinal Laser",
+              "name": "Laser Treatment for Retina",
               "details": "Using laser technology to treat retinal conditions such as diabetic retinopathy and retinal tears.",
               "benefits": [
                 "Precise and targeted treatment",
@@ -354,7 +354,7 @@
               ]
             },
             {
-              "name": "Complex Retinal Surgery",
+              "name": "Advanced Surgery for Retinal Issues",
               "details": "Advanced surgical techniques to repair complex retinal conditions like retinal detachment and macular holes.",
               "benefits": [
                 "High success rates",
@@ -372,7 +372,7 @@
               ]
             },
             {
-              "name": "Fundus Photograph",
+              "name": "Detailed Retina Imaging (Fundus Photo)",
               "details": "High-resolution imaging of the retina to diagnose and monitor eye conditions.",
               "benefits": [
                 "Non-invasive and painless",
@@ -381,7 +381,7 @@
               ]
             },
             {
-              "name": "OCT (Optical Coherence Tomography)",
+              "name": "Advanced Eye Scans (OCT)",
               "details": "Non-invasive imaging for detailed retina and optic nerve analysis.",
               "benefits": [
                 "High-resolution images",
@@ -390,7 +390,7 @@
               ]
             },
             {
-              "name": "OCTA (Optical Coherence Tomography Angiography)",
+              "name": "Blood Flow Imaging (OCTA)",
               "details": "Advanced imaging to visualize blood flow in the retina and choroid.",
               "benefits": [
                 "Non-invasive and detailed",
@@ -399,7 +399,7 @@
               ]
             },
             {
-              "name": "Retinal Detachment",
+              "name": "Retinal Detachment Repair",
               "details": "Specialized care for retinal detachment, including surgical repair.",
               "benefits": [
                 "High success rates",
@@ -408,7 +408,7 @@
               ]
             },
             {
-              "name": "Endophthalmitis",
+              "name": "Severe Eye Infection Treatment (Endophthalmitis)",
               "details": "Treatment for severe eye infections, including antibiotics and surgery.",
               "benefits": [
                 "Prevents vision loss",
@@ -426,7 +426,7 @@
               ]
             },
             {
-              "name": "ARMD (Age-Related Macular Degeneration)",
+              "name": "Macular Degeneration Care (ARMD)",
               "details": "Comprehensive care for ARMD, including medications and laser therapy.",
               "benefits": [
                 "Slows disease progression",
@@ -435,7 +435,7 @@
               ]
             },
             {
-              "name": "Ocular Oncology",
+              "name": "Eye Tumor Care (Ocular Oncology)",
               "details": "Specialized care for eye tumors, including diagnosis and treatment.",
               "benefits": [
                 "Accurate diagnosis",
@@ -683,9 +683,9 @@
       ]
     },
     "services": {
-      "label": "What We Do",
-      "title": "Our Services",
-      "subtitle": "Our specialists provide advanced care for brain, eye, spine, and nerve conditions, helping patients across Jharkhand, Bihar, West Bengal, and Chhattisgarh live healthier.",
+      "label": "How We Can Help",
+      "title": "Care Designed for Your Needs",
+      "subtitle": "Our specialists provide advanced care for brain, eye, spine, and nerve conditions, helping you live a healthier, pain-free life.",
       "conditionsWeTreat": "Conditions We Treat:",
       "askButton": "Book a Consultation",
       "items": [
@@ -760,9 +760,9 @@
       "buttonText": "Book an Appointment"
     },
     "benefits": {
-      "label": "Why Choose Us",
-      "title": "Experience the Neurovision Difference",
-      "subtitle": "Board-certified specialists, advanced diagnostics, and affordable care — discover why patients across Jharkhand and neighboring states trust Neurovision for their health.",
+      "label": "Why Patients Trust Us",
+      "title": "Your Health is Our Priority",
+      "subtitle": "Board-certified specialists, advanced diagnostics, and compassionate care — discover why patients across the region trust us with their well-being.",
       "items": [
         {
           "title": "Expert Doctors",
@@ -842,7 +842,7 @@
       "subtitle": "1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217"
     },
     "infoLanding": {
-      "heading": "Why Neurovision Excels",
+      "heading": "Why Patients Choose Us",
       "buttonText": "Book an Appointment",
       "strengths": [
         {
