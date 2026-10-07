@@ -39,8 +39,8 @@ const FLAG_FAST = args.has("--fast");
 const FLAG_DRY_RUN = args.has("--dry-run");
 const MODEL = FLAG_FAST ? "deepseek-v4-flash" : "deepseek-v4-pro";
 const MAX_RPS = 1; // requests per second
-const OPENAI_API_KEY='sk-93f06e795efa4870a27c905f40b6e25b'
-const DEEPSEEK_API_KEY='sk-93f06e795efa4870a27c905f40b6e25b'
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
+const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY;
 // ─── Barrel files (only re-export from numbered files — skip migration) ───
 const BARREL_FILES = new Set([
   "conditions.ts",
