@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import React from 'react';
 import type { LucideProps } from 'lucide-react';
+import { getWhatsAppUrl } from '@/lib/seo-pages/constants';
 
 const WhatsAppIcon = ({ ...props }: LucideProps) => (
   <svg
@@ -15,16 +16,24 @@ const WhatsAppIcon = ({ ...props }: LucideProps) => (
   </svg>
 );
 
-const BookAppointmentBtn = ({ buttonText = "Book an Appointment", className = "" }: { buttonText?: string; className?: string }) => {
+const BookAppointmentBtn = ({
+  buttonText = "Book an Appointment",
+  className = "",
+  message = "Hi, I want to book an appointment at Neurovision Clinic, Ranchi.",
+}: {
+  buttonText?: string;
+  className?: string;
+  message?: string;
+}) => {
   return (
     <Link
-      href="https://wa.me/919955707207"
+      href={getWhatsAppUrl(message)}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center px-4 py-2 sm:px-6 sm:py-3 bg-green-700 text-white rounded-full transition-all hover:bg-primary/90 text-sm sm:text-base ${className}`}
+      className={`inline-flex items-center justify-center px-4 py-2 sm:px-6 sm:py-3 bg-green-700 text-white rounded-full transition-all hover:bg-green-800 text-sm sm:text-base font-medium ${className}`}
     >
-      <WhatsAppIcon className="mr-2 size-4 sm:size-5 text-white" />
-      {buttonText}
+      <WhatsAppIcon className="mr-2 size-4 sm:size-5 text-white shrink-0" />
+      <span>{buttonText}</span>
     </Link>
   );
 };

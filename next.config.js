@@ -66,6 +66,16 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/dr-yuvraj-lahre",
+        destination: "/dr-yuvraj-lahre-neurologist-ranchi",
+        permanent: true,
+      },
+      {
+        source: "/dr-dibya-prabha",
+        destination: "/dr-dibya-prabha-ophthalmologist-ranchi",
+        permanent: true,
+      },
+      {
         source: "/en",
         destination: "/",
         permanent: true,

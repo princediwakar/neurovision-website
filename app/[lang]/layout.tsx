@@ -9,6 +9,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { Navbar } from "@/components/sections/navbar";
 import SiteFooter from "@/components/sections/site-footer";
+import MobileActionBar from "@/components/sections/mobile-action-bar";
 
 import "../globals.css";
 
@@ -83,6 +84,7 @@ export default async function LangLayout({
             <Navbar lang={lang} />
             <main className="pt-20">{children}</main>
             <SiteFooter lang={lang} />
+            <MobileActionBar lang={lang} />
           </NextIntlClientProvider>
           <SWUpdateToast />
         </ThemeProvider>

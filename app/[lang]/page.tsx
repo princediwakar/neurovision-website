@@ -1,26 +1,18 @@
 import HeroSection from '@/components/sections/hero-section'
 import StatsBar from '@/components/sections/stats-bar'
 import { getGalleryImages } from '@/utils/getGalleryImages'
-import MaxWidthWrapper from '@/components/shared/max-width-wrapper'
-import { HeaderSection } from '@/components/shared/header-section'
 import { getFeaturedHomepageConditions } from '@/lib/seo-pages/featured-pages'
-import ConditionGlowCard from '@/components/seo/condition-glow-card'
+import { resolveSlug } from '@/lib/seo-pages/registry'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import Image from 'next/image'
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 
-// Above fold — SSR for SEO-critical medical content
-import Services from '@/components/sections/services';
 import Doctors from '@/components/sections/doctors';
-import Benefits from '@/components/sections/benefits';
-import FAQSection from '@/components/sections/faq';
-
-// Server components — contribute zero JS to client bundle
+import ConditionsSwitcher from '@/components/sections/conditions-switcher';
 import Testimonials from '@/components/sections/testimonials';
+import FAQSection from '@/components/sections/faq';
 import CTA from '@/components/sections/cta';
 
-// Below fold — lazy client wrappers (interactive, loaded on scroll)
 import GalleryCarousel from '@/components/sections/gallery-lazy';
 import MapAddress from '@/components/sections/map-lazy';
 
@@ -73,53 +65,69 @@ const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
   const { lang } = await params;
   setRequestLocale(lang);
   const images = await getGalleryImages();
-  const featuredConditions = getFeaturedHomepageConditions(lang);
-  const t = await getTranslations("homepage");
+  const featuredConditions = getFeaturedHomepageConditions(lang).map((c) => ({
+    slug: c.slug,
+    shortName: c.shortName,
+    department: c.department,
+  }));
+
+  const isHi = lang === "hi";
+  const diagnostics = [
+    {
+      slug: resolveSlug("eeg-test-in-ranchi", lang),
+      label: isHi ? "EEG जांच (मिर्गी व ब्रेन)" : "EEG Test (Seizures & Brain)",
+      department: "neurology" as const,
+    },
+    {
+      slug: resolveSlug("nerve-conduction-study-in-ranchi", lang),
+      label: isHi ? "नर्व कंडक्शन स्टडी (NCS)" : "Nerve Conduction Study (NCS)",
+      department: "neurology" as const,
+    },
+    {
+      slug: resolveSlug("vep-test-in-ranchi", lang),
+      label: isHi ? "VEP टेस्ट (ऑप्टिक नर्व)" : "VEP Test (Optic Nerve)",
+      department: "neurology" as const,
+    },
+    {
+      slug: resolveSlug("mri-scan-in-ranchi", lang),
+      label: isHi ? "MRI एवं ब्रेन इमेजिंग" : "MRI & Brain Imaging",
+      department: "neurology" as const,
+    },
+    {
+      slug: resolveSlug("oct-scan-in-ranchi", lang),
+      label: isHi ? "OCT रेटिना स्कैन" : "OCT Retina Scan",
+      department: "ophthalmology" as const,
+    },
+    {
+      slug: resolveSlug("octa-scan-in-ranchi", lang),
+      label: isHi ? "OCTA रेटिनल एंजियोग्राफी" : "OCTA Scan",
+      department: "ophthalmology" as const,
+    },
+    {
+      slug: resolveSlug("retinal-laser-treatment-in-ranchi", lang),
+      label: isHi ? "रेटिना लेज़र उपचार" : "Retinal Laser Treatment",
+      department: "ophthalmology" as const,
+    },
+    {
+      slug: resolveSlug("vitrectomy-in-ranchi", lang),
+      label: isHi ? "विट्रेक्टॉमी (रेटिना सर्जरी)" : "Vitrectomy Surgery",
+      department: "ophthalmology" as const,
+    },
+  ];
 
   return (
     <div>
       <HeroSection lang={lang} />
       <StatsBar lang={lang} />
-      <Services lang={lang} />
       <Doctors lang={lang} />
-      <section className="py-12 sm:py-16 lg:py-20">
-        <MaxWidthWrapper>
-          <HeaderSection
-            label={t("conditionsLabel")}
-            title={t("conditionsTitle")}
-            subtitle={t("conditionsSubtitle")}
-          />
-
-          <div className="mt-12 space-y-10">
-            {[
-              { dept: "neurology" as const, labelKey: "neuroHeading" },
-              { dept: "ophthalmology" as const, labelKey: "eyeHeading" },
-            ].map(({ dept, labelKey }) => {
-              const group = featuredConditions.filter((c) => c.department === dept);
-              return (
-                <div key={dept}>
-                  <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-4">
-                    {t(labelKey)}
-                  </h3>
-                  <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                    {group.map((c) => (
-                      <ConditionGlowCard key={c.slug} {...c} lang={lang} />
-                    ))}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </MaxWidthWrapper>
-      </section>
-      <Benefits lang={lang} />
-      <Testimonials lang={lang} />
+      <ConditionsSwitcher lang={lang} conditions={featuredConditions} diagnostics={diagnostics} />
+      <Testimonials lang={lang} limit={4} />
       <GalleryCarousel images={images} lang={lang} />
       <FAQSection lang={lang} />
       <MapAddress lang={lang} />
       <CTA lang={lang} />
     </div>
-  )
-}
+  );
+};
 
-export default HomePage
+export default HomePage;

@@ -11,7 +11,9 @@
     "contactUs": "Contact Us",
     "callNow": "Call Now",
     "callToBook": "Call {phone}",
-    "whatsappUs": "WhatsApp Us"
+    "whatsappUs": "WhatsApp Us",
+    "directions": "Directions",
+    "getDirections": "Get Directions"
   },
   "footer": {
     "quickLinks": "Quick Links",
@@ -56,9 +58,9 @@
   },
   "homepage": {
     "conditionsTitle": "Find Relief for Your Symptoms",
-    "metaTitle": "Neurovision Clinic - Best Neurologist in Ranchi | Dr. Yuvraj Lahre | Epilepsy & Migraine Care",
-    "metaDescription": "Neurovision Clinic offers expert neurology and ophthalmology care in Ranchi. Specializing in epilepsy, migraine, and neurological disorders. Book your appointment with Dr. Yuvraj Lahre, top neurologist in Ranchi.",
-    "metaKeywords": "neurologist Ranchi, eye specialist Jharkhand, retina care Bihar, spine doctor West Bengal, brain specialist Chhattisgarh, neurology clinic, ophthalmology clinic, Neurovision Clinic",
+    "metaTitle": "Neurovision Clinic Ranchi | Neurologist & Eye Specialist",
+    "metaDescription": "Consult Dr. Yuvraj Lahre (DM Neurology, AIIMS) & Dr. Dibya Prabha (MS, LV Prasad Retina Fellow) in Neori, Ranchi. Call +91 99557 07207 or WhatsApp.",
+    "metaKeywords": "neurologist Ranchi, Dr. Yuvraj Lahre, Dr. Dibya Prabha, eye specialist Ranchi, retina specialist Jharkhand, Neurovision Clinic",
     "conditionsLabel": "How We Can Help",
     "conditionsSubtitle": "From migraines to retinal issues, our specialists provide expert care designed to help you regain your health and comfort.",
     "neuroHeading": "Brain & Nerve Conditions",
@@ -218,7 +220,9 @@
       "specializationsAndExpertise": "Specializations & Expertise",
       "achievementsAndRecognition": "Achievements & Recognition",
       "bookAppointmentWith": "Book an Appointment with {doctor}",
-      "visitClinic": "Visit {clinic}, Ranchi. Open Mon–Sat, 9 AM – 8 PM."
+      "visitClinic": "Visit {clinic}, Ranchi. Open Mon–Sat, 9 AM – 8 PM.",
+      "clinicHoursAddress": "Mon–Sat, 9 AM – 8 PM · Vikas Sadar, Neori, Ranchi",
+      "patientReviews": "Patient Feedback"
     }
   },
   "notFound": {
@@ -552,7 +556,7 @@
             "Request deletion of your data, subject to legal and medical retention requirements.",
             "Opt-out of non-essential communications.",
             "Withdraw consent for data processing, where applicable.",
-            "To exercise these rights, contact us at hello@neurovision.app."
+            "To exercise these rights, contact us at hello@neurovisionhospital.com."
           ]
         },
         {
@@ -571,8 +575,8 @@
           "heading": "9. Contact Us",
           "body": [
             "If you have any questions about this Privacy Policy, please contact us at:",
-            "hello@neurovision.app",
-            "Phone: +91 8983229469",
+            "hello@neurovisionhospital.com",
+            "Phone: +91 99557 07207",
             "Address: 1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217"
           ]
         }
@@ -652,8 +656,8 @@
           "heading": "10. Contact Us",
           "body": [
             "If you have any questions about these Terms of Service, please contact us at:",
-            "hello@neurovision.app",
-            "Phone: +91 8983229469",
+            "hello@neurovisionhospital.com",
+            "Phone: +91 99557 07207",
             "Address: 1st floor, above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217"
           ]
         }
@@ -672,10 +676,11 @@
       "statesLabel": "States Served"
     },
     "hero": {
+      "locationHours": "Vikas Sadar, Neori, Ranchi · Mon–Sat, 9 AM – 8 PM",
       "heading": "Expert Care for <highlight>Brain, Eyes & Spine</highlight> in Ranchi",
-      "description": "Neurovision's trusted specialists deliver world-class neurology and ophthalmology care in Ranchi, Jharkhand, serving patients from Jharkhand, Bihar, West Bengal, and Chhattisgarh. Book instantly on WhatsApp.",
-      "trustBadge": "Trusted Across the Region | Board-Certified Specialists",
-      "bookButton": "Book an Appointment",
+      "description": "Consult Dr. Yuvraj Lahre (DM Neurology, AIIMS) & Dr. Dibya Prabha (MS, FICO, LV Prasad Retina Fellow) at Neurovision Clinic. Call, WhatsApp, or get directions in one tap.",
+      "trustBadge": "Trusted Across Jharkhand, Bihar, West Bengal & Chhattisgarh · Board-Certified Specialists",
+      "bookButton": "WhatsApp Us",
       "slideLabels": [
         "Brain Care",
         "Eye Care",
@@ -740,19 +745,36 @@
       ]
     },
     "doctors": {
-      "label": "The Neurovision Difference",
-      "title": "Our Specialists",
-      "subtitle": "Board-certified experts with training from India's top medical institutions including AIIMS, bringing world-class care to Ranchi.",
+      "label": "Meet Your Specialists",
+      "title": "Choose Your Doctor in Ranchi",
+      "subtitle": "Trained at AIIMS Bhubaneswar and LV Prasad Eye Institute Hyderabad — consult directly with the right specialist.",
+      "neuroTag": "Brain, Spine & Nerve",
+      "eyeTag": "Eye, Cataract & Retina",
+      "opdHours": "OPD: Mon–Sat, 9 AM – 8 PM · Neori, Ranchi",
+      "directions": "Directions",
+      "whatsappDoctor": "WhatsApp",
       "descriptions": [
-        "Specializes in neurology, providing expert care for brain, spine, and nerve conditions.",
-        "Specializes in ophthalmology, offering advanced care for eye and retina conditions."
+        "DM Neurology (AIIMS) & Gold Medalist treating migraines, epilepsy, stroke, spine pain, Parkinson's, and nerve disorders.",
+        "MS Ophthalmology, FICO (UK) & LV Prasad Retina Fellow treating cataracts, diabetic retinopathy, glaucoma, and retinal detachment."
       ],
       "consultButton": "Book Now",
-      "learnMore": "Learn more →",
+      "learnMore": "Full Profile",
       "lahreName": "Dr. Yuvraj Lahre",
       "lahreCredentials": "MBBS, MD Medicine (RIMS Ranchi), DM Neurology (AIIMS Bhubaneswar), Gold Medalist",
       "prabhaName": "Dr. Dibya Prabha",
       "prabhaCredentials": "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous (LV Prasad Eye Institute, Hyderabad)"
+    },
+    "conditionsSwitcher": {
+      "label": "Conditions & Diagnostics",
+      "title": "Brain, Nerve & Eye Care Under One Roof",
+      "subtitle": "Select a specialty to jump straight to the condition or diagnostic test you need.",
+      "neuroTab": "Neurology (Dr. Lahre)",
+      "eyeTab": "Eye & Retina (Dr. Prabha)",
+      "neuroConditionsTitle": "Brain, Spine & Nerve Conditions",
+      "eyeConditionsTitle": "Eye & Retinal Conditions",
+      "diagnosticsTitle": "Key Diagnostics & Procedures",
+      "viewAllNeuro": "Explore Neurology Department →",
+      "viewAllEye": "Explore Eye Department →"
     },
     "cta": {
       "heading": "Book Your Visit Today",
@@ -824,7 +846,9 @@
     "testimonials": {
       "label": "Patient Stories",
       "title": "Hear from Our Patients",
-      "subtitle": "Discover how Neurovision has made a difference in the lives of our patients.",
+      "subtitle": "Real recovery stories from patients across Jharkhand, Bihar, West Bengal & Chhattisgarh.",
+      "googleReviewsLahre": "Dr. Lahre on Google Maps",
+      "googleReviewsPrabha": "Dr. Prabha on Google Maps",
       "reviews": {
         "ramesh": "I struggled with chronic migraines for years. Dr. Yuvraj Lahre's treatment plan finally gave me relief. I can't thank him enough!",
         "sunita": "After my retinal detachment, I thought I'd never see clearly again. Dr. Dibya Prabha's surgery restored my vision. She's a miracle worker!",

@@ -21,11 +21,11 @@ const CONDITION_SLUGS: string[][] = [
   // Eye Care
   ["glaucoma-treatment-in-ranchi", "cataract-surgery-in-ranchi", "diabetic-retinopathy-treatment-in-ranchi", "retinal-detachment-surgery-in-ranchi"],
   // Nerve Care
-  ["neuropathy-treatment-in-ranchi", "carpal-tunnel-treatment-in-ranchi", "neuropathy-treatment-in-ranchi"],
+  ["neuropathy-treatment-in-ranchi", "carpal-tunnel-treatment-in-ranchi", "nerve-conduction-study-in-ranchi"],
   // Retina Care
   ["retinal-detachment-surgery-in-ranchi", "macular-degeneration-treatment-in-ranchi", "diabetic-retinopathy-treatment-in-ranchi"],
   // Spine Care
-  ["spine-treatment-in-ranchi", "spine-treatment-in-ranchi", "spine-treatment-in-ranchi", "spine-treatment-in-ranchi"],
+  ["spine-treatment-in-ranchi", "back-pain-specialist-in-ranchi", "spine-doctor-in-ranchi", "spine-treatment-in-ranchi"],
 ];
 
 export default async function Services({ lang }: { lang?: string }) {

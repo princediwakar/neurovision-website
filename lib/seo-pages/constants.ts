@@ -8,6 +8,7 @@ export const CLINIC = {
   email: "hello@neurovisionhospital.com",
   phone: "+91 99557 07207",
   phoneDisplay: "+91 99557 07207",
+  telHref: "tel:+919955707207",
   whatsapp: "https://wa.me/919955707207",
   address: {
     street: "1st Floor, Above DCB Bank, Vikas Sadar, Neori",
@@ -18,20 +19,20 @@ export const CLINIC = {
     full: "1st Floor, Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217",
   },
   geo: {
-    latitude: 23.3441,
-    longitude: 85.3096,
+    latitude: 23.4423,
+    longitude: 85.4287,
   },
-  mapsUrl: "https://maps.app.goo.gl/BU8Ki6cBFhZVH81V7",
+  mapsUrl: "https://maps.app.goo.gl/GsXUfQdjPbV964Wm8",
   placeId: "ChIJqUX6OePl9DkR4D6kkVGPmjg",
   maps: {
-    lahre: "https://share.google/RKYcHWMq8fWQUB7cV",
-    prabha: "https://share.google/vgzSXWnbULqZp7EBT",
-    clinic: "https://maps.app.goo.gl/BU8Ki6cBFhZVH81V7",
+    lahre: "https://maps.app.goo.gl/GsXUfQdjPbV964Wm8",
+    prabha: "https://maps.app.goo.gl/UxPFiaNHaTU71ERa7",
+    clinic: "https://maps.app.goo.gl/GsXUfQdjPbV964Wm8",
     lahrePlaceId: "ChIJV1q_-yvh9DkRimUJu3R20fI",
     prabhaPlaceId: "ChIJqUX6OePl9DkR4D6kkVGPmjg",
   },
   mapsEmbedUrl:
-    "https://maps.google.com/maps?q=23.3441,85.3096&z=16&output=embed",
+    "https://maps.google.com/maps?q=23.4423,85.4287&z=16&output=embed",
   reviewUrl:
     "https://search.google.com/local/writereview?placeid=ChIJqUX6OePl9DkR4D6kkVGPmjg",
   hours: {
@@ -116,4 +117,9 @@ export function getClinicianName(clinician: Clinician, lang: string): string {
   if (clinician === "dr-lahre") return lang === "hi" ? "डॉ. युवराज लाहरे" : DOCTORS.lahre.name;
   if (clinician === "dr-prabha") return lang === "hi" ? "डॉ. दिब्या प्रभा" : DOCTORS.prabha.name;
   return lang === "hi" ? "न्यूरोविज़न क्लिनिक" : CLINIC.name;
+}
+
+export function getWhatsAppUrl(message?: string): string {
+  if (!message) return CLINIC.whatsapp;
+  return `${CLINIC.whatsapp}?text=${encodeURIComponent(message)}`;
 }

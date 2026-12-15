@@ -45,7 +45,7 @@ export async function fetchGscData(
       startDate,
       endDate,
       dimensions: ['query', 'page'],
-      rowLimit: 500, // Top 500 queries/pages
+      rowLimit: 5000, // Fetch up to 5000 query/page combinations
     },
   });
 
@@ -90,21 +90,20 @@ export function identifyOpportunities(rows: GscRow[]): Opportunity[] {
     };
   });
 
-  // 1. Filter out pure navigational/brand queries 
-  // (We shouldn't optimize meta tags for queries like "neurovision" where intent is just to find the homepage)
+  // 1. Filter out pure clinic-brand queries (keep "neurologist", "neurology", "neuropathy", etc.)
   const nonBrand = scored.filter(row => {
     const q = row.query.toLowerCase();
-    return !q.includes('neurovision') && !q.includes('neuro');
+    return !q.includes('neurovision') && !q.includes('neuro vision');
   });
 
   // 2. Identify real gaps: 
-  // - The page must be ranking reasonably well (Position <= 30) OR have decent volume (Impressions >= 10)
+  // - The page must be ranking reasonably well (Position <= 30) OR have decent volume (Impressions >= 25)
   // - The actual CTR is significantly lower than expected CTR
   const opportunities = nonBrand.filter(row => 
-    (row.position <= 30 || row.impressions >= 10) && 
+    (row.position <= 30 || row.impressions >= 25) && 
     (row.ctr < getExpectedCtr(row.position) * 0.5) // Less than half of expected CTR
   );
   
-  // 3. Sort by missed clicks, but for low-traffic sites, impressions dominate
-  return opportunities.sort((a, b) => b.opportunityScore - a.opportunityScore || b.impressions - a.impressions).slice(0, 10);
+  // 3. Sort by missed clicks, returning top 50 opportunities
+  return opportunities.sort((a, b) => b.opportunityScore - a.opportunityScore || b.impressions - a.impressions).slice(0, 50);
 }

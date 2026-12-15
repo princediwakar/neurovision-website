@@ -8,6 +8,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import Image from "next/image";
 import LanguageSwitcher from "../shared/language-switcher";
+import { CLINIC } from "@/lib/seo-pages/constants";
 
 type NavKey = "doctors" | "neurology" | "ophthalmology" | "videos";
 
@@ -100,19 +101,29 @@ export const Navbar = ({
               </div>
             </div>
 
-            {/* Hamburger Icon - Force layout protection with flex-shrink-0 */}
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="lg:hidden flex-shrink-0 p-3 -mr-2 rounded-md text-foreground hover:bg-muted transition-colors z-50 relative"
-              aria-expanded={isOpen}
-              aria-label="Toggle menu"
-            >
-              {isOpen ? (
-                <X className="h-6 w-6" aria-hidden="true" />
-              ) : (
-                <Menu className="h-6 w-6" aria-hidden="true" />
-              )}
-            </button>
+            {/* Mobile Call + Hamburger */}
+            <div className="lg:hidden flex items-center gap-2 z-50 relative">
+              <a
+                href={CLINIC.telHref}
+                aria-label={cta("callNow")}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary text-primary-foreground text-xs font-semibold rounded-full shadow-sm"
+              >
+                <Phone className="h-3.5 w-3.5" />
+                <span>{cta("callNow")}</span>
+              </a>
+              <button
+                onClick={() => setIsOpen(!isOpen)}
+                className="flex-shrink-0 p-2.5 -mr-1 rounded-md text-foreground hover:bg-muted transition-colors"
+                aria-expanded={isOpen}
+                aria-label="Toggle menu"
+              >
+                {isOpen ? (
+                  <X className="h-6 w-6" aria-hidden="true" />
+                ) : (
+                  <Menu className="h-6 w-6" aria-hidden="true" />
+                )}
+              </button>
+            </div>
           </div>
         </nav>
       </header>

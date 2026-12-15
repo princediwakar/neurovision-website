@@ -2,6 +2,7 @@ import fs from 'fs/promises';
 import path from 'path';
 import { fetchGscData, identifyOpportunities } from './seo-analyzer';
 import { generateSeoRecommendations } from './ai-engine';
+import { getAllSlugs } from '../../lib/seo-pages/registry';
 
 // Recursively map out the Next.js app directory to find all pages
 async function getSiteMap(dir: string, base: string = ''): Promise<string[]> {
@@ -42,10 +43,10 @@ async function fetchCurrentMetadata(url: string) {
 async function main() {
   const SITE_URL = process.env.GSC_PROPERTY_URL || 'sc-domain:neurovisionhospital.com';
   
-  // Last 7 days
+  // Last 90 days for statistically meaningful local-clinic data
   const endDate = new Date().toISOString().split('T')[0];
   const startDateObj = new Date();
-  startDateObj.setDate(startDateObj.getDate() - 7);
+  startDateObj.setDate(startDateObj.getDate() - 90);
   const startDate = startDateObj.toISOString().split('T')[0];
 
   try {
@@ -86,8 +87,13 @@ async function main() {
       })
     );
 
-    const siteMap = await getSiteMap(path.resolve(process.cwd(), 'app'));
-    console.log(`Discovered ${siteMap.length} existing Next.js routes.`);
+    const staticRoutes = await getSiteMap(path.resolve(process.cwd(), 'app'));
+    const dynamicRoutes = [
+      ...getAllSlugs('en').map((s) => `/${s}`),
+      ...getAllSlugs('hi').map((s) => `/hi/${s}`),
+    ];
+    const siteMap = [...staticRoutes, ...dynamicRoutes];
+    console.log(`Discovered ${staticRoutes.length} app routes and ${dynamicRoutes.length} dynamic SEO routes.`);
 
     const plan = await generateSeoRecommendations(enrichedOpportunities, siteMap);
     

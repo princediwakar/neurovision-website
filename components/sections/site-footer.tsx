@@ -5,6 +5,7 @@ import { ThemeToggle } from "../ThemeToggle";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
+import { CLINIC } from "@/lib/seo-pages/constants";
 
 interface FooterLink {
   title: string;
@@ -110,7 +111,7 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
           </h3>
           <div className="mt-2 flex gap-2">
             <Link
-              href="https://maps.app.goo.gl/PD9U5XX71NtYhjDFA"
+              href={CLINIC.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
@@ -120,16 +121,16 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
           </div>
           <div className="mt-2 flex items-center gap-2">
             <a
-              href="tel:+919955707207"
+              href={CLINIC.telHref}
               className="text-sm text-muted-foreground hover:text-primary transition-colors"
             >
-              +91 99557 07207
+              {CLINIC.phoneDisplay}
             </a>
           </div>
         </div>
       </MaxWidthWrapper>
 
-      <div className="py-6 border-t border-border">
+      <div className="py-6 pb-24 md:pb-6 border-t border-border">
         <MaxWidthWrapper className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
           <p className="text-sm text-center text-muted-foreground sm:text-left">
             &copy; {new Date().getFullYear()} {tcommon("copyright")}
