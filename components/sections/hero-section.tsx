@@ -1,4 +1,5 @@
 import BookAppointmentBtn from "../BookAppointmentBtn";
+import OnlineBookingBtn from "../OnlineBookingBtn";
 import HeroCarousel from "./hero-carousel";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { getTranslations } from "next-intl/server";
@@ -49,10 +50,11 @@ export default async function HeroLanding({ lang }: { lang?: string }) {
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
+            <OnlineBookingBtn buttonText={cta("bookOnline")} />
             <BookAppointmentBtn buttonText={t("bookButton")} message={waMessage} />
             <a
               href={CLINIC.telHref}
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:py-3 rounded-full bg-primary text-primary-foreground font-semibold text-sm sm:text-base hover:bg-primary/90 transition-colors shadow-sm"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:py-3 rounded-full border border-primary/40 bg-primary/10 text-primary font-semibold text-sm sm:text-base hover:bg-primary/20 transition-colors"
             >
               <Phone className="size-4 shrink-0" />
               <span>{CLINIC.phoneDisplay}</span>

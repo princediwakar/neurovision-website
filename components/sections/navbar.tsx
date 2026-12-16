@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
 import BookAppointmentBtn from "../BookAppointmentBtn";
+import OnlineBookingBtn from "../OnlineBookingBtn";
 import { ThemeToggle } from "../ThemeToggle";
 import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
@@ -93,11 +94,12 @@ export const Navbar = ({
                 <ThemeToggle />
                 <a 
                   href="tel:+919955707207" 
-                  className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 bg-primary/10 text-primary hover:bg-primary hover:text-primary-foreground text-sm font-semibold rounded-full transition-all duration-300 shadow-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary hover:bg-primary hover:text-primary-foreground text-sm font-semibold rounded-full transition-all duration-300 shadow-sm"
                 >
                   <Phone className="h-4 w-4" />
                   <span>99557 07207</span>
                 </a>
+                <OnlineBookingBtn buttonText={cta("bookShort")} className="!px-4 !py-2 !text-sm" />
               </div>
             </div>
 
@@ -156,8 +158,9 @@ export const Navbar = ({
             <div className="flex flex-col items-center space-y-6 w-full pb-12">
               <LanguageSwitcher currentLang={lang} enHref={enHref} hiHref={hiHref} />
               <ThemeToggle />
-              <div className="w-full max-w-[280px]">
-                <BookAppointmentBtn buttonText={cta("bookAppointment")} className="w-full" />
+              <div className="w-full max-w-[280px] flex flex-col gap-3">
+                <OnlineBookingBtn buttonText={cta("bookOnline")} className="w-full" />
+                <BookAppointmentBtn buttonText={cta("whatsappUs")} className="w-full" />
               </div>
             </div>
           </div>

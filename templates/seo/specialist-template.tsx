@@ -8,11 +8,13 @@ import ConditionCard from "@/components/seo/condition-card";
 import ServiceCard from "@/components/seo/service-card";
 import FaqSection from "@/components/seo/faq-section";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
+import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 
 export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeoPage; lang: string }) {
   const t = useTranslations("templates.specialist");
   const td = useTranslations("doctors");
   const tcl = useTranslations("clinic");
+  const ta = useTranslations("cta");
   const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : td("prabhaName");
   return (
     <article itemScope itemType="https://schema.org/Physician">
@@ -21,8 +23,9 @@ export default function SpecialistTemplate({ page, lang }: { page: SpecialistSeo
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
           <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6 break-words">{page.hero.title}</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
-          <div className="mt-8">
-            <BookAppointmentBtn />
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <OnlineBookingBtn buttonText={ta("bookOnline")} clinician={page.clinician} />
+            <BookAppointmentBtn buttonText={ta("whatsappUs")} />
           </div>
         </div>
       </section>

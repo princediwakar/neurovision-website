@@ -1,25 +1,14 @@
 import type { MetadataRoute } from "next";
 
-// Block AI crawlers and aggressive scraping bots that burn server/data cache read quota
+// Block aggressive scrapers and training crawlers while allowing search, social previews, and AI discovery
 const BLOCKED_BOTS = [
-  // AI Crawlers & Scrapers
-  "GPTBot",
-  "ChatGPT-User",
   "CCBot",
-  "ClaudeBot",
-  "anthropic-ai",
-  "Claude-Web",
   "Bytespider",
-  "FacebookBot",
-  "Meta-ExternalAgent",
-  "Google-Extended",
-  "PerplexityBot",
   "Amazonbot",
   "cohere-ai",
   "Diffbot",
   "ImagesiftBot",
   "Omgilibot",
-  "YouBot",
   // Aggressive SEO & Scraping Crawlers
   "PetalBot",
   "AhrefsBot",

@@ -5,6 +5,7 @@ import RelatedPages from "@/components/seo/related-pages";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
+import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 
 export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; lang: string }) {
   const t = useTranslations("templates.symptom");
@@ -19,8 +20,9 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
           <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6 break-words">{page.hero.title}</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
-          <div className="mt-8">
-            <BookAppointmentBtn />
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <OnlineBookingBtn buttonText={tc("bookOnline")} clinician={page.clinician} />
+            <BookAppointmentBtn buttonText={tc("whatsappUs")} />
           </div>
         </div>
       </section>
@@ -74,9 +76,10 @@ export default function SymptomTemplate({ page, lang }: { page: SymptomSeoPage; 
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold mb-4">{t("experiencing", { symptom: symptomName })}</h2>
           <p className="text-primary-foreground/90 mb-6">{t("ctaDescription", { doctorName })}</p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">{tc("callToBook", { phone: "+91 99557 07207" })}</a>
-            <a href="https://wa.me/919955707207" className="bg-green-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-800 dark:bg-green-800 dark:hover:bg-green-700 transition-colors">{tc("whatsappUs")}</a>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <OnlineBookingBtn buttonText={tc("bookOnline")} clinician={page.clinician} variant="inverted" />
+            <a href="tel:+919955707207" className="border border-white/60 bg-white/15 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/25 transition-colors">{tc("callToBook", { phone: "+91 99557 07207" })}</a>
+            <a href="https://wa.me/919955707207" className="bg-green-700 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-800 dark:bg-green-800 dark:hover:bg-green-700 transition-colors">{tc("whatsappUs")}</a>
           </div>
         </div>
       </section>

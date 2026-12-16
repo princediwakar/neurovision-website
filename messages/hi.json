@@ -8,6 +8,8 @@
   },
   "cta": {
     "bookAppointment": "अपॉइंटमेंट बुक करें",
+    "bookOnline": "ऑनलाइन स्लॉट बुक करें",
+    "bookShort": "स्लॉट बुक",
     "contactUs": "संपर्क करें",
     "callNow": "कॉल करें",
     "callToBook": "{phone} पर कॉल करें",

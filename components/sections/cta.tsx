@@ -1,4 +1,5 @@
 import BookAppointmentBtn from "../BookAppointmentBtn";
+import OnlineBookingBtn from "../OnlineBookingBtn";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { getTranslations } from "next-intl/server";
 import { CLINIC } from "@/lib/seo-pages/constants";
@@ -25,9 +26,10 @@ export default async function CTA({ lang }: { lang?: string }) {
               {t("description")}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <OnlineBookingBtn buttonText={cta("bookOnline")} variant="inverted" />
               <a
                 href={CLINIC.telHref}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-white text-blue-700 px-6 py-3 text-sm sm:text-base font-semibold shadow-sm hover:bg-blue-50 transition-colors"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/60 bg-white/15 backdrop-blur-sm text-white px-5 py-3 text-sm sm:text-base font-semibold hover:bg-white/25 transition-colors"
               >
                 <Phone className="size-4 shrink-0" />
                 <span>{cta("callToBook", { phone: CLINIC.phoneDisplay })}</span>

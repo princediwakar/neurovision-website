@@ -5,6 +5,8 @@ import { HeaderSection } from "../shared/header-section";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
+import OnlineBookingBtn from "@/components/OnlineBookingBtn";
+import type { Clinician } from "@/lib/seo-pages/types";
 import { CLINIC } from "@/lib/seo-pages/constants";
 import { ArrowRight, Clock, MapPin, Phone } from "lucide-react";
 
@@ -17,6 +19,7 @@ export default async function MeetTheDoctors({ lang = "en" }: { lang?: string })
   const doctors = [
     {
       name: t("lahreName"),
+      clinician: "dr-lahre" as Clinician,
       tag: t("neuroTag"),
       credentials: t("lahreCredentials"),
       image: "/_static/illustrations/yuvraj.jpeg",
@@ -36,6 +39,7 @@ export default async function MeetTheDoctors({ lang = "en" }: { lang?: string })
     },
     {
       name: t("prabhaName"),
+      clinician: "dr-prabha" as Clinician,
       tag: t("eyeTag"),
       credentials: t("prabhaCredentials"),
       image: "/_static/illustrations/dibya.jpeg",
@@ -116,6 +120,11 @@ export default async function MeetTheDoctors({ lang = "en" }: { lang?: string })
                   </div>
 
                   <div className="pt-4 border-t border-border flex flex-wrap items-center gap-2">
+                    <OnlineBookingBtn
+                      buttonText={cta("bookShort")}
+                      clinician={doctor.clinician}
+                      className="!px-3.5 !py-2 !text-xs sm:!text-sm"
+                    />
                     <BookAppointmentBtn
                       buttonText={t("whatsappDoctor")}
                       message={doctor.waMessage}
@@ -123,7 +132,7 @@ export default async function MeetTheDoctors({ lang = "en" }: { lang?: string })
                     />
                     <a
                       href={CLINIC.telHref}
-                      className="inline-flex items-center gap-1.5 rounded-full bg-primary px-3.5 py-2 text-xs sm:text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3.5 py-2 text-xs sm:text-sm font-medium text-primary hover:bg-primary/20 transition-colors"
                     >
                       <Phone className="size-3.5" />
                       <span>{cta("callNow")}</span>

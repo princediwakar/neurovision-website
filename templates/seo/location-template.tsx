@@ -4,11 +4,13 @@ import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
+import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 
 export default function LocationTemplate({ page, lang }: { page: LocationSeoPage; lang: string }) {
   const t = useTranslations("templates.location");
   const td = useTranslations("doctors");
   const tc = useTranslations("common");
+  const ta = useTranslations("cta");
   const doctorName = page.clinician === "dr-lahre" ? td("lahreName") : td("prabhaName");
   const doctorTitle = page.clinician === "dr-lahre" ? td("lahreTitle") : td("prabhaTitle");
   const department = page.clinician === "dr-lahre" ? t("neurological") : t("ophthalmologyRetinal");
@@ -20,8 +22,9 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
           <span className="text-sm font-semibold tracking-wider uppercase text-primary/80">{page.hero.label}</span>
           <h1 className="text-3xl md:text-5xl font-bold mt-4 mb-6 break-words">{page.hero.title}</h1>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">{page.hero.subtitle}</p>
-          <div className="mt-8">
-            <BookAppointmentBtn />
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <OnlineBookingBtn buttonText={ta("bookOnline")} clinician={page.clinician} />
+            <BookAppointmentBtn buttonText={ta("whatsappUs")} />
           </div>
         </div>
       </section>
@@ -91,11 +94,12 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
           <p className="text-primary-foreground/90 mb-6">
             {t("visitingDesc")}
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:+919955707207" className="bg-primary-foreground text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary-foreground/90 transition-colors">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <OnlineBookingBtn buttonText={ta("bookOnline")} clinician={page.clinician} variant="inverted" />
+            <a href="tel:+919955707207" className="border border-white/60 bg-white/15 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/25 transition-colors">
               {t("callToBook", { phone: "+91 99557 07207" })}
             </a>
-            <a href="https://wa.me/919955707207" className="bg-green-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-800 dark:bg-green-800 dark:hover:bg-green-700 transition-colors">
+            <a href="https://wa.me/919955707207" className="bg-green-700 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-800 dark:bg-green-800 dark:hover:bg-green-700 transition-colors">
               {t("whatsappUs")}
             </a>
           </div>

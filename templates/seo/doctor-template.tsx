@@ -6,6 +6,7 @@ import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
 import { BookOpen, Building2, Clock, ExternalLink, GraduationCap, MapPin, Microscope, Phone, Star } from "lucide-react";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
+import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 import { patientTestimonials } from "@/config/landing";
 
 function getEducationIcon(degree: string) {
@@ -59,10 +60,11 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
             <p className="text-sm sm:text-base font-medium text-primary">{page.qualifications}</p>
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl">{page.hero.subtitle}</p>
             <div className="pt-2 flex flex-wrap items-center justify-center md:justify-start gap-3">
+              <OnlineBookingBtn buttonText={ta("bookOnline")} clinician={page.clinician} />
               <BookAppointmentBtn buttonText={ta("whatsappUs")} message={waMsg} />
               <a
                 href={CLINIC.telHref}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 sm:py-3 text-sm sm:text-base font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-5 py-2.5 sm:py-3 text-sm sm:text-base font-semibold text-primary hover:bg-primary/20 transition-colors"
               >
                 <Phone className="size-4 shrink-0" />
                 <span>{CLINIC.phoneDisplay}</span>
@@ -182,9 +184,10 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
             <span>{tc("getDirections")} &rarr;</span>
           </a>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <OnlineBookingBtn buttonText={ta("bookOnline")} clinician={page.clinician} variant="inverted" />
             <a
               href={CLINIC.telHref}
-              className="bg-primary-foreground text-primary px-6 py-3 rounded-full font-semibold hover:bg-primary-foreground/90 transition-colors"
+              className="border border-white/60 bg-white/15 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/25 transition-colors"
             >
               {ta("callToBook", { phone: CLINIC.phoneDisplay })}
             </a>

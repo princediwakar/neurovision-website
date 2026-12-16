@@ -23,7 +23,12 @@ export const CLINIC = {
     longitude: 85.4287,
   },
   mapsUrl: "https://maps.app.goo.gl/GsXUfQdjPbV964Wm8",
-  placeId: "ChIJqUX6OePl9DkR4D6kkVGPmjg",
+  placeId: "ChIJV1q_-yvh9DkRimUJu3R20fI",
+  booking: {
+    clinic: "https://www.doxxy.in/c/neurovision-clinic",
+    lahre: "https://www.doxxy.in/c/neurovision-clinic/doctors/yuvraj-lahre",
+    prabha: "https://www.doxxy.in/c/neurovision-clinic/doctors/dr-dibya-prabha",
+  },
   maps: {
     lahre: "https://maps.app.goo.gl/GsXUfQdjPbV964Wm8",
     prabha: "https://maps.app.goo.gl/UxPFiaNHaTU71ERa7",
@@ -34,7 +39,7 @@ export const CLINIC = {
   mapsEmbedUrl:
     "https://maps.google.com/maps?q=23.4423,85.4287&z=16&output=embed",
   reviewUrl:
-    "https://search.google.com/local/writereview?placeid=ChIJqUX6OePl9DkR4D6kkVGPmjg",
+    "https://search.google.com/local/writereview?placeid=ChIJV1q_-yvh9DkRimUJu3R20fI",
   hours: {
     mondayToSaturday: "9:00 AM – 8:00 PM",
     sunday: "Closed",
@@ -122,4 +127,10 @@ export function getClinicianName(clinician: Clinician, lang: string): string {
 export function getWhatsAppUrl(message?: string): string {
   if (!message) return CLINIC.whatsapp;
   return `${CLINIC.whatsapp}?text=${encodeURIComponent(message)}`;
+}
+
+export function getDoxxyBookingUrl(clinician?: Clinician): string {
+  if (clinician === "dr-lahre") return CLINIC.booking.lahre;
+  if (clinician === "dr-prabha") return CLINIC.booking.prabha;
+  return CLINIC.booking.clinic;
 }

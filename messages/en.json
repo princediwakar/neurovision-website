@@ -8,6 +8,8 @@
   },
   "cta": {
     "bookAppointment": "Book Appointment",
+    "bookOnline": "Book Online Slot",
+    "bookShort": "Book Slot",
     "contactUs": "Contact Us",
     "callNow": "Call Now",
     "callToBook": "Call {phone}",

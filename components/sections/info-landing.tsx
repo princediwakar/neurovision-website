@@ -1,7 +1,7 @@
 import { Activity, ArrowRight, Heart, Star, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
-import Link from "next/link";
+import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 
 type InfoLandingIcon = "star" | "heart" | "activity" | "users";
@@ -44,15 +44,15 @@ export default function WhyNeurovisionExcels() {
           })}
         </div>
         <div className="mt-12 text-center">
-          <Link
-            href="https://wa.me/[ClinicNumber]?text=Hi,%20I%20want%20to%20book%20an%20appointment%20for%20neurology%20or%20eye%20care."
+          <a
+            href={CLINIC.booking.clinic}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center px-6 py-3 bg-primary text-primary-foreground rounded-full transition-all hover:bg-primary/90"
+            className="inline-flex items-center px-6 py-3 bg-primary text-primary-foreground rounded-full font-semibold transition-all hover:bg-primary/90"
           >
             {t("buttonText")}
             <ArrowRight className="ml-2 size-4" />
-          </Link>
+          </a>
         </div>
       </MaxWidthWrapper>
     </section>
