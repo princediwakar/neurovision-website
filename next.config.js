@@ -95,7 +95,11 @@ const serwistConfig = {
   disable: process.env.NODE_ENV !== "production",
   scope: "/",
   reloadOnOnline: true,
-  additionalPrecacheEntries: [{ url: "/offline", revision: null }],
+  additionalPrecacheEntries: [
+    { url: "/offline", revision: null },
+    { url: "/logo.svg", revision: "2" },
+    { url: "/logo-dark.svg", revision: "2" },
+  ],
 };
 
 module.exports = withSerwist(serwistConfig)(withNextIntl(nextConfig)); 

@@ -2,6 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "../ThemeToggle";
+import { BrandLogo } from "@/components/shared/brand-logo";
 import MaxWidthWrapper from "@/components/shared/max-width-wrapper";
 import { resolveSlug } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
@@ -85,7 +86,7 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
         className
       )}
     >
-      <MaxWidthWrapper className="grid grid-cols-2 gap-8 py-14 sm:grid-cols-3 lg:grid-cols-6">
+      <MaxWidthWrapper className="grid grid-cols-2 gap-8 py-14 sm:grid-cols-3 lg:grid-cols-[repeat(5,minmax(0,1fr))_1.35fr]">
         {footerLinks.map((section) => (
           <div key={section.title}>
             <span className="text-sm font-semibold text-foreground">
@@ -106,6 +107,13 @@ export default function SiteFooter({ className, lang }: React.HTMLAttributes<HTM
           </div>
         ))}
         <div className="col-span-2 sm:col-span-3 lg:col-span-1">
+          <Link
+            href={prefix || "/"}
+            className="inline-block mb-3"
+            aria-label={tc("name")}
+          >
+            <BrandLogo className="w-[180px] lg:w-full lg:max-w-[210px] h-auto" />
+          </Link>
           <h3 className="text-sm font-semibold text-foreground">
             {tc("name")}
           </h3>

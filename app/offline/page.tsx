@@ -1,9 +1,12 @@
 "use client";
 
+import { BrandLogo } from "@/components/shared/brand-logo";
+
 export default function OfflinePage() {
   return (
     <div className="flex min-h-screen flex-col items-center justify-center px-4 text-center">
       <div className="max-w-md space-y-8">
+        <BrandLogo eager className="w-56 sm:w-64 h-auto mx-auto" />
         <div className="space-y-2">
           <h1 className="text-3xl font-bold tracking-tight">
             You appear to be offline

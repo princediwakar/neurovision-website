@@ -12,6 +12,17 @@ export const metadata: Metadata = {
     "spine doctor West Bengal",
     "brain specialist Chhattisgarh",
   ],
+  icons: {
+    icon: [
+      { url: "/_static/favicons/icon.svg", type: "image/svg+xml" },
+      { url: "/_static/favicons/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/_static/favicons/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+    ],
+    apple: [
+      { url: "/_static/favicons/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
+  manifest: "/_static/favicons/site.webmanifest",
   openGraph: {
     title: "Neurovision Clinic | Neurology & Ophthalmology Experts",
     description:

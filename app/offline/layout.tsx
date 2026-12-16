@@ -1,8 +1,15 @@
-import type { Viewport } from "next";
+import type { Metadata, Viewport } from "next";
 import { ThemeProvider } from "@/components/theme-provider";
 import { notoSans } from "@/app/fonts";
+import { metadata as baseMetadata } from "@/app/metadata";
 
 import "../globals.css";
+
+export const metadata: Metadata = {
+  title: "Offline | Neurovision Clinic",
+  icons: baseMetadata.icons,
+  manifest: baseMetadata.manifest,
+};
 
 export const viewport: Viewport = {
   width: "device-width",

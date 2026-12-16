@@ -1,5 +1,5 @@
-import { Stethoscope } from "lucide-react";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
+import { BrandLogo } from "@/components/shared/brand-logo";
 import { ThemeProvider } from "@/components/theme-provider";
 import { notoSans } from "@/app/fonts";
 import "./globals.css";
@@ -25,7 +25,7 @@ export default function NotFound() {
               </div>
 
               <div className="flex justify-center">
-                <Stethoscope className="w-24 h-24 text-primary" />
+                <BrandLogo eager className="w-60 sm:w-72 h-auto" />
               </div>
 
               <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">

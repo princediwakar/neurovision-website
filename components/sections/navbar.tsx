@@ -7,7 +7,7 @@ import OnlineBookingBtn from "../OnlineBookingBtn";
 import { ThemeToggle } from "../ThemeToggle";
 import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
-import Image from "next/image";
+import { BrandLogo } from "../shared/brand-logo";
 import LanguageSwitcher from "../shared/language-switcher";
 import { CLINIC } from "@/lib/seo-pages/constants";
 
@@ -67,11 +67,10 @@ export const Navbar = ({
             {/* Logo - Force layout protection with flex-shrink-0 */}
             <Link 
               href={lang === "hi" ? "/hi" : "/"} 
-              className="flex flex-shrink-0 items-center space-x-2 z-50 relative" 
-              aria-label="logo"
+              className="flex flex-shrink-0 items-center z-50 relative" 
+              aria-label="Neurovision Clinic"
             >
-              <Image src="/logo.svg" alt="Neurovision Logo" width={36} height={36} priority />
-              <span className="text-xl sm:text-2xl lg:text-3xl font-bold truncate">Neurovision</span>
+              <BrandLogo eager className="h-9 w-auto sm:h-11 lg:h-[46px]" />
             </Link>
 
             {/* Desktop Navigation */}

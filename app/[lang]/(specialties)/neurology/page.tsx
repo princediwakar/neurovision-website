@@ -65,6 +65,7 @@ function getDepartmentJsonLd() {
       "@id": `${CLINIC.url}/neurology#clinic`,
       name: `${CLINIC.name} - Neurology Department`,
       url: `${CLINIC.url}/neurology`,
+      logo: CLINIC.logo,
       telephone: CLINIC.phone,
       email: CLINIC.email,
       address: {

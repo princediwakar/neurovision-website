@@ -1,4 +1,5 @@
 import { CLINIC } from "@/lib/seo-pages/constants";
+import { BrandLogo } from "@/components/shared/brand-logo";
 import { useTranslations } from "next-intl";
 import { Clock, MapPin, MessagesSquare, Phone } from "lucide-react";
 
@@ -9,6 +10,7 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
   return (
     <section className="bg-card text-foreground py-10 px-4 border-t">
       <div className="max-w-6xl mx-auto">
+        <BrandLogo className="w-48 sm:w-56 h-auto mx-auto mb-3" />
         <h2 className="text-2xl font-bold mb-6 text-center">{t("name")}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
           <div className="p-4">
