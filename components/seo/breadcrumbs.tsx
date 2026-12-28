@@ -23,7 +23,7 @@ export default function Breadcrumbs({
   const homeHref = lang === "hi" ? "/hi" : "/";
   const cat = category ? BREADCRUMB_CATEGORIES[category] : null;
   return (
-    <nav aria-label="Breadcrumb" className="max-w-6xl mx-auto px-4 py-3 text-sm">
+    <nav aria-label="Breadcrumb" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm">
       <ol className="flex items-center gap-2 text-muted-foreground flex-wrap">
         <li>
           <a href={homeHref} className="hover:text-primary transition-colors">{homeLabel}</a>

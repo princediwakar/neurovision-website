@@ -7,9 +7,9 @@ export default function RelatedPages({ slugs, lang }: { slugs: string[]; lang: s
   if (pages.length === 0) return null;
   return (
     <section className="bg-muted py-12">
-      <div className="max-w-6xl mx-auto px-4">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold mb-6 text-center">{t("alsoExplore")}</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {pages.map((p) => (
             <a
               key={p.slug}

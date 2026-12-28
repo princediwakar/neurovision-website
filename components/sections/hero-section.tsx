@@ -26,14 +26,7 @@ export default async function HeroLanding({ lang }: { lang?: string }) {
       : "Hi, I want to book an appointment at Neurovision Clinic, Ranchi.";
 
   return (
-    <section className="relative py-10 sm:py-14 lg:py-16">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 grid grid-cols-2 -space-x-52 opacity-40 dark:opacity-20"
-      >
-        <div className="blur-[106px] h-56 bg-gradient-to-br from-blue-500 to-green-400 dark:from-blue-800"></div>
-        <div className="blur-[106px] h-32 bg-gradient-to-r from-yellow-400 to-orange-500 dark:to-yellow-600"></div>
-      </div>
+    <section className="py-10 sm:py-14 lg:py-16">
       <MaxWidthWrapper className="flex flex-col items-center gap-8 lg:flex-row lg:gap-10 lg:items-center">
         <div className="space-y-6 lg:w-1/2">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/80 px-3.5 py-1.5 text-xs sm:text-sm font-medium text-muted-foreground shadow-sm">
@@ -49,25 +42,29 @@ export default async function HeroLanding({ lang }: { lang?: string }) {
             {t("description")}
           </p>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <OnlineBookingBtn buttonText={cta("bookOnline")} />
-            <BookAppointmentBtn buttonText={t("bookButton")} message={waMessage} />
-            <a
-              href={CLINIC.telHref}
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:py-3 rounded-full border border-primary/40 bg-primary/10 text-primary font-semibold text-sm sm:text-base hover:bg-primary/20 transition-colors"
-            >
-              <Phone className="size-4 shrink-0" />
-              <span>{CLINIC.phoneDisplay}</span>
-            </a>
-            <a
-              href={CLINIC.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 sm:py-3 rounded-full border border-border bg-card text-foreground font-medium text-sm sm:text-base hover:border-primary hover:text-primary transition-colors"
-            >
-              <MapPin className="size-4 shrink-0 text-primary" />
-              <span>{cta("getDirections")}</span>
-            </a>
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <OnlineBookingBtn buttonText={cta("bookOnline")} />
+              <BookAppointmentBtn buttonText={t("bookButton")} message={waMessage} />
+            </div>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium text-muted-foreground">
+              <a
+                href={CLINIC.telHref}
+                className="inline-flex items-center gap-1.5 hover:text-primary transition-colors"
+              >
+                <Phone className="size-4 shrink-0" />
+                <span>{CLINIC.phoneDisplay}</span>
+              </a>
+              <a
+                href={CLINIC.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 hover:text-primary transition-colors"
+              >
+                <MapPin className="size-4 shrink-0" />
+                <span>{cta("getDirections")}</span>
+              </a>
+            </div>
           </div>
 
           <p className="max-w-lg text-xs sm:text-sm text-muted-foreground">

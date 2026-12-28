@@ -76,7 +76,7 @@ export default async function SeoPage({ params }: PageProps) {
       {renderTemplate(page, lang)}
 
       {dates.datePublished && (
-        <div className="max-w-6xl mx-auto px-4 pb-2 text-xs text-muted-foreground">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-2 text-xs text-muted-foreground">
           {lang === "hi" ? "प्रकाशित" : "Published"}: {new Date(dates.datePublished).toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { year: "numeric", month: "long", day: "numeric" })}
           {dates.dateModified && dates.dateModified !== dates.datePublished && (
             <> &middot; {lang === "hi" ? "अद्यतन" : "Updated"}: {new Date(dates.dateModified).toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { year: "numeric", month: "long", day: "numeric" })}</>

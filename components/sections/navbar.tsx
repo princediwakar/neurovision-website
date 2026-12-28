@@ -9,7 +9,6 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { BrandLogo } from "../shared/brand-logo";
 import LanguageSwitcher from "../shared/language-switcher";
-import { CLINIC } from "@/lib/seo-pages/constants";
 
 type NavKey = "doctors" | "neurology" | "ophthalmology" | "videos";
 
@@ -56,12 +55,14 @@ export const Navbar = ({
   return (
     <>
       {/* 1. THE HEADER SHELL */}
-      <header 
-        className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300 border-b border-transparent ${
-          isOpen ? "bg-background border-border/10" : "bg-background/80 backdrop-blur-lg"
+      <header
+        className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300 border-b ${
+          isOpen
+            ? "bg-background border-border/60"
+            : "bg-background/95 backdrop-blur-sm border-border/60"
         }`}
       >
-        <nav className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 xl:px-6">
+        <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-[72px]">
             
             {/* Logo - Force layout protection with flex-shrink-0 */}
@@ -102,19 +103,16 @@ export const Navbar = ({
               </div>
             </div>
 
-            {/* Mobile Call + Hamburger */}
+            {/* Mobile Language Switcher + Hamburger */}
             <div className="lg:hidden flex items-center gap-2 z-50 relative">
-              <a
-                href={CLINIC.telHref}
-                aria-label={cta("callNow")}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-primary text-primary-foreground text-xs font-semibold rounded-full shadow-sm"
-              >
-                <Phone className="h-3.5 w-3.5" />
-                <span>{cta("callNow")}</span>
-              </a>
+              <LanguageSwitcher
+                currentLang={lang}
+                enHref={enHref}
+                hiHref={hiHref}
+              />
               <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="flex-shrink-0 p-2.5 -mr-1 rounded-md text-foreground hover:bg-muted transition-colors"
+                className="flex-shrink-0 inline-flex items-center justify-center min-h-[44px] min-w-[44px] -mr-1 rounded-md text-foreground hover:bg-muted transition-colors"
                 aria-expanded={isOpen}
                 aria-label="Toggle menu"
               >

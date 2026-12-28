@@ -8,8 +8,8 @@ export default function ClinicInfoBar({ lang }: { lang: string }) {
   const common = useTranslations("common");
 
   return (
-    <section className="bg-card text-foreground py-10 px-4 border-t">
-      <div className="max-w-6xl mx-auto">
+    <section className="bg-card text-foreground py-10 border-t">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <BrandLogo className="w-48 sm:w-56 h-auto mx-auto mb-3" />
         <h2 className="text-2xl font-bold mb-6 text-center">{t("name")}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">

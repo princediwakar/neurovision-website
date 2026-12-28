@@ -16,7 +16,7 @@ export default function PageCitations({ slug, lang }: { slug: string; lang: stri
   if (pubs.length === 0) return null;
 
   return (
-    <section className="max-w-5xl mx-auto px-4 py-10">
+    <section id="citations" className="scroll-mt-24">
       <div className="rounded-xl border border-primary/25 bg-primary/5 p-6">
         <div className="flex items-center gap-2 text-primary mb-2">
           <BookOpen className="size-4 shrink-0" />

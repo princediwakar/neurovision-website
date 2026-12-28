@@ -4,11 +4,10 @@ import Link from "next/link";
 import { HeaderSection } from "../shared/header-section";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
-import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 import type { Clinician } from "@/lib/seo-pages/types";
-import { CLINIC } from "@/lib/seo-pages/constants";
-import { ArrowRight, Clock, MapPin, Phone } from "lucide-react";
+import { CLINIC, getWhatsAppUrl } from "@/lib/seo-pages/constants";
+import { ArrowRight, Clock, MapPin, MessageCircle, Phone } from "lucide-react";
 
 export default async function MeetTheDoctors({ lang = "en" }: { lang?: string }) {
   const t = await getTranslations("sections.doctors");
@@ -119,40 +118,48 @@ export default async function MeetTheDoctors({ lang = "en" }: { lang?: string })
                     </div>
                   </div>
 
-                  <div className="pt-4 border-t border-border flex flex-wrap items-center gap-2">
-                    <OnlineBookingBtn
-                      buttonText={cta("bookShort")}
-                      clinician={doctor.clinician}
-                      className="!px-3.5 !py-2 !text-xs sm:!text-sm"
-                    />
-                    <BookAppointmentBtn
-                      buttonText={t("whatsappDoctor")}
-                      message={doctor.waMessage}
-                      className="!px-3.5 !py-2 !text-xs sm:!text-sm"
-                    />
-                    <a
-                      href={CLINIC.telHref}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3.5 py-2 text-xs sm:text-sm font-medium text-primary hover:bg-primary/20 transition-colors"
-                    >
-                      <Phone className="size-3.5" />
-                      <span>{cta("callNow")}</span>
-                    </a>
-                    <a
-                      href={doctor.mapsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-2 text-xs sm:text-sm font-medium text-foreground hover:border-primary hover:text-primary transition-colors"
-                    >
-                      <MapPin className="size-3.5 text-primary" />
-                      <span>{t("directions")}</span>
-                    </a>
-                    <Link
-                      href={profileHref}
-                      className="ml-auto inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-primary hover:underline"
-                    >
-                      <span>{t("learnMore")}</span>
-                      <ArrowRight className="size-3.5" />
-                    </Link>
+                  <div className="pt-4 border-t border-border space-y-3">
+                    <div className="flex flex-wrap items-center justify-between gap-3">
+                      <OnlineBookingBtn
+                        buttonText={cta("bookShort")}
+                        clinician={doctor.clinician}
+                        className="!px-4 !py-2 !text-sm"
+                      />
+                      <Link
+                        href={profileHref}
+                        className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+                      >
+                        <span>{t("learnMore")}</span>
+                        <ArrowRight className="size-4" />
+                      </Link>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-sm font-medium text-muted-foreground">
+                      <a
+                        href={getWhatsAppUrl(doctor.waMessage)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 hover:text-green-700 dark:hover:text-green-500 transition-colors"
+                      >
+                        <MessageCircle className="size-3.5 shrink-0" />
+                        <span>{t("whatsappDoctor")}</span>
+                      </a>
+                      <a
+                        href={CLINIC.telHref}
+                        className="inline-flex items-center gap-1 hover:text-primary transition-colors"
+                      >
+                        <Phone className="size-3.5 shrink-0" />
+                        <span>{cta("callNow")}</span>
+                      </a>
+                      <a
+                        href={doctor.mapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 hover:text-primary transition-colors"
+                      >
+                        <MapPin className="size-3.5 shrink-0" />
+                        <span>{t("directions")}</span>
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
