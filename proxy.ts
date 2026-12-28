@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 
-// Known aggressive scrapers and AI bots that drain bandwidth and cache reads
+// Match app/robots.ts: block aggressive scrapers and training crawlers while allowing search, social previews, and AI discovery
 const BLOCKED_BOT_REGEX =
-  /bytespider|claudebot|gptbot|ccbot|amazonbot|petalbot|ahrefsbot|semrushbot|dotbot|mj12bot|dataforseobot|seekportbot|barkrowler|blexbot/i;
+  /ccbot|bytespider|amazonbot|cohere-ai|diffbot|imagesiftbot|omgilibot|petalbot|ahrefsbot|semrushbot|dotbot|mj12bot|dataforseobot|blexbot|seekportbot|barkrowler/i;
 
 export default function proxy(request: NextRequest) {
   const userAgent = request.headers.get("user-agent") || "";
@@ -13,7 +13,7 @@ export default function proxy(request: NextRequest) {
       status: 403,
       headers: {
         "Content-Type": "text/plain",
-        "Cache-Control": "public, max-age=86400, s-maxage=86400",
+        "Cache-Control": "private, no-store",
       },
     });
   }
@@ -28,7 +28,10 @@ export default function proxy(request: NextRequest) {
     if (prefersHindi) {
       const url = request.nextUrl.clone();
       url.pathname = "/hi";
-      return NextResponse.redirect(url);
+      const response = NextResponse.redirect(url);
+      response.headers.set("Vary", "Accept-Language");
+      response.headers.set("Cache-Control", "private, no-store");
+      return response;
     }
   }
 

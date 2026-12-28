@@ -9,8 +9,24 @@ interface LanguageSwitcherProps {
   hiHref?: string;
 }
 
-function resolveSeoSlug(pathname: string, fromLang: string, toLang: string): string | null {
-  const rawPath = pathname.replace(/^\/hi/, "").replace(/^\//, "");
+function safeDecode(value: string): string {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value;
+  }
+}
+
+function stripLocalePrefix(pathname: string): string {
+  let stripped = pathname || "/";
+  while (/^\/(?:en|hi)(?=\/|$)/.test(stripped)) {
+    stripped = stripped.replace(/^\/(?:en|hi)(?=\/|$)/, "") || "/";
+  }
+  return stripped === "/" ? "" : stripped;
+}
+
+function resolveSeoSlug(normalizedPath: string, fromLang: string, toLang: string): string | null {
+  const rawPath = safeDecode(normalizedPath.replace(/^\/+|\/+$/g, ""));
   if (!rawPath) return null;
 
   if (fromLang === "en" && toLang === "hi") {
@@ -34,21 +50,24 @@ export default function LanguageSwitcher({ currentLang, enHref, hiHref }: Langua
   let alternateHref: string;
   let targetLocale: string;
   if (currentLang === "en" && hiHref) {
-    alternateHref = `/hi/${hiHref}`;
+    const cleanHiHref = hiHref.replace(/^\/+/, "");
+    alternateHref = cleanHiHref ? `/hi/${cleanHiHref}` : "/hi";
     targetLocale = "hi";
   } else if (currentLang === "hi" && enHref) {
-    alternateHref = `/${enHref}`;
+    const cleanEnHref = enHref.replace(/^\/+/, "");
+    alternateHref = cleanEnHref ? `/${cleanEnHref}` : "/";
     targetLocale = "en";
   } else {
+    const normalizedPath = stripLocalePrefix(pathname);
     const target = currentLang === "en" ? "hi" : "en";
     targetLocale = target;
-    const resolved = resolveSeoSlug(pathname, currentLang, target);
+    const resolved = resolveSeoSlug(normalizedPath, currentLang, target);
     if (resolved) {
       alternateHref = resolved;
     } else if (currentLang === "en") {
-      alternateHref = `/hi${pathname}`;
+      alternateHref = normalizedPath ? `/hi${normalizedPath}` : "/hi";
     } else {
-      alternateHref = pathname.replace(/^\/hi/, "") || "/";
+      alternateHref = normalizedPath || "/";
     }
   }
 

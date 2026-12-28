@@ -31,9 +31,20 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { lang } = await params;
   const t = await getTranslations({ locale: lang, namespace: "pages.neurology" });
+  const isHi = lang === "hi";
+  const enUrl = `${CLINIC.url}/neurology`;
+  const hiUrl = `${CLINIC.url}/hi/neurology`;
   return {
     title: { absolute: t("metaTitle") },
     description: t("metaDescription"),
+    alternates: {
+      canonical: isHi ? hiUrl : enUrl,
+      languages: {
+        en: enUrl,
+        hi: hiUrl,
+        "x-default": enUrl,
+      },
+    },
   };
 }
 
@@ -57,14 +68,18 @@ const FEATURED_NEURO_SPECIALISTS = [
   "dr-yuvraj-lahre-neurologist-ranchi",
 ];
 
-function getDepartmentJsonLd() {
+function getDepartmentJsonLd(lang: string) {
+  const isHi = lang === "hi";
+  const prefix = isHi ? "/hi" : "";
+  const homeUrl = isHi ? `${CLINIC.url}/hi` : CLINIC.url;
+  const pageUrl = `${CLINIC.url}${prefix}/neurology`;
   return [
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
-      "@id": `${CLINIC.url}/neurology#clinic`,
+      "@id": `${pageUrl}#clinic`,
       name: `${CLINIC.name} - Neurology Department`,
-      url: `${CLINIC.url}/neurology`,
+      url: pageUrl,
       logo: CLINIC.logo,
       telephone: CLINIC.phone,
       email: CLINIC.email,
@@ -88,8 +103,8 @@ function getDepartmentJsonLd() {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: CLINIC.url },
-        { "@type": "ListItem", position: 2, name: "Neurology", item: `${CLINIC.url}/neurology` },
+        { "@type": "ListItem", position: 1, name: isHi ? "होम" : "Home", item: homeUrl },
+        { "@type": "ListItem", position: 2, name: isHi ? "मस्तिष्क रोग" : "Neurology", item: pageUrl },
       ],
     },
   ];
@@ -134,7 +149,7 @@ export default async function NeurologyPage({ params }: PageProps) {
     intro: string;
   }[];
 
-  const jsonLdBlocks = getDepartmentJsonLd();
+  const jsonLdBlocks = getDepartmentJsonLd(lang);
 
   return (
     <section className="">

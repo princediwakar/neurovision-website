@@ -1,7 +1,10 @@
 import { Metadata } from "next";
 
+const BASE_URL =
+  process.env.NEXT_PUBLIC_BASE_URL || "https://www.neurovisionhospital.com";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://www.neurovisionhospital.com"),
+  metadataBase: new URL(BASE_URL),
   title: "Neurovision Clinic | Neurology & Ophthalmology Experts",
   description:
     "Neurovision Clinic offers world-class neurology and ophthalmology care in Ranchi, Jharkhand. Book your appointment today for expert brain, spine, and eye care.",
@@ -27,16 +30,16 @@ export const metadata: Metadata = {
     title: "Neurovision Clinic | Neurology & Ophthalmology Experts",
     description:
       "Neurovision Clinic offers world-class neurology and ophthalmology care in Ranchi, Jharkhand. Book your appointment today for expert brain, spine, and eye care.",
-    url: process.env.NEXT_PUBLIC_BASE_URL,
+    url: BASE_URL,
     siteName: "Neurovision Clinic",
     images: [
       {
-        url: `${process.env.NEXT_PUBLIC_BASE_URL}/_static/illustrations/hero1.jpg`,
+        url: `${BASE_URL}/_static/illustrations/hero1.jpg`,
         width: 1200,
         height: 630,
       },
     ],
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
   },
   twitter: {
@@ -44,8 +47,6 @@ export const metadata: Metadata = {
     title: "Neurovision Clinic | Neurology & Ophthalmology Experts",
     description:
       "Neurovision Clinic offers world-class neurology and ophthalmology care in Ranchi, Jharkhand. Book your appointment today for expert brain, spine, and eye care.",
-    images: [
-      `${process.env.NEXT_PUBLIC_BASE_URL}/_static/illustrations/hero1.jpg`,
-    ],
+    images: [`${BASE_URL}/_static/illustrations/hero1.jpg`],
   },
 };

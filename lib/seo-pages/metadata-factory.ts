@@ -68,7 +68,8 @@ function getSchemaDates(slug: string) {
   return result;
 }
 
-function getBreadcrumbLd(slug: string, title: string) {
+function getBreadcrumbLd(slug: string, title: string, lang: string = "en") {
+  const prefix = lang === "hi" ? "/hi" : "";
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -77,14 +78,14 @@ function getBreadcrumbLd(slug: string, title: string) {
       {
         "@type": "ListItem",
         position: 1,
-        name: "Home",
-        item: CLINIC.url,
+        name: lang === "hi" ? "होम" : "Home",
+        item: lang === "hi" ? `${CLINIC.url}/hi` : CLINIC.url,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: title,
-        item: `${CLINIC.url}/${slug}`,
+        item: `${CLINIC.url}${prefix}/${slug}`,
       },
     ],
   };
@@ -123,15 +124,16 @@ function getMedicalConditionLd(page: SeoPage, lang: string) {
   const loc =
     lang === "hi" ? "में आमतौर पर इलाज किया जाता है" : "Commonly treated at";
   const enSlug = lang === "hi" ? (hiToEnSlug.get(page.slug) ?? page.slug) : page.slug;
+  const pageUrl = `${CLINIC.url}${lang === "hi" ? "/hi" : ""}/${page.slug}`;
   const citation = buildCitationListLd(getPublicationsForEnglishSlug(enSlug));
 
   return {
     "@context": "https://schema.org",
     "@type": "MedicalCondition",
-    "@id": `${CLINIC.url}/${page.slug}`,
+    "@id": pageUrl,
     ...getSchemaDates(page.slug),
     name,
-    url: `${CLINIC.url}/${page.slug}`,
+    url: pageUrl,
     description: getPlainText(conditionPage.whatIsIt),
     epidemiology: `${loc} ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
     possibleSymptom: conditionPage.symptoms || [],
@@ -152,15 +154,16 @@ function getMedicalProcedureLd(page: SeoPage, lang: string) {
   const loc =
     lang === "hi" ? "पर किया जाता है" : "Performed at";
   const enSlug = lang === "hi" ? (hiToEnSlug.get(page.slug) ?? page.slug) : page.slug;
+  const pageUrl = `${CLINIC.url}${lang === "hi" ? "/hi" : ""}/${page.slug}`;
   const citation = buildCitationListLd(getPublicationsForEnglishSlug(enSlug));
 
   return {
     "@context": "https://schema.org",
     "@type": "MedicalProcedure",
-    "@id": `${CLINIC.url}/${page.slug}`,
+    "@id": pageUrl,
     ...getSchemaDates(page.slug),
     name,
-    url: `${CLINIC.url}/${page.slug}`,
+    url: pageUrl,
     description: getPlainText(procPage.whatIsIt),
     howPerformed: `${loc} ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
     preparation: (procPage.preparation || []).map((p) => ({
@@ -177,14 +180,15 @@ function getMedicalSignOrSymptomLd(page: SeoPage, lang: string) {
     "symptomName" in page ? (page as SymptomSeoPage).symptomName : page.title;
   const loc =
     lang === "hi" ? "में आमतौर पर इलाज किया जाता है" : "Commonly treated at";
+  const pageUrl = `${CLINIC.url}${lang === "hi" ? "/hi" : ""}/${page.slug}`;
 
   return {
     "@context": "https://schema.org",
     "@type": "MedicalSignOrSymptom",
-    "@id": `${CLINIC.url}/${page.slug}`,
+    "@id": pageUrl,
     ...getSchemaDates(page.slug),
     name,
-    url: `${CLINIC.url}/${page.slug}`,
+    url: pageUrl,
     description: page.metaDescription,
     possibleTreatment: `${loc} ${CLINIC.name}, ${CLINIC.address.city}, ${CLINIC.address.state}.`,
     author: getClinicianPerson(page.clinician, lang),
@@ -255,7 +259,7 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
   const title = page.title;
   const blocks: object[] = [
     getClinicLd(page.clinician),
-    getBreadcrumbLd(slug, title),
+    getBreadcrumbLd(slug, title, lang),
   ];
 
   if (page.faqs.length > 0) {

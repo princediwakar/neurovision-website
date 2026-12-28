@@ -35,9 +35,20 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { lang } = await params;
   const t = await getTranslations({ locale: lang, namespace: "pages.ophthalmology" });
+  const isHi = lang === "hi";
+  const enUrl = `${CLINIC.url}/ophthalmology`;
+  const hiUrl = `${CLINIC.url}/hi/ophthalmology`;
   return {
     title: { absolute: t("metaTitle") },
     description: t("metaDescription"),
+    alternates: {
+      canonical: isHi ? hiUrl : enUrl,
+      languages: {
+        en: enUrl,
+        hi: hiUrl,
+        "x-default": enUrl,
+      },
+    },
   };
 }
 
@@ -69,14 +80,18 @@ const FEATURED_OPHTHALMOLOGY_SLUGS = [
   "dr-dibya-prabha-ophthalmologist-ranchi",
 ];
 
-function getDepartmentJsonLd() {
+function getDepartmentJsonLd(lang: string) {
+  const isHi = lang === "hi";
+  const prefix = isHi ? "/hi" : "";
+  const homeUrl = isHi ? `${CLINIC.url}/hi` : CLINIC.url;
+  const pageUrl = `${CLINIC.url}${prefix}/ophthalmology`;
   return [
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
-      "@id": `${CLINIC.url}/ophthalmology#clinic`,
+      "@id": `${pageUrl}#clinic`,
       name: `${CLINIC.name} - Ophthalmology Department`,
-      url: `${CLINIC.url}/ophthalmology`,
+      url: pageUrl,
       logo: CLINIC.logo,
       telephone: CLINIC.phone,
       email: CLINIC.email,
@@ -100,8 +115,8 @@ function getDepartmentJsonLd() {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: CLINIC.url },
-        { "@type": "ListItem", position: 2, name: "Ophthalmology", item: `${CLINIC.url}/ophthalmology` },
+        { "@type": "ListItem", position: 1, name: isHi ? "होम" : "Home", item: homeUrl },
+        { "@type": "ListItem", position: 2, name: isHi ? "नेत्र रोग" : "Ophthalmology", item: pageUrl },
       ],
     },
   ];
@@ -151,7 +166,7 @@ export default async function OphthalmologyPage({ params }: PageProps) {
     intro: string;
   }[];
 
-  const jsonLdBlocks = getDepartmentJsonLd();
+  const jsonLdBlocks = getDepartmentJsonLd(lang);
 
   return (
     <section className="">

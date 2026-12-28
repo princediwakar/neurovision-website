@@ -85,6 +85,84 @@ const nextConfig = {
         destination: "/:path*",
         permanent: true,
       },
+      // Stale /hi/en/* URLs previously emitted by LanguageSwitcher
+      {
+        source: "/hi/en",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/hi/en/:path*",
+        destination: "/:path*",
+        permanent: true,
+      },
+      // Stale *ilmaj typo URLs -> *ilaaj
+      {
+        source: "/hi/seraikela-mein-nuroloji-ilmaj",
+        destination: "/hi/seraikela-mein-nuroloji-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/ramgarh-mein-aankh-ka-ilmaj",
+        destination: "/hi/ramgarh-mein-aankh-ka-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/hazaribagh-mein-aankh-ka-ilmaj",
+        destination: "/hi/hazaribagh-mein-aankh-ka-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/chaibasa-mein-nuroloji-ilmaj",
+        destination: "/hi/chaibasa-mein-nuroloji-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/lohardaga-mein-aankh-ka-ilmaj",
+        destination: "/hi/lohardaga-mein-aankh-ka-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/koderma-mein-aankh-ka-ilmaj",
+        destination: "/hi/koderma-mein-aankh-ka-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/chatra-mein-nuroloji-ilmaj",
+        destination: "/hi/chatra-mein-nuroloji-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/gumla-mein-aankh-ka-ilmaj",
+        destination: "/hi/gumla-mein-aankh-ka-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hi/palamu-mein-aankh-ka-ilmaj",
+        destination: "/hi/palamu-mein-aankh-ka-ilaaj",
+        permanent: true,
+      },
+      // Root-level Hindi slugs crawled without /hi prefix
+      {
+        source: "/dementia-ka-ilaj-ranchi-mein",
+        destination: "/hi/dementia-ka-ilaj-ranchi-mein",
+        permanent: true,
+      },
+      {
+        source: "/neurologist-ranchi-mein",
+        destination: "/hi/neurologist-ranchi-mein",
+        permanent: true,
+      },
+      {
+        source: "/ramgarh-mein-nuroloji-ilaaj",
+        destination: "/hi/ramgarh-mein-nuroloji-ilaaj",
+        permanent: true,
+      },
+      {
+        source: "/hazaribagh-mein-nuroloji-ilaaj",
+        destination: "/hi/hazaribagh-mein-nuroloji-ilaaj",
+        permanent: true,
+      },
     ];
   },
 };

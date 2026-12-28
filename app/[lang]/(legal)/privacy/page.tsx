@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { CLINIC } from "@/lib/seo-pages/constants";
 
 interface PageProps {
   params: Promise<{ lang: string }>;
@@ -8,9 +9,20 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { lang } = await params;
   const t = await getTranslations({ locale: lang, namespace: "pages.privacy" });
+  const isHi = lang === "hi";
+  const enUrl = `${CLINIC.url}/privacy`;
+  const hiUrl = `${CLINIC.url}/hi/privacy`;
   return {
     title: { absolute: t("metaTitle") },
     description: t("metaDescription"),
+    alternates: {
+      canonical: isHi ? hiUrl : enUrl,
+      languages: {
+        en: enUrl,
+        hi: hiUrl,
+        "x-default": enUrl,
+      },
+    },
   };
 }
 

@@ -3,8 +3,8 @@
     "slug": "visual-field-testing-in-ranchi",
     "category": "diagnostic",
     "title": "Visual Field Testing in Ranchi",
-    "metaTitle": "Visual Field Testing in Ranchi | Perimetry Test | Neurovision Clinic",
-    "metaDescription": "Get visual field testing (perimetry) in Ranchi at Neurovision Clinic. Dr. Dibya Prabha performs comprehensive visual field tests for glaucoma diagnosis, neurological vision loss, and monitoring of optic nerve and brain conditions affecting vision.",
+    "metaTitle": "Visual Field Test in Ranchi | Perimetry | Neurovision",
+    "metaDescription": "Visual field testing (perimetry) in Ranchi by Dr. Dibya Prabha for glaucoma, optic nerve & neurological vision loss. Call +91 99557 07207.",
     "keywords": [
       "visual field test Ranchi",
       "perimetry test Ranchi",
@@ -44,19 +44,28 @@
     "testName": "Visual Field Testing (Perimetry)",
     "parentDepartment": "ophthalmology",
     "whatIsIt": [
-      { "type": "paragraphs", "items": [
-        "Visual field testing, also called perimetry, is a systematic method of measuring the entire scope of a person's vision — both central detail vision and peripheral (side) awareness. The test maps the sensitivity of vision across the visual field, detecting areas of reduced or lost vision (scotomas) that the patient may not be consciously aware of."
-      ]},
-      { "type": "paragraphs", "items": [
-        "At Neurovision Clinic, Dr. Dibya Prabha uses automated perimetry to evaluate and monitor a range of conditions:"
-      ]},
-      { "type": "bullets", "items": [
-        "Diagnose and monitor glaucoma — peripheral vision loss is often the first sign",
-        "Assess optic nerve damage from neurological conditions including optic neuritis and ischemic optic neuropathy",
-        "Evaluate vision loss after stroke affecting visual pathways in the brain",
-        "Monitor for hydroxychloroquine (Plaquenil) retinal toxicity in rheumatology patients",
-        "Evaluate unexplained vision loss — differentiate retinal from neurological causes"
-      ]}
+      {
+        "type": "paragraphs",
+        "items": [
+          "Visual field testing, also called perimetry, is a systematic method of measuring the entire scope of a person's vision — both central detail vision and peripheral (side) awareness. The test maps the sensitivity of vision across the visual field, detecting areas of reduced or lost vision (scotomas) that the patient may not be consciously aware of."
+        ]
+      },
+      {
+        "type": "paragraphs",
+        "items": [
+          "At Neurovision Clinic, Dr. Dibya Prabha uses automated perimetry to evaluate and monitor a range of conditions:"
+        ]
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Diagnose and monitor glaucoma — peripheral vision loss is often the first sign",
+          "Assess optic nerve damage from neurological conditions including optic neuritis and ischemic optic neuropathy",
+          "Evaluate vision loss after stroke affecting visual pathways in the brain",
+          "Monitor for hydroxychloroquine (Plaquenil) retinal toxicity in rheumatology patients",
+          "Evaluate unexplained vision loss — differentiate retinal from neurological causes"
+        ]
+      }
     ],
     "whyItIsDone": [
       "Diagnose and monitor glaucoma — detect peripheral vision loss before the patient notices it",
@@ -77,14 +86,20 @@
         "step": 2,
         "title": "Instructions",
         "description": [
-          { "type": "paragraphs", "items": [
-            "The technician explains the procedure: keep looking at the central orange fixation light at all times. Small white lights will flash at various locations and brightness levels throughout your visual field."
-          ]},
-          { "type": "bullets", "items": [
-            "Press the button each time you see a light — even if it's very dim",
-            "It's normal to miss some lights — the machine is testing your threshold",
-            "Don't look around for lights — keep your eyes fixed on the central target"
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "The technician explains the procedure: keep looking at the central orange fixation light at all times. Small white lights will flash at various locations and brightness levels throughout your visual field."
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Press the button each time you see a light — even if it's very dim",
+              "It's normal to miss some lights — the machine is testing your threshold",
+              "Don't look around for lights — keep your eyes fixed on the central target"
+            ]
+          }
         ]
       },
       {
@@ -96,9 +111,12 @@
         "step": 4,
         "title": "Analysis",
         "description": [
-          { "type": "paragraphs", "items": [
-            "The machine generates detailed maps and statistical analyses including mean deviation, pattern standard deviation, and glaucoma hemifield test. Dr. Dibya Prabha reviews the results, compares them to any previous tests, and integrates the findings with your complete eye examination and OCT results."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "The machine generates detailed maps and statistical analyses including mean deviation, pattern standard deviation, and glaucoma hemifield test. Dr. Dibya Prabha reviews the results, compares them to any previous tests, and integrates the findings with your complete eye examination and OCT results."
+            ]
+          }
         ]
       }
     ],
@@ -119,8 +137,8 @@
     "slug": "retinal-laser-treatment-in-ranchi",
     "category": "diagnostic",
     "title": "Retinal Laser Treatment in Ranchi",
-    "metaTitle": "Retinal Laser Treatment in Ranchi | Diabetic Retinopathy Laser | Neurovision Clinic",
-    "metaDescription": "Get advanced retinal laser treatment in Ranchi at Neurovision Clinic. Dr. Dibya Prabha (Retina Specialist, LV Prasad Eye Institute Hyderabad) performs laser photocoagulation for diabetic retinopathy, retinal tears, and retinal vascular diseases. Expert care with modern laser technology.",
+    "metaTitle": "Retinal Laser Treatment in Ranchi | Neurovision Clinic",
+    "metaDescription": "Retinal laser photocoagulation in Ranchi by Dr. Dibya Prabha (LV Prasad Fellow) for diabetic retinopathy & retinal tears. Call +91 99557 07207.",
     "keywords": [
       "retinal laser treatment Ranchi",
       "laser photocoagulation Ranchi",
@@ -162,19 +180,32 @@
     "testName": "Retinal Laser Treatment (Laser Photocoagulation)",
     "parentDepartment": "ophthalmology",
     "whatIsIt": [
-      { "type": "paragraphs", "items": [
-        "Retinal laser treatment, medically known as laser photocoagulation, is a therapeutic procedure that uses a precisely focused beam of high-energy light to treat specific retinal conditions. The laser creates microscopic, controlled thermal burns on the retina, which seal leaking blood vessels, create a barrier around retinal tears to prevent retinal detachment, or reduce abnormal blood vessel growth (neovascularization)."
-      ]},
-      { "type": "paragraphs", "items": [
-        "Different types of retinal laser are used depending on the condition being treated:"
-      ]},
-      { "type": "bullets", "items": [
-        "Focal/grid laser for diabetic macular edema — seals leaking microaneurysms in the macula",
-        "Pan-retinal photocoagulation (PRP) for proliferative diabetic retinopathy — reduces abnormal blood vessel growth across the retina",
-        "Laser retinopexy for retinal tears — creates a barrier of scar tissue around the tear to prevent retinal detachment",
-        "Laser for retinopathy of prematurity — treats abnormal blood vessels in premature infants"
-      ]},
-      { "type": "highlight", "title": "Performed by a Fellowship-Trained Retina Specialist", "text": "Dr. Dibya Prabha, with her Retina & Vitreous fellowship training from LV Prasad Eye Institute Hyderabad, performs retinal laser treatments with precision and clinical expertise at Neurovision Clinic, Ranchi." }
+      {
+        "type": "paragraphs",
+        "items": [
+          "Retinal laser treatment, medically known as laser photocoagulation, is a therapeutic procedure that uses a precisely focused beam of high-energy light to treat specific retinal conditions. The laser creates microscopic, controlled thermal burns on the retina, which seal leaking blood vessels, create a barrier around retinal tears to prevent retinal detachment, or reduce abnormal blood vessel growth (neovascularization)."
+        ]
+      },
+      {
+        "type": "paragraphs",
+        "items": [
+          "Different types of retinal laser are used depending on the condition being treated:"
+        ]
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Focal/grid laser for diabetic macular edema — seals leaking microaneurysms in the macula",
+          "Pan-retinal photocoagulation (PRP) for proliferative diabetic retinopathy — reduces abnormal blood vessel growth across the retina",
+          "Laser retinopexy for retinal tears — creates a barrier of scar tissue around the tear to prevent retinal detachment",
+          "Laser for retinopathy of prematurity — treats abnormal blood vessels in premature infants"
+        ]
+      },
+      {
+        "type": "highlight",
+        "title": "Performed by a Fellowship-Trained Retina Specialist",
+        "text": "Dr. Dibya Prabha, with her Retina & Vitreous fellowship training from LV Prasad Eye Institute Hyderabad, performs retinal laser treatments with precision and clinical expertise at Neurovision Clinic, Ranchi."
+      }
     ],
     "whyItIsDone": [
       "Treat proliferative diabetic retinopathy — reduce abnormal blood vessel growth and prevent vitreous hemorrhage",
@@ -189,21 +220,30 @@
         "step": 1,
         "title": "Preparation",
         "description": [
-          { "type": "paragraphs", "items": [
-            "Numbing eye drops are instilled to ensure comfort. A special contact lens is placed on the eye with lubricating gel to focus the laser beam precisely on the retina. The procedure is performed with you seated comfortably at the slit lamp."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Numbing eye drops are instilled to ensure comfort. A special contact lens is placed on the eye with lubricating gel to focus the laser beam precisely on the retina. The procedure is performed with you seated comfortably at the slit lamp."
+            ]
+          }
         ]
       },
       {
         "step": 2,
         "title": "Laser Application",
         "description": [
-          { "type": "paragraphs", "items": [
-            "Dr. Dibya Prabha delivers laser spots to the targeted areas of the retina. You will see brief, bright flashes and may feel a mild sensation — most patients tolerate this well."
-          ]},
-          { "type": "paragraphs", "items": [
-            "The number of laser spots varies by condition: from a few dozen spots for a small retinal tear, to several hundred spots over multiple sessions for pan-retinal photocoagulation. Each session typically lasts 10–30 minutes."
-          ]}
+          {
+            "type": "paragraphs",
+            "items": [
+              "Dr. Dibya Prabha delivers laser spots to the targeted areas of the retina. You will see brief, bright flashes and may feel a mild sensation — most patients tolerate this well."
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "items": [
+              "The number of laser spots varies by condition: from a few dozen spots for a small retinal tear, to several hundred spots over multiple sessions for pan-retinal photocoagulation. Each session typically lasts 10–30 minutes."
+            ]
+          }
         ]
       },
       {

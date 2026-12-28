@@ -58,9 +58,18 @@ const rawMaps = slugMaps as { enToHi: Record<string, string>; hiToEn: Record<str
 export const enToHiSlug = new Map(Object.entries(rawMaps.enToHi));
 export const hiToEnSlug = new Map(Object.entries(rawMaps.hiToEn));
 
+function decodeSlug(slug: string): string {
+  try {
+    return decodeURIComponent(slug);
+  } catch {
+    return slug;
+  }
+}
+
 export function getSeoPage(slug: string, lang: string = "en"): SeoPage | undefined {
-  if (lang === "hi") return seoPageMapByHi.get(slug);
-  return seoPageMapByEn.get(slug);
+  const decoded = decodeSlug(slug);
+  if (lang === "hi") return seoPageMapByHi.get(decoded);
+  return seoPageMapByEn.get(decoded);
 }
 
 export function resolveSlug(englishSlug: string, lang: string): string {
@@ -69,7 +78,8 @@ export function resolveSlug(englishSlug: string, lang: string): string {
 }
 
 export function getEnSlug(hiSlug: string): string {
-  return hiToEnSlug.get(hiSlug) ?? hiSlug;
+  const decoded = decodeSlug(hiSlug);
+  return hiToEnSlug.get(decoded) ?? decoded;
 }
 
 export function getAllSlugs(lang?: string): string[] {
