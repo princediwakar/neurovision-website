@@ -4,6 +4,8 @@ import { CLINIC, DOCTORS } from "./constants";
 import { enToHiSlug, hiToEnSlug } from "./registry";
 import { getContentDates } from "./content-dates";
 import { getPlainText } from "@/components/seo/section-content";
+import { getPublicationsForEnglishSlug } from "./publications";
+import { buildCitationListLd, buildPhysicianLd } from "./schema-doctor";
 
 interface JsonLdBase {
   "@context": "https://schema.org";
@@ -58,12 +60,6 @@ function getClinicianPerson(clinician: Clinician, lang: string = "en"): { "@type
   return { "@type": "Person", name: CLINIC.name, url: CLINIC.url };
 }
 
-function getDoctorFromPage(page: SpecialistSeoPage | DoctorSeoPage) {
-  if (page.doctorName.includes("Lahre")) return DOCTORS.lahre;
-  if (page.doctorName.includes("Prabha")) return DOCTORS.prabha;
-  return null;
-}
-
 function getSchemaDates(slug: string) {
   const dates = getContentDates(slug);
   const result: Record<string, string> = {};
@@ -113,80 +109,11 @@ function getFaqLd(faqs: { question: string; answer: string }[], clinician: Clini
 }
 
 function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
-  const doctor = getDoctorFromPage(page);
-  const profileUrl = doctor ? `${CLINIC.url}/${doctor.slug}` : undefined;
-
-  const description =
-    page.category === "doctor"
-      ? (page as DoctorSeoPage).bio
-      : (page as SpecialistSeoPage).specialistIntro;
-
-  const education =
-    page.category === "doctor" ? (page as DoctorSeoPage).education : [];
-
-  const qualifications =
-    page.category === "doctor"
-      ? (page as DoctorSeoPage).qualifications
-      : (page as SpecialistSeoPage).doctorQualifications;
-
-  const specializations =
-    page.category === "doctor"
-      ? (page as DoctorSeoPage).specializations
-      : [(page as SpecialistSeoPage).specialistType];
-
-  const mapsLink =
-    doctor === DOCTORS.lahre ? CLINIC.maps.lahre
-    : doctor === DOCTORS.prabha ? CLINIC.maps.prabha
-    : CLINIC.mapsUrl;
-  const sameAs: string[] = [CLINIC.social.facebook, CLINIC.social.instagram, mapsLink];
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "Physician",
-    "@id": profileUrl,
-    ...getSchemaDates(page.slug),
-    name: page.doctorName,
-    url: profileUrl,
-    image: `${CLINIC.url}${page.doctorImage}`,
-    description,
-    medicalSpecialty:
-      page.category === "doctor"
-        ? (page as DoctorSeoPage).specializations[0]
-        : (page as SpecialistSeoPage).specialistType,
-    sameAs,
-    alumniOf: education.map((e) => ({
-      "@type": "CollegeOrUniversity",
-      name: e.institution,
-    })),
-    hasCredential: (Array.isArray(qualifications) ? qualifications : [qualifications]).map(
-      (q) => ({ "@type": "EducationalOccupationalCredential", name: q }),
-    ),
-    knowsAbout: specializations.map((s) => ({
-      "@type": "MedicalCondition",
-      name: s,
-    })),
-    parentOrganization: {
-      "@type": "MedicalClinic",
-      "@id": `${CLINIC.url}/#clinic`,
-      name: CLINIC.name,
-      url: CLINIC.url,
-    },
-    affiliation: {
-      "@type": "MedicalClinic",
-      name: CLINIC.name,
-      url: CLINIC.url,
-    },
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: CLINIC.address.street,
-      addressLocality: CLINIC.address.city,
-      addressRegion: CLINIC.address.state,
-      postalCode: CLINIC.address.postalCode,
-      addressCountry: CLINIC.address.country,
-    },
-    telephone: CLINIC.phone,
-    author: getClinicianPerson(page.clinician, "en"),
-  };
+  return buildPhysicianLd(
+    page,
+    getSchemaDates(page.slug),
+    getClinicianPerson(page.clinician, "en"),
+  );
 }
 
 function getMedicalConditionLd(page: SeoPage, lang: string) {
@@ -195,6 +122,8 @@ function getMedicalConditionLd(page: SeoPage, lang: string) {
     "conditionName" in page ? conditionPage.conditionName : page.title;
   const loc =
     lang === "hi" ? "में आमतौर पर इलाज किया जाता है" : "Commonly treated at";
+  const enSlug = lang === "hi" ? (hiToEnSlug.get(page.slug) ?? page.slug) : page.slug;
+  const citation = buildCitationListLd(getPublicationsForEnglishSlug(enSlug));
 
   return {
     "@context": "https://schema.org",
@@ -212,6 +141,7 @@ function getMedicalConditionLd(page: SeoPage, lang: string) {
     possibleTreatment: (conditionPage.treatmentApproach?.methods || []).map(
       (m) => ({ "@type": "MedicalTherapy", name: m.name }),
     ),
+    citation,
     author: getClinicianPerson(page.clinician, lang),
   };
 }
@@ -221,6 +151,8 @@ function getMedicalProcedureLd(page: SeoPage, lang: string) {
   const name = "testName" in page ? procPage.testName : page.title;
   const loc =
     lang === "hi" ? "पर किया जाता है" : "Performed at";
+  const enSlug = lang === "hi" ? (hiToEnSlug.get(page.slug) ?? page.slug) : page.slug;
+  const citation = buildCitationListLd(getPublicationsForEnglishSlug(enSlug));
 
   return {
     "@context": "https://schema.org",
@@ -235,6 +167,7 @@ function getMedicalProcedureLd(page: SeoPage, lang: string) {
       "@type": "MedicalGuideline",
       name: p,
     })),
+    citation,
     author: getClinicianPerson(page.clinician, lang),
   };
 }

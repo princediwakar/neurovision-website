@@ -5,6 +5,7 @@ import Link from "next/link";
 import CTA from "@/components/sections/cta";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
+import { BookOpen } from "lucide-react";
 import type { Metadata } from "next";
 
 interface PageProps {
@@ -114,12 +115,21 @@ export default async function DoctorsPage({ params }: PageProps) {
               <p className="text-muted-foreground leading-relaxed">
                 {t("lahreBio")}
               </p>
-              <Link
-                href={lang === "hi" ? `/hi/${resolveSlug("dr-yuvraj-lahre-neurologist-ranchi", "hi")}` : `/dr-yuvraj-lahre-neurologist-ranchi`}
-                className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
-              >
-                {t("viewFullProfile")}
-              </Link>
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <Link
+                  href={lang === "hi" ? `/hi/${resolveSlug("dr-yuvraj-lahre-neurologist-ranchi", "hi")}` : `/dr-yuvraj-lahre-neurologist-ranchi`}
+                  className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                >
+                  {t("viewFullProfile")}
+                </Link>
+                <Link
+                  href={`${lang === "hi" ? `/hi/${resolveSlug("dr-yuvraj-lahre-neurologist-ranchi", "hi")}` : `/dr-yuvraj-lahre-neurologist-ranchi`}#publications`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary hover:bg-primary/20 transition-colors"
+                >
+                  <BookOpen className="size-3.5" />
+                  <span>{t("lahreResearchBadge")}</span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -169,12 +179,21 @@ export default async function DoctorsPage({ params }: PageProps) {
               <p className="text-muted-foreground leading-relaxed">
                 {t("prabhaBio")}
               </p>
-              <Link
-                href={lang === "hi" ? `/hi/${resolveSlug("dr-dibya-prabha-ophthalmologist-ranchi", "hi")}` : `/dr-dibya-prabha-ophthalmologist-ranchi`}
-                className="inline-flex items-center gap-1 mt-4 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
-              >
-                {t("viewFullProfile")}
-              </Link>
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <Link
+                  href={lang === "hi" ? `/hi/${resolveSlug("dr-dibya-prabha-ophthalmologist-ranchi", "hi")}` : `/dr-dibya-prabha-ophthalmologist-ranchi`}
+                  className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+                >
+                  {t("viewFullProfile")}
+                </Link>
+                <Link
+                  href={`${lang === "hi" ? `/hi/${resolveSlug("dr-dibya-prabha-ophthalmologist-ranchi", "hi")}` : `/dr-dibya-prabha-ophthalmologist-ranchi`}#publications`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary hover:bg-primary/20 transition-colors"
+                >
+                  <BookOpen className="size-3.5" />
+                  <span>{t("prabhaResearchBadge")}</span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>

@@ -7,6 +7,7 @@ import ConditionCard from "@/components/seo/condition-card";
 import WarningSigns from "@/components/seo/warning-signs";
 import FaqSection from "@/components/seo/faq-section";
 import SectionContent from "@/components/seo/section-content";
+import PageCitations from "@/components/seo/page-citations";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 
@@ -123,6 +124,8 @@ export default function ConditionTemplate({ page, lang }: { page: ConditionSeoPa
           ))}
         </dl>
       </section>
+
+      <PageCitations slug={page.slug} lang={lang} />
 
       <WarningSigns items={page.whenToSeeDoctor} title={t("whenToSeeDoctor")} />
 

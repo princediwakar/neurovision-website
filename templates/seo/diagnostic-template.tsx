@@ -6,6 +6,7 @@ import RelatedPages from "@/components/seo/related-pages";
 import ProcedureSteps from "@/components/seo/procedure-steps";
 import FaqSection from "@/components/seo/faq-section";
 import SectionContent from "@/components/seo/section-content";
+import PageCitations from "@/components/seo/page-citations";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 import OnlineBookingBtn from "@/components/OnlineBookingBtn";
 
@@ -83,6 +84,8 @@ export default function DiagnosticTemplate({ page, lang }: { page: DiagnosticSeo
           </div>
         </section>
       )}
+
+      <PageCitations slug={page.slug} lang={lang} />
 
       {page.relatedConditions.length > 0 && (
         <section className="max-w-5xl mx-auto px-4 py-10">

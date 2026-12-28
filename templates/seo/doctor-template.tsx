@@ -4,6 +4,7 @@ import { CLINIC } from "@/lib/seo-pages/constants";
 import { useTranslations } from "next-intl";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
+import DoctorPublications from "@/components/seo/doctor-publications";
 import { BookOpen, Building2, Clock, ExternalLink, GraduationCap, MapPin, Microscope, Phone, Star } from "lucide-react";
 import BookAppointmentBtn from "@/components/BookAppointmentBtn";
 import OnlineBookingBtn from "@/components/OnlineBookingBtn";
@@ -121,6 +122,8 @@ export default function DoctorTemplate({ page, lang }: { page: DoctorSeoPage; la
           </div>
         </div>
       </section>
+
+      <DoctorPublications doctorKey={isLahre ? "lahre" : "prabha"} lang={lang} />
 
       <section className="max-w-5xl mx-auto px-4 py-10">
         <div className="flex flex-wrap items-center justify-between gap-2 mb-6">

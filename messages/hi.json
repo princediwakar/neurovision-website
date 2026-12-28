@@ -135,13 +135,15 @@
     "lahreInstitution2": "रिम्स रांची",
     "lahreInstitution3": "एम्स, भुवनेश्वर",
     "lahreAchievement1Title": "स्वर्ण पदक विजेता",
-    "lahreAchievement1Desc": "डीएम न्यूरोलॉजी प्रशिक्षण के दौरान",
+    "lahreAchievement1Desc": "रिम्स रांची से एमडी मेडिसिन में",
     "lahreAchievement2Title": "शोध प्रकाशन",
-    "lahreAchievement2Desc": "राष्ट्रीय और अंतरराष्ट्रीय पत्रिकाओं में 20 से अधिक शोध पत्र प्रकाशित",
+    "lahreAchievement2Desc": "7 पबमेड-इंडेक्स्ड · 13 पीयर-रिव्यूड शोध पत्र और 10+ कॉन्फ्रेंस सारांश",
     "lahreAchievement3Title": "कॉन्फ्रेंस स्पीकर",
-    "lahreAchievement3Desc": "राष्ट्रीय न्यूरोलॉजी कॉन्फ्रेंस में नियमित वक्ता",
+    "lahreAchievement3Desc": "WCN, IANCON और इंडियन नेशनल स्ट्रोक कॉन्फ्रेंस में वक्ता",
+    "lahreResearchBadge": "7 पबमेड पेपर · 13 प्रकाशन",
+    "prabhaResearchBadge": "8 पबमेड पेपर · ORCID सत्यापित",
     "prabhaQualifications": "एमबीबीएस, एमएस ऑप्थल्मोलॉजी, फीको, फेलो - रेटिना एवं विट्रियस",
-    "prabhaDegree2": "एमडी इन ऑप्थल्मोलॉजी",
+    "prabhaDegree2": "एमएस इन ऑप्थल्मोलॉजी",
     "prabhaDegree3": "फेलोशिप",
     "prabhaInstitution1": "एमजीएम जमशेदपुर",
     "prabhaInstitution2": "रिम्स रांची",
@@ -224,7 +226,28 @@
       "bookAppointmentWith": "{doctor} के साथ अपॉइंटमेंट बुक करें",
       "visitClinic": "{clinic}, रांची आएं। सोमवार-शनिवार, सुबह 9 बजे से रात 8 बजे तक खुला।",
       "clinicHoursAddress": "सोम–शनि, सुबह 9 – रात 8 · विकास सदर, नियोरी, रांची",
-      "patientReviews": "मरीज़ों के अनुभव"
+      "patientReviews": "मरीज़ों के अनुभव",
+      "publications": {
+        "eyebrow": "साक्ष्य-आधारित चिकित्सा",
+        "heading": "शोध और पीयर-रिव्यूड प्रकाशन",
+        "subtitle": "मान्यता प्राप्त चिकित्सा शोध पत्र एवं राष्ट्रीय/अंतरराष्ट्रीय कॉन्फ्रेंस प्रस्तुतियां।",
+        "statPubmed": "{count} पबमेड-इंडेक्स्ड",
+        "statTotal": "{count} पीयर-रिव्यूड पेपर",
+        "statFirstAuthor": "{count} प्रथम लेखक",
+        "profilesLabel": "सत्यापित प्रोफ़ाइल",
+        "membershipsHeading": "पेशेवर सदस्यताएं और सम्मान",
+        "pubmedHeading": "पबमेड-इंडेक्स्ड जर्नल लेख",
+        "pmcFullText": "PMC निःशुल्क पूर्ण पाठ",
+        "moreHeading": "अतिरिक्त प्रकाशन ({papers}) और कॉन्फ्रेंस सारांश ({abstracts})",
+        "additionalPapersLabel": "अतिरिक्त DOI-इंडेक्स्ड लेख",
+        "conferencesLabel": "कॉन्फ्रेंस प्रस्तुतियां और प्रकाशित सारांश"
+      }
+    },
+    "citations": {
+      "eyebrow": "हमारे डॉक्टर का प्रकाशित शोध",
+      "heading": "संबंधित पीयर-रिव्यूड चिकित्सा साक्ष्य",
+      "subtitle": "इस विषय से सीधे संबंधित हमारे विशेषज्ञ द्वारा प्रकाशित पबमेड-इंडेक्स्ड अध्ययन।",
+      "readFullText": "पूर्ण पाठ पढ़ें (PMC)"
     }
   },
   "notFound": {

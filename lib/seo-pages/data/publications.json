@@ -1,0 +1,635 @@
+{
+  "publications": [
+    {
+      "id": "lahre-pnl-cytokines-2026",
+      "year": 2026,
+      "datePublished": "2026-10-05",
+      "authors": "Bhoi SK, Jha M, Lahre Y, Purkait S, Saharia GK, Naik S, Samal P, Behera P",
+      "title": "The role of serum and cerebrospinal fluid cytokines in diagnosis and management of pure neuritic leprosy",
+      "journal": "Transactions of the Royal Society of Tropical Medicine and Hygiene",
+      "volumeIssuePages": "120(10):1021–1026",
+      "doi": "10.1093/trstmh/trag060",
+      "pmid": "42179045",
+      "indexedInPubMed": true,
+      "studyType": "Observational Study",
+      "summary": {
+        "en": "Evaluates serum and CSF cytokine profiles alongside nerve histopathology to aid early diagnosis and treatment monitoring in pure neuritic leprosy.",
+        "hi": "प्योर् न्यूरिटिक कुष्ठ रोग के प्रारंभिक निदान और उपचार निगरानी के लिए सीरम व सीएसएफ साइटोकाइन प्रोफाइल का अध्ययन।"
+      },
+      "relatedSlugs": [
+        "neuropathy-treatment-in-ranchi"
+      ],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-rtms-spasticity-2025",
+      "year": 2025,
+      "datePublished": "2025-08",
+      "authors": "Lahre Y, Bhoi SK, Jha M, Samal P, Naik S",
+      "title": "Analysis of MEP parameters in patients with post stroke spasticity in relation with rTMS therapy",
+      "journal": "Acta Neurologica Belgica",
+      "volumeIssuePages": "125(4):1015–1023",
+      "doi": "10.1007/s13760-025-02796-x",
+      "pmid": "40317412",
+      "indexedInPubMed": true,
+      "studyType": "Randomized Controlled Trial",
+      "authorRole": "First Author",
+      "summary": {
+        "en": "Randomized controlled trial showing how low-frequency repetitive transcranial magnetic stimulation (rTMS) modulates motor evoked potentials in post-stroke upper-limb spasticity.",
+        "hi": "स्ट्रोक के बाद अकड़न (स्पैस्टिसिटी) के रोगियों में लो-फ्रीक्वेंसी rTMS थेरेपी के प्रभाव का रैंडमाइज़्ड कंट्रोल्ड ट्रायल।"
+      },
+      "relatedSlugs": [
+        "stroke-rehabilitation-in-ranchi",
+        "nerve-conduction-study-in-ranchi"
+      ],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-pnl-mri-2025",
+      "year": 2025,
+      "datePublished": "2025-04-02",
+      "authors": "Bhoi SK, Naik S, Lahre Y, Jha M, Purkait S, Samal P, Saharia GK, Sree Charan VR, Behera P",
+      "title": "Involvement Beyond Peripheral Nerves in Pure Neuritic Leprosy: An MR Imaging Study",
+      "journal": "AJNR. American Journal of Neuroradiology",
+      "volumeIssuePages": "46(4):784–791",
+      "doi": "10.3174/ajnr.A8562",
+      "pmid": "40113255",
+      "pmcid": "PMC11979836",
+      "indexedInPubMed": true,
+      "studyType": "Observational Study",
+      "summary": {
+        "en": "Prospective MRI study demonstrating plexus, dorsal root ganglion, and subclinical central nervous system involvement beyond peripheral nerves in pure neuritic leprosy.",
+        "hi": "प्रॉस्पेक्टिव MRI अध्ययन जो प्योर् न्यूरिटिक कुष्ठ रोग में परिधीय नसों से आगे प्लेक्सस व केंद्रीय तंत्रिका तंत्र की भागीदारी दर्शाता है।"
+      },
+      "relatedSlugs": [
+        "neuropathy-treatment-in-ranchi",
+        "mri-scan-in-ranchi"
+      ],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-thymus-mdct-2025",
+      "year": 2025,
+      "datePublished": "2025-04-01",
+      "authors": "Naik S, Shri A, Sidhu S, Lahre Y, Bag ND, Bhoi SK, Mohakud S",
+      "title": "Multidetector computed tomography evaluation of normal thymus and variations with age",
+      "journal": "Journal of Minimal Access Surgery",
+      "volumeIssuePages": "21(2):101–106",
+      "doi": "10.4103/jmas.jmas_25_23",
+      "pmid": "37706407",
+      "pmcid": "PMC12054957",
+      "indexedInPubMed": true,
+      "summary": {
+        "en": "Characterizes age-related CT appearance, size, attenuation, and fatty involution of the normal thymus gland.",
+        "hi": "विभिन्न आयु वर्गों में सामान्य थाइमस ग्रंथि के आकार और संरचना के सीटी स्कैन परिवर्तनों का मूल्यांकन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-je-jharkhand-2024",
+      "year": 2024,
+      "datePublished": "2024-09",
+      "authors": "Lahre Y, Jha DK, Minj G, Prasad U, Bodra D",
+      "title": "A Study of 32 Adult Patients of Japanese Encephalitis in Jharkhand",
+      "journal": "Journal of the Association of Physicians of India",
+      "volumeIssuePages": "72(9):19–21",
+      "doi": "10.59556/japi.72.0625",
+      "pmid": "39291511",
+      "indexedInPubMed": true,
+      "studyType": "Observational Study",
+      "authorRole": "First Author",
+      "summary": {
+        "en": "Prospective Jharkhand study profiling clinical presentation, high mortality, and neurological sequelae among 32 confirmed adult Japanese encephalitis patients.",
+        "hi": "झारखंड के 32 वयस्क जापानी एन्सेफलाइटिस रोगियों के लक्षणों, मृत्यु दर और न्यूरोलॉजिकल परिणामों का अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-pnl-ep-2024",
+      "year": 2024,
+      "datePublished": "2024-06",
+      "authors": "Bhoi SK, Lahre Y, Jha M, Naik S, Purkait S, Samal P, Saharia GK, Kumar M, Behera P",
+      "title": "From periphery to center, untold story of pure neuritic leprosy: an electrophysiological study",
+      "journal": "Acta Neurologica Belgica",
+      "volumeIssuePages": "124(3):935–941",
+      "doi": "10.1007/s13760-024-02503-2",
+      "pmid": "38438636",
+      "indexedInPubMed": true,
+      "studyType": "Observational Study",
+      "authorRole": "2nd Author",
+      "summary": {
+        "en": "Assesses visual, somatosensory, and brainstem auditory evoked potentials to detect subclinical central pathway involvement in pure neuritic leprosy.",
+        "hi": "प्योर् न्यूरिटिक कुष्ठ रोग में सबक्लिनिकल सेंट्रल पाथवे भागीदारी जांचने हेतु VEP, SSEP और BAEP का अध्ययन।"
+      },
+      "relatedSlugs": [
+        "neuropathy-treatment-in-ranchi",
+        "nerve-conduction-study-in-ranchi"
+      ],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-cts-mri-2023",
+      "year": 2023,
+      "datePublished": "2023",
+      "authors": "Naik S, Mahanty S, Bhoi SK, Lahre Y, Bag ND, Mohakud S",
+      "title": "MRI of wrist and diffusion tensor imaging of the median nerve in patients with carpal tunnel syndrome",
+      "journal": "Journal of Neurosciences in Rural Practice",
+      "volumeIssuePages": "14(2):302–307",
+      "doi": "10.25259/JNRP_57_2022",
+      "pmid": "37181193",
+      "pmcid": "PMC10174157",
+      "indexedInPubMed": true,
+      "summary": {
+        "en": "3T MRI and diffusion tensor imaging study comparing median nerve cross-sectional area and microstructure in carpal tunnel syndrome versus healthy controls.",
+        "hi": "कार्पल टनल सिंड्रोम में 3T MRI और डिफ्यूज़न टेंसर इमेजिंग द्वारा मीडियन नर्व का तुलनात्मक मूल्यांकन।"
+      },
+      "relatedSlugs": [
+        "carpal-tunnel-treatment-in-ranchi",
+        "mri-scan-in-ranchi",
+        "neuropathy-treatment-in-ranchi"
+      ],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "prabha-richter-lymphoma-2026",
+      "year": 2026,
+      "datePublished": "2026-09",
+      "authors": "Prabha D, Raval V, Mishra D",
+      "title": "Vitreoretinal lymphoma revealing Richter transformation",
+      "journal": "American Journal of Ophthalmology Case Reports",
+      "volumeIssuePages": "43:102631",
+      "doi": "10.1016/j.ajoc.2026.102631",
+      "pmid": "42564912",
+      "pmcid": "PMC13445489",
+      "indexedInPubMed": true,
+      "studyType": "Case Report",
+      "authorRole": "First Author",
+      "summary": {
+        "en": "Reports a rare case of Richter transformation in chronic lymphocytic leukemia first presenting as bilateral diffuse large B-cell vitreoretinal lymphoma.",
+        "hi": "क्रॉनिक लिम्फोसाइटिक ल्यूकेमिया में रिक्टर ट्रांसफॉर्मेशन के दुर्लभ मामले की रिपोर्ट जो विट्रेओरेटिनल लिम्फोमा के रूप में सामने आया।"
+      },
+      "relatedSlugs": [
+        "ocular-oncology-in-ranchi"
+      ],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-dch-sws-2026",
+      "year": 2026,
+      "datePublished": "2026-09",
+      "authors": "Prabha D, Senthil S, Kaliki S, Raval V",
+      "title": "Diffuse Choroidal Hemangioma in Sturge-Weber Syndrome: Correlation between Clinical Features, Imaging, and Treatment Response",
+      "journal": "Ocular Oncology and Pathology",
+      "volumeIssuePages": "12(3):145–152",
+      "doi": "10.1159/000551818",
+      "pmid": "42238078",
+      "pmcid": "PMC13229504",
+      "indexedInPubMed": true,
+      "authorRole": "First Author",
+      "summary": {
+        "en": "Eleven-year retrospective study correlating multimodal imaging, treatment outcomes, and prognostic factors in diffuse choroidal hemangioma associated with Sturge-Weber syndrome.",
+        "hi": "स्टर्ज-वेबर सिंड्रोम से जुड़े डिफ्यूज़ कोरॉइडल हेमांजियोमा में इमेजिंग, उपचार और परिणामों का 11-वर्षीय अध्ययन।"
+      },
+      "relatedSlugs": [
+        "ocular-oncology-in-ranchi",
+        "retinal-detachment-surgery-in-ranchi"
+      ],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-rwc-update-2026",
+      "year": 2026,
+      "datePublished": "2026-02",
+      "authors": "Sharma A, Wu L, Bloom S, Stanga P, Cai CX, Singh RP, Verghese S, Chandrakanth P, Prabha D, Rezaei KA",
+      "title": "RWC Update: GLP-1 Receptor Agonists and Non-Arteritic Anterior Ischemic Optic Neuropathy (NAION): Concern or Coincidence?; The Glowport; Retinocytoma",
+      "journal": "Ophthalmic Surgery, Lasers & Imaging Retina",
+      "volumeIssuePages": "57(2):73–76",
+      "doi": "10.3928/23258160-20260114-01",
+      "pmid": "41666351",
+      "indexedInPubMed": true,
+      "summary": {
+        "en": "International Retina World Congress update reviewing GLP-1 receptor agonists and NAION, surgical innovation, and retinocytoma.",
+        "hi": "GLP-1 दवाओं व NAION, आधुनिक रेटिनल नवाचार और रेटिनोसाइटोमा पर अंतरराष्ट्रीय रेटिना वर्ल्ड कांग्रेस अपडेट।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-ubm-review-2025",
+      "year": 2025,
+      "datePublished": "2025-12",
+      "authors": "Prabha D, Singh AD, Raval V",
+      "title": "Ultrasound Biomicroscopy in the Diagnosis and Management of Iris and Ciliary Body Tumors: A Comprehensive Review",
+      "journal": "Ocular Oncology and Pathology",
+      "volumeIssuePages": "11(4):227–236",
+      "doi": "10.1159/000549104",
+      "pmid": "41403974",
+      "pmcid": "PMC12705094",
+      "indexedInPubMed": true,
+      "studyType": "Review",
+      "authorRole": "First Author",
+      "summary": {
+        "en": "Comprehensive review of high-resolution ultrasound biomicroscopy (UBM) for distinguishing, staging, and guiding treatment of iris and ciliary body tumors.",
+        "hi": "आइरिस और सिलियरी बॉडी ट्यूमर के निदान और उपचार में अल्ट्रासाउंड बायोमाइक्रोस्कोपी (UBM) की भूमिका पर विस्तृत समीक्षा।"
+      },
+      "relatedSlugs": [
+        "ocular-oncology-in-ranchi"
+      ],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-candida-rop-2025",
+      "year": 2025,
+      "datePublished": "2025-12-02",
+      "authors": "Prabha D, Belenje A",
+      "title": "Role of Multimodal Imaging in the Diagnosis and Management of Endogenous Candida Endophthalmitis in a neonate with Aggressive Retinopathy of Prematurity",
+      "journal": "Retinal Cases & Brief Reports",
+      "doi": "10.1097/ICB.0000000000001850",
+      "pmid": "41359944",
+      "indexedInPubMed": true,
+      "studyType": "Case Report",
+      "authorRole": "First Author",
+      "note": "Epub ahead of print",
+      "summary": {
+        "en": "Highlights how OCT and widefield imaging differentiate fungal endophthalmitis from toxoplasmosis in a preterm infant with aggressive ROP.",
+        "hi": "समय से पहले जन्मे शिशु (A-ROP) में फंगल एंडोफ्थैल्माइटिस के सटीक निदान हेतु मल्टीमोडल इमेजिंग की उपयोगिता।"
+      },
+      "relatedSlugs": [
+        "oct-scan-in-ranchi",
+        "pediatric-eye-surgery-in-ranchi"
+      ],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-rah-2025",
+      "year": 2025,
+      "datePublished": "2025-11-01",
+      "authors": "Prabha D, Vempuluru VS, Kaliki S, Raval V",
+      "title": "Retinal astrocytic hamartoma with/without tuberous sclerosis: A comparative analysis by multimodal imaging",
+      "journal": "Indian Journal of Ophthalmology",
+      "volumeIssuePages": "73(11):1620–1626",
+      "doi": "10.4103/IJO.IJO_992_25",
+      "pmid": "41148016",
+      "pmcid": "PMC12659833",
+      "indexedInPubMed": true,
+      "studyType": "Multicenter Study",
+      "authorRole": "First Author",
+      "summary": {
+        "en": "23-year multicenter study comparing fundus, OCT, ultrasound, and autofluorescence features of isolated versus tuberous-sclerosis-associated retinal astrocytic hamartomas.",
+        "hi": "ट्यूबरस स्क्लेरोसिस के साथ व बिना रेटिनल एस्ट्रोसाइटिक हैमार्टोमा की मल्टीमोडल इमेजिंग द्वारा तुलनात्मक बहु-केंद्रीय स्टडी।"
+      },
+      "relatedSlugs": [
+        "ocular-oncology-in-ranchi",
+        "oct-scan-in-ranchi",
+        "fundus-photography-in-ranchi"
+      ],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-pdr-octa-2025",
+      "year": 2025,
+      "datePublished": "2025-09",
+      "authors": "Aggarwal A, Prabha D, Takkar B, Sivaprasad S, Rani PK",
+      "title": "Assessment of Relationship between Neovascularization Type Using Wide Field Optical Coherence Tomography Angiography in Eyes with Proliferative Diabetic Retinopathy",
+      "journal": "Ophthalmology and Therapy",
+      "volumeIssuePages": "14(9):2243–2251",
+      "doi": "10.1007/s40123-025-01213-z",
+      "pmid": "40705183",
+      "pmcid": "PMC12370568",
+      "indexedInPubMed": true,
+      "authorRole": "2nd Author",
+      "summary": {
+        "en": "Uses widefield OCT angiography to classify retinal neovascularization subtypes and correlate them with retinal ischemia in proliferative diabetic retinopathy.",
+        "hi": "डायबिटिक रेटिनोपैथी में वाइडफील्ड OCTA द्वारा नई रक्त वाहिकाओं के प्रकार और इस्कीमिया के संबंध का अध्ययन।"
+      },
+      "relatedSlugs": [
+        "diabetic-retinopathy-treatment-in-ranchi",
+        "octa-scan-in-ranchi",
+        "oct-scan-in-ranchi"
+      ],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-gaucher-2023",
+      "year": 2023,
+      "datePublished": "2023-10",
+      "authors": "Rani PK, Prabha D, Jakati S, Nalawade R",
+      "title": "Seeing beyond Gaucher disease: Early detection and treatment of ocular complications",
+      "journal": "Indian Journal of Ophthalmology",
+      "volumeIssuePages": "71(10):3424–3425",
+      "doi": "10.4103/IJO.IJO_996_23",
+      "pmid": "37787254",
+      "pmcid": "PMC10683702",
+      "indexedInPubMed": true,
+      "studyType": "Case Report",
+      "authorRole": "2nd Author",
+      "summary": {
+        "en": "Video case report illustrating surgical management and visual recovery in rare Gaucher disease Type 3 vitreous and retinal deposits.",
+        "hi": "दुर्लभ गौचर रोग टाइप-3 में आंखों की जटिलताओं की शीघ्र पहचान और शल्य चिकित्सा पर वीडियो केस रिपोर्ट।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "lahre-ich-meta-2026",
+      "year": 2026,
+      "datePublished": "2026-05",
+      "authors": "Kumar A, Kumar A, Lahre Y, Kashyap S",
+      "title": "Spontaneous ICH Evacuation Techniques and Traits: A Systematic Review of Literature and Meta-analysis",
+      "journal": "Acta Medica International",
+      "volumeIssuePages": "13(2):200–206",
+      "doi": "10.21276/amit.2026.v13.i2.674",
+      "indexedInPubMed": false,
+      "studyType": "Systematic Review",
+      "summary": {
+        "en": "Compares minimally invasive, endoscopic, conventional craniotomy, and conservative treatment outcomes for spontaneous intracerebral hemorrhage.",
+        "hi": "स्पॉन्टेनियस इंट्रासेरेब्रल हेमरेज की विभिन्न सर्जिकल और कंज़र्वेटिव उपचार विधियों की सिस्टेमेटिक समीक्षा।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "joint-dengue-2020",
+      "year": 2020,
+      "datePublished": "2020-12-24",
+      "authors": "Prabha D, Lahre Y, Kumari L, Kumar P, Singh A",
+      "title": "Ophthalmic Manifestations and its Correlation to Platelet Count in Dengue Patients in a Tertiary Care Hospital of Eastern India",
+      "journal": "East African Scholars Journal of Medical Sciences",
+      "volumeIssuePages": "3(12):406–409",
+      "doi": "10.36349/easms.2020.v03i12.001",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Joint study correlating ocular findings with platelet nadir in hospitalized dengue patients in Jharkhand.",
+        "hi": "डेंगू रोगियों में नेत्र लक्षणों और प्लेटलेट काउंट के संबंध पर संयुक्त अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre",
+        "prabha"
+      ]
+    },
+    {
+      "id": "lahre-ckd-hypothyroid-2020",
+      "year": 2020,
+      "datePublished": "2020-08-26",
+      "authors": "Jha DK, Minj G, Prasad U, Lahre Y, Bodra D",
+      "title": "Occurrence of subclinical and overt hypothyroidism among chronic kidney disease patients",
+      "journal": "International Journal of Research in Medical Sciences",
+      "volumeIssuePages": "8(9):3284–3287",
+      "doi": "10.18203/2320-6012.ijrms20203679",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Cross-sectional study evaluating subclinical and overt hypothyroidism prevalence across CKD stages at RIMS Ranchi.",
+        "hi": "क्रॉनिक किडनी रोगियों में सबक्लिनिकल और ओवर्ट हाइपोथायरायडिज्म पर रिम्स रांची का अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-cirrhosis-ri-2020",
+      "year": 2020,
+      "datePublished": "2020-07-12",
+      "authors": "Bodra D, Prasad U, Jha DK, Minz G, Lahre Y, Munda PK",
+      "title": "Cirrhosis Of Liver: How can Resistivity Index saves life?",
+      "journal": "International Journal of Scientific and Research Publications",
+      "volumeIssuePages": "10(7):379–384",
+      "doi": "10.29322/ijsrp.10.07.2020.p10344",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Examines renal resistive index utility in predicting complications in liver cirrhosis.",
+        "hi": "लिवर सिरोसिस की जटिलताओं के पूर्वानुमान में रीनल रेज़िस्टिविटी इंडेक्स की उपयोगिता।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "lahre-je-rft-lft-2020",
+      "year": 2020,
+      "datePublished": "2020-05-12",
+      "authors": "Bodra D, Lahre Y, Munda PK",
+      "title": "A Study Of Renal Function Test, Liver Function Test, ECG Changes And Their Prognostic Outcome In The Patients Of Japanese Encephalitis In Jharkhand",
+      "journal": "International Journal of Scientific and Research Publications",
+      "volumeIssuePages": "10(5):380–385",
+      "doi": "10.29322/ijsrp.10.05.2020.p10144",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Assesses renal, hepatic, and ECG abnormalities as prognostic markers in Japanese encephalitis patients in Jharkhand.",
+        "hi": "जापानी एन्सेफलाइटिस रोगियों में किडनी, लिवर और ईसीजी बदलावों का अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre"
+      ]
+    },
+    {
+      "id": "joint-citicoline-2019",
+      "year": 2019,
+      "datePublished": "2019-11-01",
+      "authors": "Prabha D, Lahre Y",
+      "title": "Role of Citicoline for Management of Myopic Amblyopia Patients in Tertiary Care Hospital of India",
+      "journal": "International Journal of Contemporary Medical Research (IJCMR)",
+      "volumeIssuePages": "6(11)",
+      "doi": "10.21276/ijcmr.2019.6.11.16",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Joint study assessing adjunctive citicoline therapy in myopic amblyopia.",
+        "hi": "मायोपिक एम्बलायोपिया के प्रबंधन में सिटिकोलिन की भूमिका पर संयुक्त अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "lahre",
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-congenital-cataract-2022",
+      "year": 2022,
+      "datePublished": "2022-07-01",
+      "authors": "Mukherji P, Prabha D",
+      "title": "Study of visual outcomes and complications of cataract surgery in congenital cataract cases in tribal population of Jharkhand",
+      "journal": "International Journal of Medical Ophthalmology",
+      "volumeIssuePages": "4(2):18–20",
+      "doi": "10.33545/26638266.2022.v4.i2a.122",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Evaluates surgical visual outcomes and complications of congenital cataract surgery among Jharkhand's tribal population.",
+        "hi": "झारखंड की जनजातीय आबादी में जन्मजात मोतियाबिंद सर्जरी के दृश्य परिणामों का अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-corneal-ulcer-2019",
+      "year": 2019,
+      "datePublished": "2019-07-01",
+      "authors": "Prabha D, Sinha VB, Kumar S",
+      "title": "Aetiology and risk factors of bacterial corneal ulcer in tribal population of Jharkhand",
+      "journal": "International Journal of Medical Ophthalmology",
+      "volumeIssuePages": "1(2):34–36",
+      "doi": "10.33545/26638266.2019.v1.i2a.18",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Identifies microbial etiology and modifiable risk factors for bacterial corneal ulcers in Jharkhand.",
+        "hi": "झारखंड की जनजातीय आबादी में बैक्टीरियल कॉर्नियल अल्सर के कारणों और जोखिम कारकों का अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "prabha"
+      ]
+    },
+    {
+      "id": "prabha-pediatric-trauma-2019",
+      "year": 2019,
+      "datePublished": "2019",
+      "authors": "Prabha D, Sinha VB",
+      "title": "Clinical Profile and Visual Outcome of Paediatric Ocular Trauma in a Tertiary Care Hospital in Jharkhand",
+      "journal": "EyeQuest",
+      "volumeIssuePages": "44(2):22",
+      "doi": "10.4103/2222-8888.358965",
+      "indexedInPubMed": false,
+      "summary": {
+        "en": "Profiles causes and visual outcomes of pediatric ocular trauma at RIMS Ranchi.",
+        "hi": "रिम्स रांची में बच्चों की आंखों की चोटों के कारणों और दृश्य परिणामों का अध्ययन।"
+      },
+      "relatedSlugs": [],
+      "doctorKeys": [
+        "prabha"
+      ]
+    }
+  ],
+  "conferenceAbstracts": {
+    "lahre": [
+      {
+        "event": "IANCON 2025",
+        "year": 2025,
+        "title": "A MR Imaging Study of Pure Neuritic Leprosy Beyond Peripheral Nerves",
+        "venue": "Ann Indian Acad Neurol 29(Suppl 1)",
+        "refId": "Abstract 128",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978741/"
+      },
+      {
+        "event": "IANCON 2024",
+        "year": 2024,
+        "title": "Peripheral Nerves and Beyond in Pure Neuritic Leprosy: Neuroimaging Study",
+        "venue": "Ann Indian Acad Neurol 27(Suppl 1)",
+        "refId": "Abstract 141",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829251/"
+      },
+      {
+        "event": "WCN 2023",
+        "year": 2023,
+        "title": "Analysis of MEP parameters in patients with post stroke spasticity in relation with RTMS therapy",
+        "venue": "J Neurol Sci 455:122162",
+        "url": "https://doi.org/10.1016/j.jns.2023.122162"
+      },
+      {
+        "event": "WCN 2023",
+        "year": 2023,
+        "title": "Analysis of neuroplasticity in post stroke spasticity: Serial MEP study",
+        "venue": "J Neurol Sci 455:122276",
+        "url": "https://doi.org/10.1016/j.jns.2023.122276"
+      },
+      {
+        "event": "WCN 2023",
+        "year": 2023,
+        "title": "Eyes: Gateway to the brain",
+        "venue": "J Neurol Sci 455:121246",
+        "url": "https://doi.org/10.1016/j.jns.2023.121246"
+      },
+      {
+        "event": "IANCON 2023",
+        "year": 2023,
+        "title": "Platform Abstracts 113 & 115: Post-Stroke Spasticity Serial MEP & Pure Neuritic Leprosy Electrophysiology",
+        "venue": "Ann Indian Acad Neurol 26(Suppl 2)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10637578/"
+      },
+      {
+        "event": "IANCON 2023",
+        "year": 2023,
+        "title": "Poster Abstracts 623 & 828: Eyes Gateway to the Brain & Add-on rTMS in Post-Stroke Spasticity",
+        "venue": "Ann Indian Acad Neurol 26(Suppl 2)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10637580/"
+      },
+      {
+        "event": "APICON 2020",
+        "year": 2020,
+        "title": "High mortality and morbidity of Japanese encephalitis among adults of Jharkhand: need for awareness and vaccination",
+        "venue": "J Assoc Physicians India 68(1):92"
+      }
+    ],
+    "prabha": [
+      {
+        "event": "AIOC 2026",
+        "year": 2026,
+        "title": "Retinal Astrocytic Hamartoma With/without Tuberous Sclerosis: Analysis By Multimodal Imaging",
+        "venue": "AIOS Scientific Program (Ocular Oncology)",
+        "refId": "Free Paper FP85"
+      },
+      {
+        "event": "AIOC 2026",
+        "year": 2026,
+        "title": "Retinal Imaging & Deep Learning For Non-Invasive Prediction Of NCD Risk In Eastern India Population",
+        "venue": "AIOS Scientific Program (Co-author)"
+      },
+      {
+        "event": "AIOC 2024",
+        "year": 2024,
+        "title": "Walking in a winter wonderland: A Rare case of Gaucher disease",
+        "venue": "AIOS Scientific Program (Posterior Segment)",
+        "refId": "Video VT113"
+      },
+      {
+        "event": "VRSI",
+        "year": 2025,
+        "title": "Peripheral Exudative Hemorrhagic Chorioretinopathy: Multicenter Indian Cohort",
+        "venue": "Vitreoretinal Society of India Scientific Program"
+      },
+      {
+        "event": "VRSI",
+        "year": 2024,
+        "title": "Optic Disc Sunburst: A Rare Ocular Presentation Of Metastatic Adenocarcinoma",
+        "venue": "Vitreoretinal Society of India Scientific Program"
+      }
+    ]
+  }
+}

@@ -135,13 +135,15 @@
     "lahreInstitution2": "RIMS Ranchi",
     "lahreInstitution3": "AIIMS, Bhubaneswar",
     "lahreAchievement1Title": "Gold Medalist",
-    "lahreAchievement1Desc": "Neurology during DM training",
+    "lahreAchievement1Desc": "MD Medicine at RIMS Ranchi",
     "lahreAchievement2Title": "Research Publications",
-    "lahreAchievement2Desc": "Published over 20 research papers in national and international journals",
+    "lahreAchievement2Desc": "7 PubMed-indexed · 13 peer-reviewed papers & 10+ conference abstracts",
     "lahreAchievement3Title": "Conference Speaker",
-    "lahreAchievement3Desc": "Regular speaker at national neurology conferences",
+    "lahreAchievement3Desc": "Speaker at WCN, IANCON & Indian National Stroke Conference",
+    "lahreResearchBadge": "7 PubMed Papers · 13 Publications",
+    "prabhaResearchBadge": "8 PubMed Papers · ORCID Verified",
     "prabhaQualifications": "MBBS, MS Ophthalmology, FICO, Fellow - Retina & Vitreous",
-    "prabhaDegree2": "MD in Ophthalmology",
+    "prabhaDegree2": "MS in Ophthalmology",
     "prabhaDegree3": "Fellowship",
     "prabhaInstitution1": "MGM Jamshedpur",
     "prabhaInstitution2": "RIMS Ranchi",
@@ -224,7 +226,28 @@
       "bookAppointmentWith": "Book an Appointment with {doctor}",
       "visitClinic": "Visit {clinic}, Ranchi. Open Mon–Sat, 9 AM – 8 PM.",
       "clinicHoursAddress": "Mon–Sat, 9 AM – 8 PM · Vikas Sadar, Neori, Ranchi",
-      "patientReviews": "Patient Feedback"
+      "patientReviews": "Patient Feedback",
+      "publications": {
+        "eyebrow": "Evidence-Based Practice",
+        "heading": "Research & Peer-Reviewed Publications",
+        "subtitle": "Indexed medical research and national/international conference presentations.",
+        "statPubmed": "{count} PubMed-Indexed",
+        "statTotal": "{count} Peer-Reviewed Papers",
+        "statFirstAuthor": "{count} First-Author",
+        "profilesLabel": "Verified Profiles",
+        "membershipsHeading": "Professional Memberships & Honors",
+        "pubmedHeading": "PubMed-Indexed Journal Articles",
+        "pmcFullText": "PMC Free Full Text",
+        "moreHeading": "Additional Publications ({papers}) & Conference Abstracts ({abstracts})",
+        "additionalPapersLabel": "Additional DOI-Indexed Articles",
+        "conferencesLabel": "Conference Presentations & Published Abstracts"
+      }
+    },
+    "citations": {
+      "eyebrow": "Doctor's Published Research",
+      "heading": "Relevant Peer-Reviewed Evidence",
+      "subtitle": "Published PubMed-indexed studies by our treating specialist directly relevant to this topic.",
+      "readFullText": "Read Full Text (PMC)"
     }
   },
   "notFound": {
