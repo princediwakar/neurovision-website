@@ -23,6 +23,7 @@ const ophthalmologyIconMap: Record<string, LucideIcon> = {
 };
 import CTA from "@/components/sections/cta";
 import ConditionCard from "@/components/seo/condition-card";
+import ServiceAreas from "@/components/seo/service-areas";
 import { getPlainText } from "@/components/seo/section-content";
 import { getPagesByCategory, getSeoPage, resolveSlug } from "@/lib/seo-pages/registry";
 import { CLINIC } from "@/lib/seo-pages/constants";
@@ -141,6 +142,13 @@ export default async function OphthalmologyPage({ params }: PageProps) {
   const ophthalmologySymptoms = allSymptoms.filter(
     (s) => s.clinician === "dr-prabha"
   );
+
+  const ophthalmologyGuides = [
+    ...getPagesByCategory("specialist", lang),
+    ...getPagesByCategory("info", lang),
+  ].filter((p) => p.clinician === "dr-prabha" || p.clinician === "both");
+  const isHi = lang === "hi";
+  const prefix = isHi ? "/hi" : "";
 
   const featuredSpecialists = FEATURED_OPHTHALMOLOGY_SLUGS.map((slug) => {
     const lookupSlug = lang === "hi" ? resolveSlug(slug, "hi") : slug;
@@ -373,9 +381,46 @@ export default async function OphthalmologyPage({ params }: PageProps) {
             })}
           </div>
         </div>
+        {/* Guides, Specialists & Cost Resources */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {isHi ? "विशेषज्ञ सेवाएं, गाइड और खर्च की जानकारी" : "Guides, Specialists & Cost Resources"}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {isHi
+              ? "रांची में नेत्र विशेषज्ञ सेवाओं, रेटिना गाइड और इलाज के अनुमानित खर्च की जानकारी देखें।"
+              : "Explore eye specialist services, retina care guides, and treatment cost overviews in Ranchi."}
+          </p>
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {ophthalmologyGuides.map((guide) => (
+              <Link
+                key={guide.slug}
+                href={`${prefix}/${guide.slug}`}
+                className="p-4 bg-card border border-border rounded-xl hover:border-primary/40 hover:shadow-sm transition-all text-sm font-medium text-foreground hover:text-primary"
+              >
+                {guide.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <ServiceAreas
+          lang={lang}
+          clinician="dr-prabha"
+          heading={
+            isHi
+              ? "झारखंड भर में नेत्र और रेटिना सेवाएं"
+              : "Eye & Retina Care Across Jharkhand"
+          }
+          subtitle={
+            isHi
+              ? "आस-पास के जिलों और शहरों से मरीज नियमित रूप से रांची स्थित न्यूरोविज़न क्लिनिक में डॉ. दिब्या प्रभा से परामर्श के लिए आते हैं।"
+              : "Patients regularly visit Dr. Dibya Prabha at Neurovision Clinic, Ranchi from nearby districts and cities."
+          }
+        />
       </MaxWidthWrapper>
 
-      <CTA />
+      <CTA lang={lang} />
 
       {/* JSON-LD */}
       {jsonLdBlocks.map((block, i) => (

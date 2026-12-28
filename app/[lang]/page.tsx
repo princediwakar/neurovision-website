@@ -3,6 +3,7 @@ import StatsBar from '@/components/sections/stats-bar'
 import { getGalleryImages } from '@/utils/getGalleryImages'
 import { getFeaturedHomepageConditions } from '@/lib/seo-pages/featured-pages'
 import { resolveSlug } from '@/lib/seo-pages/registry'
+import { buildHomepageJsonLd, serializeJsonLd } from '@/lib/seo-pages/schema-site'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
@@ -64,7 +65,12 @@ export function generateStaticParams() {
 const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
   const { lang } = await params;
   setRequestLocale(lang);
-  const images = await getGalleryImages();
+  const [images, faqT] = await Promise.all([
+    getGalleryImages(),
+    getTranslations({ locale: lang, namespace: "sections.faq" }),
+  ]);
+  const faqs = faqT.raw("questions") as Array<{ question: string; answer: string }>;
+  const homepageJsonLd = buildHomepageJsonLd(lang, faqs);
   const featuredConditions = getFeaturedHomepageConditions(lang).map((c) => ({
     slug: c.slug,
     shortName: c.shortName,
@@ -117,6 +123,10 @@ const HomePage = async ({ params }: { params: Promise<{ lang: string }> }) => {
 
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(homepageJsonLd) }}
+      />
       <HeroSection lang={lang} />
       <StatsBar lang={lang} />
       <Doctors lang={lang} />

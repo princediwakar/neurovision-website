@@ -1,7 +1,9 @@
+import Link from "next/link";
 import { LocationSeoPage } from "@/lib/seo-pages/types";
 import { CLINIC } from "@/lib/seo-pages/constants";
+import { getPagesByCategory } from "@/lib/seo-pages/registry";
 import { useTranslations } from "next-intl";
-import { Phone } from "lucide-react";
+import { ArrowRight, MapPin, Phone } from "lucide-react";
 import RelatedPages from "@/components/seo/related-pages";
 import FaqSection from "@/components/seo/faq-section";
 import SeoArticleShell, { type SeoTocItem } from "@/components/seo/seo-article-shell";
@@ -17,6 +19,31 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
   const doctorTitle = page.clinician === "dr-lahre" ? td("lahreTitle") : td("prabhaTitle");
   const department = page.clinician === "dr-lahre" ? t("neurological") : t("ophthalmologyRetinal");
   const city = page.targetCity;
+  const isHi = lang === "hi";
+  const prefix = isHi ? "/hi" : "";
+  const isNeuro = page.clinician === "dr-lahre";
+  const hubHref = `${prefix}/${isNeuro ? "neurology" : "ophthalmology"}`;
+  const hubLabel = isNeuro
+    ? (isHi ? "सभी न्यूरोलॉजी सेवाएं" : "All Neurology Services")
+    : (isHi ? "सभी नेत्र और रेटिना सेवाएं" : "All Eye & Retina Services");
+
+  const sameClinicianLocations = (getPagesByCategory("location", lang) as LocationSeoPage[]).filter(
+    (p) => p.clinician === page.clinician
+  );
+  const currentIdx = sameClinicianLocations.findIndex((p) => p.slug === page.slug);
+  const siblingCount = Math.min(8, Math.max(0, sameClinicianLocations.length - 1));
+  const siblingLocations: LocationSeoPage[] = [];
+  if (currentIdx >= 0) {
+    for (let offset = 1; offset <= siblingCount; offset++) {
+      siblingLocations.push(
+        sameClinicianLocations[(currentIdx + offset) % sameClinicianLocations.length]
+      );
+    }
+  } else {
+    siblingLocations.push(
+      ...sameClinicianLocations.filter((p) => p.slug !== page.slug).slice(0, siblingCount)
+    );
+  }
 
   const tocItems: SeoTocItem[] = [
     { id: "about", label: t("doctorServing", { doctorTitle, city }) },
@@ -69,6 +96,38 @@ export default function LocationTemplate({ page, lang }: { page: LocationSeoPage
             </div>
           </section>
           <RelatedPages slugs={page.relatedPages} lang={lang} />
+          {siblingLocations.length > 0 && (
+            <section className="bg-muted/40 border-t border-border/60 py-10 px-4 sm:px-6 lg:px-8">
+              <div className="max-w-6xl mx-auto">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
+                  <h2 className="text-xl font-bold text-foreground">
+                    {isHi ? "आस-पास के अन्य जिले जहाँ से मरीज आते हैं" : "Other Nearby Districts We Serve"}
+                  </h2>
+                  <Link
+                    href={hubHref}
+                    className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                  >
+                    <span>{hubLabel}</span>
+                    <ArrowRight className="size-3.5 shrink-0" aria-hidden="true" />
+                  </Link>
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  {siblingLocations.map((loc) => (
+                    <Link
+                      key={loc.slug}
+                      href={`${prefix}/${loc.slug}`}
+                      className="flex items-center gap-2 p-3 bg-card border border-border rounded-xl hover:border-primary/50 hover:shadow-sm transition-all group"
+                    >
+                      <MapPin className="size-3.5 text-primary shrink-0" aria-hidden="true" />
+                      <span className="text-sm font-medium text-foreground group-hover:text-primary transition-colors truncate">
+                        {loc.targetCity}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
           <FaqSection faqs={page.faqs} />
         </>
       }

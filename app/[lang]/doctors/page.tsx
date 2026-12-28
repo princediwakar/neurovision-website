@@ -5,6 +5,7 @@ import Link from "next/link";
 import CTA from "@/components/sections/cta";
 import { getTranslations } from "next-intl/server";
 import { resolveSlug } from "@/lib/seo-pages/registry";
+import { buildDoctorsPageJsonLd, serializeJsonLd } from "@/lib/seo-pages/schema-site";
 import { BookOpen } from "lucide-react";
 import type { Metadata } from "next";
 
@@ -16,13 +17,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { lang } = await params;
   const t = await getTranslations({ locale: lang, namespace: "doctors" });
   return {
-    title: { absolute: t("title") },
-    description: t("subtitle"),
+    title: { absolute: t("metaTitle") },
+    description: t("metaDescription"),
     alternates: {
       canonical: lang === "hi" ? "https://www.neurovisionhospital.com/hi/doctors" : "https://www.neurovisionhospital.com/doctors",
       languages: {
         en: "https://www.neurovisionhospital.com/doctors",
         hi: "https://www.neurovisionhospital.com/hi/doctors",
+        "x-default": "https://www.neurovisionhospital.com/doctors",
       },
     },
   };
@@ -31,9 +33,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function DoctorsPage({ params }: PageProps) {
   const { lang } = await params;
   const t = await getTranslations("doctors");
+  const jsonLd = buildDoctorsPageJsonLd(lang);
 
   return (
     <section className=" ">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
       <MaxWidthWrapper className="py-12 sm:py-16 space-y-24 lg:py-20">
         <PageHeader
           label={t("label")}

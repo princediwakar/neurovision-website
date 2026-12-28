@@ -230,7 +230,8 @@
       "when-to-see-an-ophthalmologist",
       "neurologist-in-ranchi",
       "dr-yuvraj-lahre-neurologist-ranchi",
-      "when-to-see-a-neurologist"
+      "when-to-see-a-neurologist",
+      "squint-surgery-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -322,7 +323,8 @@
       "when-to-see-an-ophthalmologist",
       "conjunctivitis-treatment-in-ranchi",
       "uveitis-treatment-in-ranchi",
-      "dry-eye-treatment-in-ranchi"
+      "dry-eye-treatment-in-ranchi",
+      "pterygium-treatment-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",

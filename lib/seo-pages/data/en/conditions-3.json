@@ -46,7 +46,9 @@
       "oct-scan-in-ranchi",
       "octa-scan-in-ranchi",
       "fundus-photography-in-ranchi",
-      "best-eye-doctor-in-ranchi"
+      "best-eye-doctor-in-ranchi",
+      "vitrectomy-in-ranchi",
+      "retina-surgery-cost-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -175,7 +177,10 @@
       "oct-scan-in-ranchi",
       "vision-loss-treatment-in-ranchi",
       "when-to-see-an-ophthalmologist",
-      "best-eye-doctor-in-ranchi"
+      "best-eye-doctor-in-ranchi",
+      "vitrectomy-in-ranchi",
+      "retina-surgery-cost-ranchi",
+      "flashes-and-floaters-treatment-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalProcedure",
@@ -298,7 +303,8 @@
       "octa-scan-in-ranchi",
       "fundus-photography-in-ranchi",
       "vision-loss-treatment-in-ranchi",
-      "best-eye-doctor-in-ranchi"
+      "best-eye-doctor-in-ranchi",
+      "armd-treatment-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",

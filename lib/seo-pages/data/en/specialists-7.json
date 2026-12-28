@@ -180,7 +180,9 @@
       "best-ophthalmologist-in-ranchi",
       "eye-hospital-in-ranchi",
       "cataract-surgery-in-ranchi",
-      "retinal-detachment-surgery-in-ranchi"
+      "retinal-detachment-surgery-in-ranchi",
+      "corneal-transplant-in-ranchi",
+      "oculoplasty-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "Physician",
@@ -316,7 +318,9 @@
       "cataract-surgery-in-ranchi",
       "retina-specialist-in-ranchi",
       "when-to-see-an-ophthalmologist",
-      "best-eye-hospital-in-ranchi"
+      "best-eye-hospital-in-ranchi",
+      "ocular-oncology-in-ranchi",
+      "best-ophthalmologist-in-jharkhand"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "Physician",

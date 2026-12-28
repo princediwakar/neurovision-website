@@ -69,11 +69,15 @@
     "eyeHeading": "Eye Conditions"
   },
   "gallery": {
+    "metaTitle": "Clinic Photos & Facilities | Neurovision Clinic Ranchi",
+    "metaDescription": "View photos of Neurovision Clinic in Neori, Ranchi — neurology and eye care facilities, diagnostic setup, medical conferences, and clinic events.",
     "label": "Gallery",
     "title": "Explore Our Gallery",
     "subtitle": "Discover the latest events, patient interactions, and state-of-the-art facilities at Neurovision Clinic. From medical conferences to patient care, we're dedicated to providing world-class neurology and ophthalmology services in Ranchi."
   },
   "videos": {
+    "metaTitle": "Neurology & Eye Care Videos | Neurovision Clinic Ranchi",
+    "metaDescription": "Watch videos on brain stroke, spinal TB, nerve pain, cataract, conjunctivitis & pterygium by Dr. Yuvraj Lahre & Dr. Dibya Prabha in Ranchi.",
     "label": "Learning Resources",
     "title": "Insights from Our Experts",
     "subtitle": "Explore insightful videos on brain, spine, nerve, and eye health from Dr. Yuvraj Lahre and Dr. Dibya Prabha, Neurovision Clinic's expert specialists.",
@@ -112,6 +116,8 @@
     ]
   },
   "doctors": {
+    "metaTitle": "Our Doctors in Ranchi | Neurologist & Retina Specialist",
+    "metaDescription": "Meet Dr. Yuvraj Lahre (DM Neurology, AIIMS) & Dr. Dibya Prabha (MS, FICO, LV Prasad Retina Fellow) in Neori, Ranchi. Call +91 99557 07207.",
     "label": "Compassionate Experts",
     "title": "Meet Your Doctors",
     "subtitle": "Board-certified specialists bringing world-class care to Ranchi, dedicated to listening to your concerns and guiding your recovery.",

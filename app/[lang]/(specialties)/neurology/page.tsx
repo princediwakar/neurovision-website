@@ -19,10 +19,11 @@ const neurologyIconMap: Record<string, LucideIcon> = {
 };
 import CTA from "@/components/sections/cta";
 import ConditionCard from "@/components/seo/condition-card";
+import ServiceAreas from "@/components/seo/service-areas";
 import { getPlainText } from "@/components/seo/section-content";
 import { getPagesByCategory, getSeoPage, resolveSlug } from "@/lib/seo-pages/registry";
 import { CLINIC } from "@/lib/seo-pages/constants";
-import type { ConditionSeoPage, DiagnosticSeoPage, DoctorSeoPage, SpecialistSeoPage } from "@/lib/seo-pages/types";
+import type { ConditionSeoPage, DiagnosticSeoPage, DoctorSeoPage, SpecialistSeoPage, SymptomSeoPage } from "@/lib/seo-pages/types";
 
 interface PageProps {
   params: Promise<{ lang: string }>;
@@ -124,6 +125,17 @@ export default async function NeurologyPage({ params }: PageProps) {
   const neurologyDiagnostics = allDiagnostics.filter(
     (d) => d.parentDepartment === "neurology" || d.parentDepartment === "both"
   );
+
+  const neurologySymptoms = (getPagesByCategory("symptom", lang) as SymptomSeoPage[]).filter(
+    (s) => s.clinician === "dr-lahre"
+  );
+
+  const neurologyGuides = [
+    ...getPagesByCategory("specialist", lang),
+    ...getPagesByCategory("info", lang),
+  ].filter((p) => p.clinician === "dr-lahre" || p.clinician === "both");
+  const isHi = lang === "hi";
+  const prefix = isHi ? "/hi" : "";
 
   const featuredSpecialists = FEATURED_NEURO_SPECIALISTS.map((slug) => {
     const lookupSlug = lang === "hi" ? resolveSlug(slug, "hi") : slug;
@@ -285,6 +297,28 @@ export default async function NeurologyPage({ params }: PageProps) {
           </div>
         </div>
 
+        {/* Common Symptoms */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {isHi ? "सामान्य मस्तिष्क और नसों के लक्षण" : "Common Neurological Symptoms"}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {isHi
+              ? "चेतावनी संकेतों को समझें और जानें कि रांची में न्यूरोलॉजिस्ट से कब मिलें।"
+              : "Understand warning signs and when to consult a neurologist in Ranchi."}
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {neurologySymptoms.map((s) => (
+              <ConditionCard
+                key={s.slug}
+                condition={{ name: s.symptomName, description: s.hero.subtitle, slug: s.slug }}
+                lang={lang}
+                resolvedSlug={s.slug}
+              />
+            ))}
+          </div>
+        </div>
+
         {/* Meet Our Specialists */}
         <div>
           <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
@@ -332,9 +366,46 @@ export default async function NeurologyPage({ params }: PageProps) {
             })}
           </div>
         </div>
+        {/* Guides & Specialists */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center">
+            {isHi ? "विशेषज्ञ सेवाएं और रोगी गाइड" : "Guides & Specialist Resources"}
+          </h2>
+          <p className="mt-3 text-muted-foreground text-center max-w-2xl mx-auto">
+            {isHi
+              ? "न्यूरोलॉजी विशेषज्ञ सेवाओं और उपयोगी रोगी जानकारी गाइड को देखें।"
+              : "Explore neurology specialist care options and patient education guides."}
+          </p>
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {neurologyGuides.map((guide) => (
+              <Link
+                key={guide.slug}
+                href={`${prefix}/${guide.slug}`}
+                className="p-4 bg-card border border-border rounded-xl hover:border-primary/40 hover:shadow-sm transition-all text-sm font-medium text-foreground hover:text-primary"
+              >
+                {guide.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <ServiceAreas
+          lang={lang}
+          clinician="dr-lahre"
+          heading={
+            isHi
+              ? "झारखंड और बिहार में न्यूरोलॉजी सेवाएं"
+              : "Neurology Care Across Jharkhand & Bihar"
+          }
+          subtitle={
+            isHi
+              ? "आस-पास के जिलों और शहरों से मरीज नियमित रूप से रांची स्थित न्यूरोविज़न क्लिनिक में डॉ. युवराज लाहरे से परामर्श के लिए आते हैं।"
+              : "Patients regularly visit Dr. Yuvraj Lahre at Neurovision Clinic, Ranchi from nearby districts and cities."
+          }
+        />
       </MaxWidthWrapper>
 
-      <CTA />
+      <CTA lang={lang} />
 
       {/* JSON-LD */}
       {jsonLdBlocks.map((block, i) => (

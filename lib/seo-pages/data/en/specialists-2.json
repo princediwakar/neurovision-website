@@ -160,7 +160,11 @@
       "cataract-surgery-in-ranchi",
       "glaucoma-treatment-in-ranchi",
       "retinal-detachment-surgery-in-ranchi",
-      "when-to-see-an-ophthalmologist"
+      "when-to-see-an-ophthalmologist",
+      "ocular-oncology-in-ranchi",
+      "oculoplasty-in-ranchi",
+      "cataract-surgery-cost-ranchi",
+      "retina-surgery-cost-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "Physician",
@@ -288,7 +292,11 @@
       "retinal-detachment-surgery-in-ranchi",
       "macular-degeneration-treatment-in-ranchi",
       "macular-hole-surgery-in-ranchi",
-      "retinal-laser-treatment-in-ranchi"
+      "retinal-laser-treatment-in-ranchi",
+      "endophthalmitis-treatment-in-ranchi",
+      "armd-treatment-in-ranchi",
+      "ocular-oncology-in-ranchi",
+      "retina-surgery-cost-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "Physician",

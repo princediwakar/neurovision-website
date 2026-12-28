@@ -2,6 +2,7 @@ import CTA from '@/components/sections/cta';
 import MaxWidthWrapper from '@/components/shared/max-width-wrapper';
 import { PageHeader } from '@/components/shared/page-header';
 import { resolveSlug } from '@/lib/seo-pages/registry';
+import { buildVideosPageJsonLd, serializeJsonLd } from '@/lib/seo-pages/schema-site';
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -14,13 +15,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { lang } = await params;
   const t = await getTranslations({ locale: lang, namespace: "videos" });
   return {
-    title: { absolute: t("title") },
-    description: t("subtitle"),
+    title: { absolute: t("metaTitle") },
+    description: t("metaDescription"),
     alternates: {
       canonical: lang === "hi" ? "https://www.neurovisionhospital.com/hi/videos" : "https://www.neurovisionhospital.com/videos",
       languages: {
         en: "https://www.neurovisionhospital.com/videos",
         hi: "https://www.neurovisionhospital.com/hi/videos",
+        "x-default": "https://www.neurovisionhospital.com/videos",
       },
     },
   };
@@ -64,8 +66,14 @@ export default async function VideosPage({ params }: PageProps) {
     { id: 'nHxAgFrICsw', ...eyeVideosRaw[2] },
   ];
 
+  const jsonLd = buildVideosPageJsonLd(lang, [...neurologyVideos, ...ophthalmologyVideos]);
+
   return (
     <section className="">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
       <MaxWidthWrapper className="py-12 sm:py-16 lg:py-20">
         <PageHeader
           label={t("label")}

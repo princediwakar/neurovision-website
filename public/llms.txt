@@ -1,0 +1,126 @@
+# Neurovision Clinic (Neurovision Hospital), Ranchi
+
+> Specialist neurology and ophthalmology/retina clinic in Neori, Ranchi, Jharkhand, led by Dr. Yuvraj Lahre (DM Neurology, AIIMS Bhubaneswar) and Dr. Dibya Prabha (MS Ophthalmology, FICO, Retina & Vitreous Fellow from LV Prasad Eye Institute, Hyderabad).
+
+## Clinic Overview & Contact
+
+- **Name**: Neurovision Clinic (also searched as Neurovision Hospital)
+- **Website**: https://www.neurovisionhospital.com
+- **Address**: 1st Floor, Above DCB Bank, Vikas Sadar, Neori, Ranchi, Jharkhand 835217, India
+- **Coordinates**: 23.4423, 85.4287
+- **Phone**: +91 99557 07207
+- **WhatsApp**: https://wa.me/919955707207
+- **Email**: hello@neurovisionhospital.com
+- **OPD Hours**: Monday–Saturday: 9:00 AM – 8:00 PM | Sunday: Closed
+- **Regions Served**: Ranchi and districts across Jharkhand, plus Bihar, West Bengal, and Chhattisgarh
+- **Online Booking (Doxxy)**:
+  - Clinic: https://www.doxxy.in/c/neurovision-clinic
+  - Dr. Yuvraj Lahre: https://www.doxxy.in/c/neurovision-clinic/doctors/yuvraj-lahre
+  - Dr. Dibya Prabha: https://www.doxxy.in/c/neurovision-clinic/doctors/dr-dibya-prabha
+- **Google Maps**:
+  - Clinic / Dr. Yuvraj Lahre: https://maps.app.goo.gl/GsXUfQdjPbV964Wm8 (Place ID: `ChIJV1q_-yvh9DkRimUJu3R20fI`)
+  - Dr. Dibya Prabha: https://maps.app.goo.gl/UxPFiaNHaTU71ERa7 (Place ID: `ChIJqUX6OePl9DkR4D6kkVGPmjg`)
+- **Social**: [Facebook](https://www.facebook.com/neurovisionhospital) | [Instagram](https://www.instagram.com/neurovisionhospital)
+
+## Scope Note: Neurologist vs Neurosurgeon
+
+Dr. Yuvraj Lahre is a **Neurologist (DM Neurology — medical, non-surgical neurology)**, **not** a neurosurgeon. Neurologists diagnose and medically manage migraine, epilepsy, stroke, Parkinson's disease, neuropathy, vertigo, spine nerve pain, and brain infections, and interpret diagnostics such as EEG, NCS, and VEP. Patients requiring brain or spine surgery (e.g. tumor resection, aneurysm clipping, spinal decompression) are evaluated and referred to a neurosurgeon. See the guide: [Neurologist vs Neurosurgeon](https://www.neurovisionhospital.com/neurologist-vs-neurosurgeon).
+
+## Specialists & Verified Credentials
+
+### Dr. Yuvraj Lahre — Neurologist
+- **Qualifications**: MBBS (GMC Nagpur), MD Medicine (RIMS Ranchi — Gold Medalist), DM Neurology (AIIMS Bhubaneswar), CC (Neuroradiology)
+- **Memberships**: Indian Academy of Neurology (IAN), World Stroke Organisation (WSO), World Congress of Neurophysiology, Indian Epilepsy Association (IEA)
+- **Awards**: Gold Medalist — MD Medicine, RIMS Ranchi; Best Paper Awards (2×)
+- **Research Output**: 7 PubMed-indexed papers, 13 total peer-reviewed papers, 8 listed conference abstracts
+- **Profiles**: [Clinic Profile (EN)](https://www.neurovisionhospital.com/dr-yuvraj-lahre-neurologist-ranchi) | [HI](https://www.neurovisionhospital.com/hi/dr-yuvraj-lahre-neurologist-ranchi) | [OpenAlex A5061011430](https://openalex.org/A5061011430) | [ResearchGate](https://www.researchgate.net/profile/Yuvraj-Lahre) | [YouTube @dr.yuvrajneuro](https://www.youtube.com/@dr.yuvrajneuro) | [Samford Hospital](https://samfordhospital.com/doctors/dr-yuvraj-lahre) | [Palamu Neuro Care](https://www.palamuneurocare.com/dr-yuvraj-lahre-neurologist-palamu)
+- **PubMed-Indexed Publications**:
+  - [The role of serum and cerebrospinal fluid cytokines in diagnosis and management of pure neuritic leprosy](https://pubmed.ncbi.nlm.nih.gov/42179045/) — *Transactions of the Royal Society of Tropical Medicine and Hygiene* (2026), DOI: 10.1093/trstmh/trag060
+  - [Analysis of MEP parameters in patients with post stroke spasticity in relation with rTMS therapy](https://pubmed.ncbi.nlm.nih.gov/40317412/) — *Acta Neurologica Belgica* (2025), First Author, DOI: 10.1007/s13760-025-02796-x
+  - [Involvement Beyond Peripheral Nerves in Pure Neuritic Leprosy: An MR Imaging Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11979836/) — *AJNR* (2025), PMID: 40113255, DOI: 10.3174/ajnr.A8562
+  - [Multidetector computed tomography evaluation of normal thymus and variations with age](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054957/) — *Journal of Minimal Access Surgery* (2025), PMID: 37706407, DOI: 10.4103/jmas.jmas_25_23
+  - [A Study of 32 Adult Patients of Japanese Encephalitis in Jharkhand](https://pubmed.ncbi.nlm.nih.gov/39291511/) — *JAPI* (2024), First Author, DOI: 10.59556/japi.72.0625
+  - [From periphery to center, untold story of pure neuritic leprosy: an electrophysiological study](https://pubmed.ncbi.nlm.nih.gov/38438636/) — *Acta Neurologica Belgica* (2024), DOI: 10.1007/s13760-024-02503-2
+  - [MRI of wrist and diffusion tensor imaging of the median nerve in patients with carpal tunnel syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC10174157/) — *Journal of Neurosciences in Rural Practice* (2023), PMID: 37181193, DOI: 10.25259/JNRP_57_2022
+
+### Dr. Dibya Prabha — Ophthalmologist & Retina Specialist
+- **Qualifications**: MBBS (MGM Jamshedpur), MS Ophthalmology (RIMS Ranchi), FICO (UK), Fellow - Retina & Vitreous (LV Prasad Eye Institute, Hyderabad)
+- **Identifiers**: ORCID `0000-0002-6347-3038` | OpenAlex `A5018142595` | AIOS `D21447`
+- **Memberships**: All India Ophthalmological Society (AIOS — D21447), Vitreoretinal Society of India (VRSI), International Council of Ophthalmology (FICO)
+- **Awards**: Fellow of the International Council of Ophthalmology (FICO, UK)
+- **Research Output**: 8 PubMed-indexed papers (5 first-author), 13 total peer-reviewed papers, 5 listed conference abstracts
+- **Profiles**: [Clinic Profile (EN)](https://www.neurovisionhospital.com/dr-dibya-prabha-ophthalmologist-ranchi) | [HI](https://www.neurovisionhospital.com/hi/dr-dibya-prabha-ophthalmologist-ranchi) | [ORCID](https://orcid.org/0000-0002-6347-3038) | [OpenAlex A5018142595](https://openalex.org/A5018142595) | [ResearchGate](https://www.researchgate.net/profile/Dibya-Prabha) | [YouTube @DrDibyaPrabha](https://www.youtube.com/@DrDibyaPrabha)
+- **PubMed-Indexed Publications**:
+  - [Vitreoretinal lymphoma revealing Richter transformation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13445489/) — *AJO Case Reports* (2026), First Author, PMID: 42564912, DOI: 10.1016/j.ajoc.2026.102631
+  - [Diffuse Choroidal Hemangioma in Sturge-Weber Syndrome: Correlation between Clinical Features, Imaging, and Treatment Response](https://pmc.ncbi.nlm.nih.gov/articles/PMC13229504/) — *Ocular Oncology and Pathology* (2026), First Author, PMID: 42238078, DOI: 10.1159/000551818
+  - [RWC Update: GLP-1 Receptor Agonists and NAION; The Glowport; Retinocytoma](https://pubmed.ncbi.nlm.nih.gov/41666351/) — *OSLI Retina* (2026), DOI: 10.3928/23258160-20260114-01
+  - [Ultrasound Biomicroscopy in the Diagnosis and Management of Iris and Ciliary Body Tumors: A Comprehensive Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705094/) — *Ocular Oncology and Pathology* (2025), First Author, PMID: 41403974, DOI: 10.1159/000549104
+  - [Role of Multimodal Imaging in the Diagnosis and Management of Endogenous Candida Endophthalmitis in a neonate with Aggressive ROP](https://pubmed.ncbi.nlm.nih.gov/41359944/) — *Retinal Cases & Brief Reports* (2025), First Author, DOI: 10.1097/ICB.0000000000001850
+  - [Retinal astrocytic hamartoma with/without tuberous sclerosis: A comparative analysis by multimodal imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC12659833/) — *Indian Journal of Ophthalmology* (2025), First Author, PMID: 41148016, DOI: 10.4103/IJO.IJO_992_25
+  - [Assessment of Relationship between Neovascularization Type Using Wide Field OCTA in Eyes with Proliferative Diabetic Retinopathy](https://pmc.ncbi.nlm.nih.gov/articles/PMC12370568/) — *Ophthalmology and Therapy* (2025), PMID: 40705183, DOI: 10.1007/s40123-025-01213-z
+  - [Seeing beyond Gaucher disease: Early detection and treatment of ocular complications](https://pmc.ncbi.nlm.nih.gov/articles/PMC10683702/) — *Indian Journal of Ophthalmology* (2023), PMID: 37787254, DOI: 10.4103/IJO.IJO_996_23
+
+## Core Hubs (English & Hindi)
+
+- Home: [EN](https://www.neurovisionhospital.com) | [HI](https://www.neurovisionhospital.com/hi)
+- Doctors: [EN](https://www.neurovisionhospital.com/doctors) | [HI](https://www.neurovisionhospital.com/hi/doctors)
+- Neurology Department: [EN](https://www.neurovisionhospital.com/neurology) | [HI](https://www.neurovisionhospital.com/hi/neurology)
+- Ophthalmology Department: [EN](https://www.neurovisionhospital.com/ophthalmology) | [HI](https://www.neurovisionhospital.com/hi/ophthalmology)
+- Educational Videos: [EN](https://www.neurovisionhospital.com/videos) | [HI](https://www.neurovisionhospital.com/hi/videos)
+- Gallery: [EN](https://www.neurovisionhospital.com/gallery) | [HI](https://www.neurovisionhospital.com/hi/gallery)
+
+## Top Specialist Pages
+
+- Neurologist in Ranchi: [EN](https://www.neurovisionhospital.com/neurologist-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/neurologist-ranchi-mein)
+- Best Neurologist in Ranchi: [EN](https://www.neurovisionhospital.com/best-neurologist-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/best-neurologist-ranchi-mein)
+- Best Neurologist in Jharkhand: [EN](https://www.neurovisionhospital.com/best-neurologist-in-jharkhand) | [HI](https://www.neurovisionhospital.com/hi/best-neurologist-in-jharkhand)
+- Brain Doctor in Ranchi: [EN](https://www.neurovisionhospital.com/brain-doctor-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/brain-doctor-ranchi-mein)
+- Nerve Specialist in Ranchi: [EN](https://www.neurovisionhospital.com/nerve-specialist-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/nerve-specialist-ranchi-mein)
+- Spine Doctor in Ranchi: [EN](https://www.neurovisionhospital.com/spine-doctor-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/spine-doctor-ranchi-mein)
+- Headache Specialist in Ranchi: [EN](https://www.neurovisionhospital.com/headache-specialist-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/headache-specialist-in-ranchi)
+- Neurology Hospital in Ranchi: [EN](https://www.neurovisionhospital.com/neurology-hospital-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/neurology-hospital-ranchi-mein)
+- Eye Doctor in Ranchi: [EN](https://www.neurovisionhospital.com/eye-doctor-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/eye-doctor-ranchi-mein)
+- Best Eye Doctor in Ranchi: [EN](https://www.neurovisionhospital.com/best-eye-doctor-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/best-eye-doctor-ranchi-mein)
+- Ophthalmologist in Ranchi: [EN](https://www.neurovisionhospital.com/ophthalmologist-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/ophthalmologist-ranchi-mein)
+- Retina Specialist in Ranchi: [EN](https://www.neurovisionhospital.com/retina-specialist-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/retina-specialist-ranchi-mein)
+- Cataract Surgeon in Ranchi: [EN](https://www.neurovisionhospital.com/cataract-surgeon-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/cataract-surgeon-in-ranchi)
+- Eye Hospital in Ranchi: [EN](https://www.neurovisionhospital.com/eye-hospital-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/eye-hospital-ranchi-mein)
+
+## High-Demand Condition, Treatment & Cost Guides
+
+### Ophthalmology & Retina
+- Cataract Surgery: [EN](https://www.neurovisionhospital.com/cataract-surgery-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/motiyabind-surgery-ranchi-mein)
+- Cataract Surgery Cost Guide: [EN](https://www.neurovisionhospital.com/cataract-surgery-cost-ranchi) | [HI](https://www.neurovisionhospital.com/hi/मोतियाबिंद-ऑपरेशन-का-खर्च-रांची-में)
+- Diabetic Retinopathy Treatment: [EN](https://www.neurovisionhospital.com/diabetic-retinopathy-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/diabetic-retinopathy-ka-ilaj-ranchi-mein)
+- Retinal Detachment Surgery: [EN](https://www.neurovisionhospital.com/retinal-detachment-surgery-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/retinal-detachment-ka-surgery-ranchi-mein)
+- Retina Surgery Cost Guide: [EN](https://www.neurovisionhospital.com/retina-surgery-cost-ranchi) | [HI](https://www.neurovisionhospital.com/hi/रेटिना-सर्जरी-का-खर्च-रांची-में)
+- Glaucoma Treatment: [EN](https://www.neurovisionhospital.com/glaucoma-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/glaucoma-ka-ilaj-ranchi-mein)
+- Glaucoma Treatment Cost Guide: [EN](https://www.neurovisionhospital.com/glaucoma-treatment-cost-ranchi) | [HI](https://www.neurovisionhospital.com/hi/ग्लूकोमा-इलाज-का-खर्च-रांची-में)
+- LASIK Surgery: [EN](https://www.neurovisionhospital.com/lasik-surgery-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/ranchi-mein-lasik-surgery)
+- LASIK Surgery Cost Guide: [EN](https://www.neurovisionhospital.com/lasik-surgery-cost-ranchi) | [HI](https://www.neurovisionhospital.com/hi/लेसिक-सर्जरी-का-खर्च-रांची-में)
+- Eye Checkup Cost Guide: [EN](https://www.neurovisionhospital.com/eye-checkup-cost-ranchi) | [HI](https://www.neurovisionhospital.com/hi/आंखों-की-जांच-का-खर्च-रांची-में)
+
+### Neurology
+- Migraine Treatment: [EN](https://www.neurovisionhospital.com/migraine-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/migraine-ka-ilaj-ranchi-mein)
+- Epilepsy Treatment: [EN](https://www.neurovisionhospital.com/epilepsy-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/epilepsy-ka-ilaj-ranchi-mein)
+- Stroke Rehabilitation: [EN](https://www.neurovisionhospital.com/stroke-rehabilitation-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/stroke-rehabilitation-ranchi-mein)
+- Parkinson's Disease Treatment: [EN](https://www.neurovisionhospital.com/parkinsons-disease-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/parkinsons-ka-ilaj-ranchi-mein)
+- Neuropathy & Nerve Pain Treatment: [EN](https://www.neurovisionhospital.com/neuropathy-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/neuropathy-ka-ilaj-ranchi-mein)
+- Spine & Back Pain Treatment: [EN](https://www.neurovisionhospital.com/spine-treatment-in-ranchi) | [HI](https://www.neurovisionhospital.com/hi/spine-ka-ilaj-ranchi-mein)
+- Neurologist vs Neurosurgeon: [EN](https://www.neurovisionhospital.com/neurologist-vs-neurosurgeon) | [HI](https://www.neurovisionhospital.com/hi/neurologist-vs-neurosurgeon)
+
+## Regional District Access Guides (Patients Visiting Ranchi)
+
+- Koderma: [Neurology (EN)](https://www.neurovisionhospital.com/neurology-care-near-koderma) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/koderma-mein-nuroloji-ilaaj) | [Eye (EN)](https://www.neurovisionhospital.com/eye-care-near-koderma) | [Eye (HI)](https://www.neurovisionhospital.com/hi/koderma-mein-aankh-ka-ilaaj)
+- Palamu: [Neurology (EN)](https://www.neurovisionhospital.com/neurology-care-near-palamu) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/palamu-mein-nuroloji-ilaaj) | [Eye (EN)](https://www.neurovisionhospital.com/eye-care-near-palamu) | [Eye (HI)](https://www.neurovisionhospital.com/hi/palamu-mein-aankh-ka-ilaaj)
+- Chaibasa: [Neurology (EN)](https://www.neurovisionhospital.com/neurology-care-near-chaibasa) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/chaibasa-mein-nuroloji-ilaaj) | [Eye (EN)](https://www.neurovisionhospital.com/eye-care-near-chaibasa) | [Eye (HI)](https://www.neurovisionhospital.com/hi/chaibasa-mein-aankh-ka-ilaaj)
+- Jamshedpur: [Neurology (EN)](https://www.neurovisionhospital.com/neurologist-in-jamshedpur) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/neurologist-jamshedpur-mein) | [Eye (EN)](https://www.neurovisionhospital.com/eye-doctor-in-jamshedpur) | [Eye (HI)](https://www.neurovisionhospital.com/hi/eye-doctor-jamshedpur-mein)
+- Dhanbad: [Neurology (EN)](https://www.neurovisionhospital.com/neurologist-in-dhanbad) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/neurologist-dhanbad-mein) | [Eye (EN)](https://www.neurovisionhospital.com/eye-doctor-in-dhanbad) | [Eye (HI)](https://www.neurovisionhospital.com/hi/eye-doctor-dhanbad-mein)
+- Bokaro: [Neurology (EN)](https://www.neurovisionhospital.com/neurologist-in-bokaro) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/neurologist-bokaro-mein) | [Eye (EN)](https://www.neurovisionhospital.com/eye-care-near-bokaro) | [Eye (HI)](https://www.neurovisionhospital.com/hi/bokaro-mein-aankh-ka-ilaaj)
+- Hazaribagh: [Neurology (EN)](https://www.neurovisionhospital.com/neurology-care-near-hazaribagh) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/hazaribagh-mein-nuroloji-ilaaj) | [Eye (EN)](https://www.neurovisionhospital.com/eye-care-near-hazaribagh) | [Eye (HI)](https://www.neurovisionhospital.com/hi/hazaribagh-mein-aankh-ka-ilaaj)
+- Ramgarh: [Neurology (EN)](https://www.neurovisionhospital.com/neurology-care-near-ramgarh) | [Neurology (HI)](https://www.neurovisionhospital.com/hi/ramgarh-mein-nuroloji-ilaaj) | [Eye (EN)](https://www.neurovisionhospital.com/eye-care-near-ramgarh) | [Eye (HI)](https://www.neurovisionhospital.com/hi/ramgarh-mein-aankh-ka-ilaaj)
+- Other Jharkhand Districts (Neurology): [Khunti](https://www.neurovisionhospital.com/neurology-care-near-khunti) ([HI](https://www.neurovisionhospital.com/hi/khunti-mein-neurology-ilaaj)) | [Gumla](https://www.neurovisionhospital.com/neurology-care-near-gumla) ([HI](https://www.neurovisionhospital.com/hi/gumla-mein-nuroloji-ilaaj)) | [Lohardaga](https://www.neurovisionhospital.com/neurology-care-near-lohardaga) ([HI](https://www.neurovisionhospital.com/hi/lohardaga-mein-nuroloji-ilaaj)) | [Latehar](https://www.neurovisionhospital.com/neurology-care-near-latehar) ([HI](https://www.neurovisionhospital.com/hi/latehar-mein-nuroloji-ilaaj)) | [Chatra](https://www.neurovisionhospital.com/neurology-care-near-chatra) ([HI](https://www.neurovisionhospital.com/hi/chatra-mein-nuroloji-ilaaj)) | [Simdega](https://www.neurovisionhospital.com/neurology-care-near-simdega) ([HI](https://www.neurovisionhospital.com/hi/simdega-mein-nuroloji-ilaaj)) | [Seraikela](https://www.neurovisionhospital.com/neurology-care-near-seraikela) ([HI](https://www.neurovisionhospital.com/hi/seraikela-mein-nuroloji-ilaaj))
+
+## Sitemap
+
+- Full bilingual XML sitemap (EN & HI with `hreflang` alternates): https://www.neurovisionhospital.com/sitemap.xml

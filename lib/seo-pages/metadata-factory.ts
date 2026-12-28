@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { SeoPage, SpecialistSeoPage, DoctorSeoPage, Clinician, ConditionSeoPage, DiagnosticSeoPage, SymptomSeoPage } from "./types";
-import { CLINIC, DOCTORS } from "./constants";
+import { CLINIC, DOCTORS, getClinicianName } from "./constants";
 import { enToHiSlug, hiToEnSlug } from "./registry";
 import { getContentDates } from "./content-dates";
 import { getPlainText } from "@/components/seo/section-content";
@@ -46,18 +46,26 @@ interface MedicalClinicLd extends JsonLdBase {
   sameAs: string[];
   hasMap: { "@type": "Map"; url: string };
   identifier: { "@type": "PropertyValue"; propertyID: string; value: string };
-  author: { "@type": "Person"; name: string; url: string };
+  author: { "@type": "Person"; "@id"?: string; name: string; url: string };
 }
 
-function getClinicianPerson(clinician: Clinician, lang: string = "en"): { "@type": "Person"; name: string; url: string } {
+function getClinicianPerson(
+  clinician: Clinician,
+  lang: string = "en",
+): { "@type": "Person"; "@id"?: string; name: string; url: string } {
   const doctor = clinician === "dr-lahre" ? DOCTORS.lahre
     : clinician === "dr-prabha" ? DOCTORS.prabha : null;
   if (doctor) {
     const slug = lang === "hi" ? (enToHiSlug.get(doctor.slug) ?? doctor.slug) : doctor.slug;
     const prefix = lang === "hi" ? "/hi" : "";
-    return { "@type": "Person", name: doctor.name, url: `${CLINIC.url}${prefix}/${slug}` };
+    return {
+      "@type": "Person",
+      "@id": `${CLINIC.url}/${doctor.slug}`,
+      name: getClinicianName(clinician, lang),
+      url: `${CLINIC.url}${prefix}/${slug}`,
+    };
   }
-  return { "@type": "Person", name: CLINIC.name, url: CLINIC.url };
+  return { "@type": "Person", name: getClinicianName("both", lang), url: CLINIC.url };
 }
 
 function getSchemaDates(slug: string) {
@@ -109,12 +117,48 @@ function getFaqLd(faqs: { question: string; answer: string }[], clinician: Clini
   };
 }
 
-function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage) {
+function getPhysicianLd(page: SpecialistSeoPage | DoctorSeoPage, lang: string = "en") {
   return buildPhysicianLd(
     page,
     getSchemaDates(page.slug),
-    getClinicianPerson(page.clinician, "en"),
+    getClinicianPerson(page.clinician, lang),
   );
+}
+
+function getMedicalWebPageLd(page: SeoPage, lang: string = "en") {
+  const prefix = lang === "hi" ? "/hi" : "";
+  const pageUrl = `${CLINIC.url}${prefix}/${page.slug}`;
+  const dates = getSchemaDates(page.slug);
+  const reviewDate = dates.dateModified || dates.datePublished;
+  const doctor = page.clinician === "dr-lahre" ? DOCTORS.lahre
+    : page.clinician === "dr-prabha" ? DOCTORS.prabha : null;
+
+  let mainEntity: { "@id": string } | undefined;
+  if (
+    page.category === "symptom" ||
+    page.jsonLdType === "MedicalCondition" ||
+    page.jsonLdType === "MedicalProcedure"
+  ) {
+    mainEntity = { "@id": pageUrl };
+  } else if (page.jsonLdType === "Physician" && doctor) {
+    mainEntity = { "@id": `${CLINIC.url}/${doctor.slug}` };
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": page.category === "location" ? "WebPage" : "MedicalWebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: page.title,
+    description: page.metaDescription,
+    inLanguage: lang === "hi" ? "hi-IN" : "en-IN",
+    isPartOf: { "@id": `${CLINIC.url}/#website` },
+    publisher: { "@id": `${CLINIC.url}/#clinic` },
+    ...dates,
+    ...(reviewDate && page.category !== "location" ? { lastReviewed: reviewDate } : {}),
+    ...(doctor && page.category !== "doctor" ? { reviewedBy: getClinicianPerson(page.clinician, lang) } : {}),
+    ...(mainEntity ? { mainEntity } : {}),
+  };
 }
 
 function getMedicalConditionLd(page: SeoPage, lang: string) {
@@ -195,7 +239,7 @@ function getMedicalSignOrSymptomLd(page: SeoPage, lang: string) {
   };
 }
 
-function getClinicLd(clinician?: Clinician): MedicalClinicLd {
+function getClinicLd(clinician?: Clinician, lang: string = "en"): MedicalClinicLd {
   const mapsSameAs =
     clinician === "dr-lahre" ? CLINIC.maps.lahre
     : clinician === "dr-prabha" ? CLINIC.maps.prabha
@@ -249,7 +293,7 @@ function getClinicLd(clinician?: Clinician): MedicalClinicLd {
       propertyID: "Google Place ID",
       value: CLINIC.placeId,
     },
-    author: getClinicianPerson(clinician ?? "both", "en"),
+    author: getClinicianPerson(clinician ?? "both", lang),
   };
   return clinicLd;
 }
@@ -258,7 +302,8 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
   const slug = page.slug;
   const title = page.title;
   const blocks: object[] = [
-    getClinicLd(page.clinician),
+    getMedicalWebPageLd(page, lang),
+    getClinicLd(page.clinician, lang),
     getBreadcrumbLd(slug, title, lang),
   ];
 
@@ -271,7 +316,7 @@ export function generateJsonLd(page: SeoPage, lang: string = "en"): object[] {
   } else {
     switch (page.jsonLdType) {
       case "Physician":
-        blocks.push(getPhysicianLd(page as SpecialistSeoPage | DoctorSeoPage));
+        blocks.push(getPhysicianLd(page as SpecialistSeoPage | DoctorSeoPage, lang));
         break;
       case "MedicalCondition":
         blocks.push(getMedicalConditionLd(page, lang));

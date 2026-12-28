@@ -44,7 +44,9 @@
       "eye-hospital-in-ranchi",
       "eye-health-tips",
       "dr-dibya-prabha-ophthalmologist-ranchi",
-      "when-to-see-an-ophthalmologist"
+      "when-to-see-an-ophthalmologist",
+      "pterygium-treatment-in-ranchi",
+      "itchy-eyes-treatment-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -161,7 +163,9 @@
       "eye-hospital-in-ranchi",
       "eye-health-tips",
       "dr-dibya-prabha-ophthalmologist-ranchi",
-      "cataract-surgery-in-ranchi"
+      "cataract-surgery-in-ranchi",
+      "lasik-surgery-in-ranchi",
+      "lasik-surgery-cost-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -280,7 +284,9 @@
       "eye-hospital-in-ranchi",
       "when-to-see-an-ophthalmologist",
       "dr-dibya-prabha-ophthalmologist-ranchi",
-      "eye-health-tips"
+      "eye-health-tips",
+      "pterygium-treatment-in-ranchi",
+      "itchy-eyes-treatment-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",
@@ -395,7 +401,8 @@
       "eye-hospital-in-ranchi",
       "dr-dibya-prabha-ophthalmologist-ranchi",
       "when-to-see-an-ophthalmologist",
-      "oct-scan-in-ranchi"
+      "oct-scan-in-ranchi",
+      "corneal-transplant-in-ranchi"
     ],
     "clinician": "dr-prabha",
     "jsonLdType": "MedicalCondition",

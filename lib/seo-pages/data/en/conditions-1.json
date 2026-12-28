@@ -44,7 +44,9 @@
       "eeg-test-in-ranchi",
       "mri-scan-in-ranchi",
       "when-to-see-a-neurologist",
-      "dr-yuvraj-lahre-neurologist-ranchi"
+      "dr-yuvraj-lahre-neurologist-ranchi",
+      "sleep-disorder-treatment-in-ranchi",
+      "headache-treatment-in-ranchi"
     ],
     "clinician": "dr-lahre",
     "jsonLdType": "MedicalCondition",
@@ -300,7 +302,8 @@
       "mri-scan-in-ranchi",
       "ct-scan-in-ranchi",
       "neurology-hospital-in-ranchi",
-      "when-to-see-a-neurologist"
+      "when-to-see-a-neurologist",
+      "weakness-specialist-in-ranchi"
     ],
     "clinician": "dr-lahre",
     "jsonLdType": "MedicalCondition",
