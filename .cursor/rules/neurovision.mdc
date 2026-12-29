@@ -111,7 +111,7 @@ alwaysApply: false
      - Buttons: WhatsApp (green), Call (blue border).
   7. **Footer**:
      - Clinic Info: Address ([Street], Ranchi, Jharkhand, [ZIP]), Phone ([Phone Number]), Email ([Email Address]).
-     - Links: Home, About, Services, Blog, Contact, Book Appointment.
+     - Links: Home, About, Services, Contact, Book Appointment.
      - Social Media: Facebook, Instagram, LinkedIn, YouTube (placeholders).
      - WhatsApp Button: Green, rounded.
      - Copyright: "© 2025 Neurovision Clinic, Ranchi".
