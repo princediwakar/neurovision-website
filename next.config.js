@@ -142,6 +142,37 @@ const nextConfig = {
         destination: "/hi/palamu-mein-aankh-ka-ilaaj",
         permanent: true,
       },
+      // Stale /hi/<en-slug> URLs previously emitted by unmapped slug-maps / links
+      {
+        source: "/hi/cataract-surgery-cost-ranchi",
+        destination: "/hi/%E0%A4%AE%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%AC%E0%A4%BF%E0%A4%82%E0%A4%A6-%E0%A4%91%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%95%E0%A4%BE-%E0%A4%96%E0%A4%B0%E0%A5%8D%E0%A4%9A-%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A5%80-%E0%A4%AE%E0%A5%87%E0%A4%82",
+        permanent: true,
+      },
+      {
+        source: "/hi/retina-specialist-in-ranchi",
+        destination: "/hi/retina-specialist-ranchi-mein",
+        permanent: true,
+      },
+      {
+        source: "/hi/stroke-rehabilitation-in-ranchi",
+        destination: "/hi/stroke-rehabilitation-ranchi-mein",
+        permanent: true,
+      },
+      {
+        source: "/hi/retina-surgery-cost-ranchi",
+        destination: "/hi/%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%A8%E0%A4%BE-%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%B0%E0%A5%80-%E0%A4%95%E0%A4%BE-%E0%A4%96%E0%A4%B0%E0%A5%8D%E0%A4%9A-%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A5%80-%E0%A4%AE%E0%A5%87%E0%A4%82",
+        permanent: true,
+      },
+      {
+        source: "/hi/ophthalmologist-in-ranchi",
+        destination: "/hi/ophthalmologist-ranchi-mein",
+        permanent: true,
+      },
+      {
+        source: "/hi/migraine-treatment-in-ranchi",
+        destination: "/hi/migraine-ka-ilaj-ranchi-mein",
+        permanent: true,
+      },
       // Root-level Hindi slugs crawled without /hi prefix
       {
         source: "/dementia-ka-ilaj-ranchi-mein",
